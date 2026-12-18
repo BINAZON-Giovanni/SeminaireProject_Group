@@ -1,0 +1,901 @@
+﻿id,marque,modele,annee,etat,localisation,longueur,largeur,couchages,puissance,type_moteur,prix,lien,date_collecte,categorie
+81162,BENETEAU,BENETEAU OCEANIS 50,2011,Secondhand,"Lavrio, Greece",14.95m,4.85m,,,,"€129,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/81162,2026-12-17,voilier
+202257,BAVARIA,BAVARIA 42 CRUISER,2004,Secondhand,"Kranídi, Greece",12.8m,3.99m,,,,"€119,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202257,2026-12-17,voilier
+169404,DUFOUR,DUFOUR 382 GRAND LARGE,2017,Secondhand,"Seget Donji, Croatia",11.23m,3.85m,,,,"€79,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/169404,2026-12-17,voilier
+134575,DUFOUR,DUFOUR GIB SEA 92,1986,Secondhand,"Marseille, France",9.2m,3.2m,6,,,"€12,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/134575,2026-12-17,voilier
+140164,DUCK,DUCK 31,1985,Secondhand,"Fiumicino, Italy",9.3m,3.2m,8,,,"€4,700 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/140164,2026-12-17,voilier
+202176,BENETEAU,BENETEAU OCEANIS 45,2012,Secondhand,"Vejer de la Frontera, Spain",13.94m,4.5m,4,,,"€87,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202176,2026-12-17,voilier
+201292,BENETEAU,BENETEAU OCEANIS 390,1988,Secondhand,"Arzon, France",11.5m,3.9m,,,,"€25,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/201292,2026-12-17,voilier
+197654,JEANNEAU,JEANNEAU SUN ODYSSEY 36,2007,Secondhand,"Bandol, France",10.69m,3.59m,,,,"€54,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/197654,2026-12-17,voilier
+197399,BENETEAU,BENETEAU FIRST 31.7,2000,Secondhand,"Saint-Malo, France",9.61m,3.23m,,,,"€37,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/197399,2026-12-17,voilier
+202686,JEANNEAU,JEANNEAU SUN ODYSSEY 42 DS,2007,Secondhand,"Puerto Real, Spain",12.93m,4.13m,4,,,"€86,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202686,2026-12-17,voilier
+185946,LAVEZZI,LAVEZZI 40,2004,Secondhand,"Split, Croatia",11.9m,6.5m,10,,,"€129,900 excluding tax",https://www.bandofboats.com/en/boats-for-sale/185946,2026-12-17,voilier
+196556,LAGOON,LAGOON 440,2008,Secondhand,"Roma, Italy",13.7m,7.7m,8,,,"€199,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/196556,2026-12-17,voilier
+194031,DUFOUR,DUFOUR 35,1978,Secondhand,"Palavas-les-Flots, France",10.6m,3.45m,,,,"€22,800 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/194031,2026-12-17,voilier
+104023,JEANNEAU,JEANNEAU SUN ODYSSEY 44I,2009,Secondhand,"Sicily, Italy",13.41m,4.37m,8,,,,https://www.bandofboats.com/en/boats-for-sale/104023,2026-12-17,voilier
+196954,FLOT,FLOT 32,1982,Secondhand,"Trébeurden, France",9.6m,3.35m,,,,"€21,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/196954,2026-12-17,voilier
+196963,WESTERLY,WESTERLY 32 RENOWN,1973,Secondhand,"Palma  de Mallorca, Spain",9.9m,2.88m,,,,"€14,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/196963,2026-12-17,voilier
+200920,HANSE,HANSE 292,2000,Secondhand,"Salò, Italy",8.99m,2.78m,6,,,"€15,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200920,2026-12-17,voilier
+182600,FISHER,FISHER 34,1980,Secondhand,"Zumaia, Spain",10.46m,3.42m,6,,,"€64,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/182600,2026-12-17,voilier
+199252,BALI,BALI 4.5,2017,Secondhand,"Genoa, Italy",13.6m,7.42m,6,,,"€368,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199252,2026-12-17,voilier
+201185,LITE,LITE XP16,2019,Secondhand,"Mercadal, Spain",5.99m,1.78m,,,,"€20,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/201185,2026-12-17,voilier
+198176,RM,RM 890,2014,Secondhand,"Trébeurden, France",8.9m,3.42m,6,,,"€129,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198176,2026-12-17,voilier
+156611,LAGOON,LAGOON 42,2019,Secondhand,"Capo d'Orlando, Italy",12.8m,7.7m,8,,,"€280,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/156611,2026-12-17,voilier
+169612,JEANNEAU,JEANNEAU SUN ODYSSEY 44I,2009,Secondhand,"Zadar, Croatia",13.75m,4.37m,8,,,"€79,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/169612,2026-12-17,voilier
+198400,JEANNEAU,JEANNEAU SUN ODYSSEY 410,2021,Secondhand,"Sicily, Italy",11.99m,3.99m,6,,,"€175,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/198400,2026-12-17,voilier
+192116,BENETEAU,BENETEAU OCEANIS 31,2011,Secondhand,"Arzon, France",9.66m,3.39m,,,,"€50,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/192116,2026-12-17,voilier
+160850,JEANNEAU,JEANNEAU SUN ODYSSEY 410,2023,Secondhand,Croatia,12.95m,3.99m,8,,,"€149,900 excluding tax",https://www.bandofboats.com/en/boats-for-sale/160850,2026-12-17,voilier
+156529,JEANNEAU,JEANNEAU SUN ODYSSEY 410,2019,Secondhand,"Olbia, Italy",12.43m,3.81m,6,,,"€140,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/156529,2026-12-17,voilier
+201874,BALI,BALI 4.5,2016,Secondhand,"Préveza, Greece",14.05m,7.32m,8,,,"€260,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/201874,2026-12-17,voilier
+194128,NORDIA,NORDIA 45 KETCH,1977,Secondhand,"Palma  de Mallorca, Spain",14.9m,3.84m,,,,"€19,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/194128,2026-12-17,voilier
+201039,BAVARIA,BAVARIA 50 CRUISER,2009,Secondhand,"Benalmádena, Spain",15.43m,4.55m,8,,,"€80,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/201039,2026-12-17,voilier
+155028,BENETEAU,BENETEAU FIRST 41S5,1992,Secondhand,"Fiumicino, Italy",12.3m,3.9m,6,,,"€30,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/155028,2026-12-17,voilier
+200601,BENETEAU,BENETEAU OCEANIS 40.1,2022,Secondhand,"Cadiz, Spain",11.99m,4.18m,6,,,"€161,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200601,2026-12-17,voilier
+198571,BENETEAU,BENETEAU FIRST 27.7,2005,Secondhand,"Sables-d'Olonne, France",8.3m,3m,6,,,"€36,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198571,2026-12-17,voilier
+184844,YACHTING,YACHTING FRANCE JOUET 33 FANDANGO,1974,Secondhand,"Gruissan, France",10.1m,3.25m,,,,"€6,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/184844,2026-12-17,voilier
+187954,LAGOON,LAGOON 42,2019,Secondhand,"Fort-de-France, Martinique",13.22m,7.68m,,,,"€289,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/187954,2026-12-17,voilier
+201096,COTRE,COTRE A CORNE SAINT ANTOINE,1989,Secondhand,"Frossay, France",12.5m,3.75m,,,,"€7,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/201096,2026-12-17,voilier
+188685,MAC,MAC GREGOR 65,1990,Secondhand,"San Javier, Spain",19.81m,3.65m,6,,,"€65,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/188685,2026-12-17,voilier
+185979,JEANNEAU,JEANNEAU SUN ODYSSEY 44I PERFORMANCE,2010,Secondhand,"Le Marin, Martinique",13.75m,4.37m,,,,"€95,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/185979,2026-12-17,voilier
+194342,LAGOON,LAGOON 450 F,2019,Secondhand,"Toulon, France",13.96m,7.84m,,,,"€295,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/194342,2026-12-17,voilier
+202506,DUFOUR,DUFOUR 385 GRAND LARGE,2004,Secondhand,"Imperia, Italy",11.39m,3.93m,8,,,"€78,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202506,2026-12-17,voilier
+181785,POUVREAU,POUVREAU ROMANEE,1979,Secondhand,"Saint-Malo, France",10.2m,3.52m,6,,,"€30,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/181785,2026-12-17,voilier
+202177,DUFOUR,DUFOUR 36 CLASSIC,1999,Secondhand,"Gruissan, France",11m,3.77m,,,,"€49,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202177,2026-12-17,voilier
+201203,JEANNEAU,JEANNEAU SUN WAY 25,1994,Secondhand,France,7.7m,2.83m,4,,,"€5,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/201203,2026-12-17,voilier
+198751,JEANNEAU,JEANNEAU SUN ODYSSEY 36I,2007,Secondhand,"Concarneau, France",10.8m,365m,8,,,"€64,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198751,2026-12-17,voilier
+198856,BENETEAU,BENETEAU 50,1998,Secondhand,"Roma, Italy",14.48m,4.48m,11,,,"€97,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198856,2026-12-17,voilier
+187085,LAGOON,LAGOON 52 F,2014,Secondhand,"TURCHIA, Türkiye",15.94m,8.74m,4,,,"€450,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/187085,2026-12-17,voilier
+197973,NICHOLSON,NICHOLSON 38,1968,Secondhand,"Toulon, France",11.44m,3.13m,,,,"€29,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/197973,2026-12-17,voilier
+200991,DUFOUR,DUFOUR GIB SEA 362,1992,Secondhand,"Le Grau-du-Roi, France",10.9m,3.55m,8,,,"€36,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200991,2026-12-17,voilier
+200323,JEANNEAU,JEANNEAU SUN ODYSSEY 410,2020,Secondhand,"Alimos, Greece",12.02m,3.99m,6,,,"€175,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/200323,2026-12-17,voilier
+198305,BENETEAU,BENETEAU FIRST 24,1983,Secondhand,"Vigo, Spain",7.35m,2.49m,6,,,"€11,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198305,2026-12-17,voilier
+186743,NAB,NAB 32,1976,Secondhand,"Palma  de Mallorca, Spain",9.76m,3.05m,,,,"€17,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/186743,2026-12-17,voilier
+202690,HANSE,HANSE 315,2018,Secondhand,"Agde, France",9.62m,3.35m,,,,"€89,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202690,2026-12-17,voilier
+188070,COMAR,COMAR COMET 33,2007,Secondhand,"Fiumicino, Italy",9.99m,3.29m,,,,"€55,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/188070,2026-12-17,voilier
+181992,LAGOON,LAGOON 42,2020,Secondhand,"Vieste, Italy",12.8m,7.68m,,,,"€425,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/181992,2026-12-17,voilier
+178847,JEANNEAU,JEANNEAU SUN ODYSSEY 410,2020,Secondhand,"Lefkáda, Greece",12.35m,3.99m,5,,,"€195,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/178847,2026-12-17,voilier
+178266,BENETEAU,BENETEAU FIRST 31.7,2006,Secondhand,"Saint-Raphaël, France",9.5m,3.23m,,,,"€39,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/178266,2026-12-17,voilier
+159023,LAGOON,LAGOON 450 F,2014,Secondhand,"Canet-en-Roussillon, France",13.96m,7.87m,3,,,"€395,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/159023,2026-12-17,voilier
+202772,MOODY,MOODY 36 CC,1981,Secondhand,"Port-Saint-Louis-du-Rhône, France",10.97m,3.76m,6,,,"€29,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202772,2026-12-17,voilier
+201956,NEPTUNE,NEPTUNE 33,1975,Secondhand,"Chichester, United Kingdom",9.98m,3.35m,4,,,"€17,874 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/201956,2026-12-17,voilier
+200673,BAVARIA,BAVARIA 42 MATCH,2006,Secondhand,Guadeloupe,12.46m,3.74m,4,,,"€49,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200673,2026-12-17,voilier
+199228,HANSE,HANSE 388,2019,Secondhand,"Dubrovnik, Croatia",11.4m,3.9m,8,,,"€124,800 excluding tax",https://www.bandofboats.com/en/boats-for-sale/199228,2026-12-17,voilier
+199023,DUFOUR,DUFOUR GIB SEA 84,1984,Secondhand,"La Rochelle, France",8.4m,3.05m,,,,"€12,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199023,2026-12-17,voilier
+198348,ELAN,ELAN 31,2006,Secondhand,"Brittany, France",9.4m,3.2m,,,,"€49,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198348,2026-12-17,voilier
+198002,MOODY,MOODY 33,1983,Secondhand,"Athens, Greece",10m,3.5m,,,,"€18,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/198002,2026-12-17,voilier
+196925,JEANNEAU,JEANNEAU SUN ODYSSEY 36I,2009,Secondhand,"Le Lavandou, France",10.69m,3.59m,6,,,"€76,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/196925,2026-12-17,voilier
+196745,GOELETTE,GOELETTE 50,1979,Secondhand,France,15.3m,4.68m,83,,,"€99,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/196745,2026-12-17,voilier
+196499,BENETEAU,BENETEAU FIRST 36S7,1995,Secondhand,"Var, France",10.49m,3.8m,6,,,"€33,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/196499,2026-12-17,voilier
+191997,BENETEAU,BENETEAU OCEANIS 54,2013,Secondhand,Greece,17.12m,5m,6,,,"€175,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/191997,2026-12-17,voilier
+191162,LAGOON,LAGOON 42,2017,Secondhand,"Split, Croatia",12.8m,7.7m,,,,"€250,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/191162,2026-12-17,voilier
+182429,LAGOON,LAGOON 421,2011,Secondhand,"Latium, Italy",12.61m,7.5m,10,,,"€199,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/182429,2026-12-17,voilier
+180624,BENETEAU,BENETEAU FIRST 31.7,2005,Secondhand,France,9.61m,3.23m,,,,"€46,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/180624,2026-12-17,voilier
+161760,BALI,BALI 4.5,2017,Secondhand,Croatia,13.6m,7.42m,11,,,"€299,500 excluding tax",https://www.bandofboats.com/en/boats-for-sale/161760,2026-12-17,voilier
+148773,ATLANTIC,ATLANTIC 61,1993,Secondhand,Greece,20m,5m,12,,,"€75,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/148773,2026-12-17,voilier
+202728,HALLBERG,HALLBERG RASSY 40,2004,Secondhand,"Lagos, Portugal",12.4m,3.82m,,,,"€240,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202728,2026-12-17,voilier
+200508,DUFOUR,DUFOUR 405 GRAND LARGE,2009,Secondhand,"Palavas-les-Flots, France",11.9m,3.98m,,,,"€109,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200508,2026-12-17,voilier
+200499,LAGOON,LAGOON 57,1999,Secondhand,"Basilicata, Italy",17m,9.2m,8,,,"€300,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200499,2026-12-17,voilier
+198185,LAGOON,LAGOON 450 F,2013,Secondhand,"Split, Croatia",13.96m,7.87m,,,,"€315,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/198185,2026-12-17,voilier
+197718,BAVARIA,BAVARIA VISION 46,2007,Secondhand,"Valencia, Spain",15.7m,4.49m,6,,,"€149,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/197718,2026-12-17,voilier
+197576,BAVARIA,BAVARIA 36 HOLIDAY,1998,Secondhand,"Préveza, Greece",11.18m,3.7m,,,,"€46,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/197576,2026-12-17,voilier
+196457,JEANNEAU,JEANNEAU SUN WAY 29,1992,Secondhand,"Saint-Raphaël, France",8.5m,2.99m,,,,"€18,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/196457,2026-12-17,voilier
+196206,JEANNEAU,JEANNEAU SUN ODYSSEY 410,2021,Secondhand,"Tuscany, Italy",11.99m,3.99m,8,,,"€187,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/196206,2026-12-17,voilier
+177685,HALLBERG,HALLBERG RASSY 36 MK II,1995,Secondhand,"Binic-Étables-sur-Mer, France",11.31m,3.55m,,,,"€100,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/177685,2026-12-17,voilier
+190547,SALONA,SALONA 40,2004,Secondhand,"Frederiksværk, Denmark",11.99m,4m,8,,,"€98,977 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/190547,2026-12-17,voilier
+190183,BOREAL,BOREAL 44,2014,Secondhand,"Port-Jérôme-sur-Seine, France",13m,4m,8,,,"€500,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/190183,2026-12-17,voilier
+189512,NAUTICAT,NAUTICAT 33,1975,Secondhand,"La Grande-Motte, France",10.1m,3.36m,6,,,"€16,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/189512,2026-12-17,voilier
+189502,JEANNEAU,JEANNEAU YACHTS 64,2016,Secondhand,"Swanwick, United Kingdom",20.2m,5.4m,,,,"€896,689 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/189502,2026-12-17,voilier
+189310,JEANNEAU,JEANNEAU SUN ODYSSEY 50 DS,2010,Secondhand,"Marseille, France",15.07m,4.49m,6,,,"€169,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/189310,2026-12-17,voilier
+188676,BAVARIA,BAVARIA 38,1997,Secondhand,"Brittany, France",11.7m,3.87m,,,,"€52,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/188676,2026-12-17,voilier
+188321,DELPHIA,DELPHIA 28 SPORT,2007,Secondhand,"La Rochelle, France",8.83m,2.95m,,,,"€25,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/188321,2026-12-17,voilier
+187599,SUPER,SUPER MARAMU 53,1991,Secondhand,"Split, Croatia",16.72m,4.6m,7,,,"€139,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/187599,2026-12-17,voilier
+184381,JEANNEAU,JEANNEAU SUN ODYSSEY 45 DS,2011,Secondhand,"Hamble, United Kingdom",13.75m,4.37m,,,,"€161,404 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/184381,2026-12-17,voilier
+179702,JEANNEAU,JEANNEAU SUN ODYSSEY 410,2020,Secondhand,"Saint-Mandrier-sur-Mer, France",11.99m,3.99m,8,,,"€169,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/179702,2026-12-17,voilier
+177777,BENETEAU,BENETEAU FIRST 210 SPIRIT,1995,Secondhand,"Pouliguen, France",6.47m,2.48m,,,,"€8,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/177777,2026-12-17,voilier
+169628,LAGOON,LAGOON 450 F,2015,Secondhand,"Šibenik, Croatia",13.96m,7.84m,12,,,"€280,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/169628,2026-12-17,voilier
+167258,BRENTA,BRENTA 55,2003,Secondhand,"Rostock, Germany",17.1m,4.4m,6,,,"€180,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/167258,2026-12-17,voilier
+158254,VANCOUVER,VANCOUVER 27,1980,Secondhand,Italy,8.23m,2.64m,5,,,"€44,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/158254,2026-12-17,voilier
+139602,LAGOON,LAGOON 450 F,2013,Secondhand,"Grimaud, France",13.96m,7.87m,6,,,"€379,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/139602,2026-12-17,voilier
+199560,PUNCH,PUNCH 50,2009,Secondhand,"Le Marin, Martinique",14.9m,8.2m,8,,,"€129,500 excluding tax",https://www.bandofboats.com/en/boats-for-sale/199560,2026-12-17,voilier
+202507,DUFOUR,DUFOUR GIB SEA 33,1977,Secondhand,"Toulon, France",9.9m,3.45m,4,,,"€20,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202507,2026-12-17,voilier
+195072,FOUNTAIN,FOUNTAIN PAJOT 37,1991,Secondhand,"Ayamonte, Spain",11m,6m,8,,,"€87,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/195072,2026-12-17,voilier
+198478,TRIDENT,TRIDENT 80,1977,Secondhand,Greece,8m,2.9m,,,,"€4,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198478,2026-12-17,voilier
+195082,BAVARIA,BAVARIA 42,2001,Secondhand,"Gruissan, France",13.4m,3.95m,6,,,"€52,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/195082,2026-12-17,voilier
+180857,DUFOUR,DUFOUR 385 GRAND LARGE,2007,Secondhand,"La Seyne-sur-Mer, France",12m,3.93m,3,,,"€69,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/180857,2026-12-17,voilier
+198874,MOODY,MOODY 419,1984,Secondhand,"Ravenna, Italy",12.75m,4.01m,6,,,"€55,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198874,2026-12-17,voilier
+198442,LOKKI,LOKKI MOINARD,1997,Secondhand,"Grimaud, France",9.6m,2.4m,4,,,"€12,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198442,2026-12-17,voilier
+195152,JEANNEAU,JEANNEAU SUN ODYSSEY 49 DS,2007,Secondhand,"Camargo, Spain",14.98m,4.49m,,,,€155 excluding tax,https://www.bandofboats.com/en/boats-for-sale/195152,2026-12-17,voilier
+199681,BENETEAU,BENETEAU FIRST 210 SPIRIT,1994,Secondhand,"Trébeurden, France",6.2m,2.48m,4,,,"€4,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199681,2026-12-17,voilier
+199442,X-99,X-99,1986,Secondhand,"Saint-Genis-Pouilly, France",10m,2.99m,8,,,"€14,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199442,2026-12-17,voilier
+196811,TRIMARAN,TRIMARAN,2007,Secondhand,"Calais, France",12m,8m,7,,,"€43,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/196811,2026-12-17,voilier
+178857,TRIREME,TRIREME 43,1981,Secondhand,"Le Marin, Martinique",13.6m,4.23m,,,,"€49,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/178857,2026-12-17,voilier
+184951,OUTREMER,OUTREMER 40,1996,Secondhand,"Le Marin, Martinique",11.99m,6.2m,,,,"€128,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/184951,2026-12-17,voilier
+85803,KETCH,KETCH 50,1974,Secondhand,"Roda de Berà, Spain",15m,4m,10,,,"€28,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/85803,2026-12-17,voilier
+200561,BENETEAU,BENETEAU FIRST 211,2000,Secondhand,"Ameglia, Italy",6.4m,2.48m,,,,"€12,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200561,2026-12-17,voilier
+195926,BENETEAU,BENETEAU IDYLLE 11.50,1984,Secondhand,"Gruissan, France",11.52m,3.7m,,,,"€23,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/195926,2026-12-17,voilier
+174217,FARE,FARE 42,2000,Secondhand,"Frossay, France",12.9m,4.3m,4,,,"€70,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/174217,2026-12-17,voilier
+202118,ALBIN,ALBIN BALLAD,1971,Secondhand,"Roche-Bernard, France",9.1m,3m,5,,,"€11,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202118,2026-12-17,voilier
+197741,ELAN,ELAN IMPRESSION 45,2015,Secondhand,"Masnou, Spain",13.4m,4.18m,,,,"€116,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/197741,2026-12-17,voilier
+196292,MATTEI,MATTEI GENTILI NEDO CUSTOM 41,1991,Secondhand,"Imperia, Italy",11.98m,3.7m,4,,,"€22,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/196292,2026-12-17,voilier
+200607,NG,NG YACHTS 66,2017,Secondhand,"Athens, Greece",20m,9m,10,,,"€985,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200607,2026-12-17,voilier
+175094,SUNREEF,SUNREEF 60,2024,Secondhand,"Φετίγιε, Türkiye",18.43m,10.2m,12,,,"€3,980,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/175094,2026-12-17,voilier
+160169,JEANNEAU,JEANNEAU SUN ODYSSEY 51,1992,Secondhand,"Le Marin, Martinique",15.35m,4.85m,,,,"€79,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/160169,2026-12-17,voilier
+199656,FOLIE,FOLIE DOUCE,1972,Secondhand,"Agde, France",9m,3m,3,,,"€5,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199656,2026-12-17,voilier
+199321,JPK,JPK 960,2003,Secondhand,"Saint Martin, St. Martin",9.6m,3.48m,8,,,"€65,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199321,2026-12-17,voilier
+189658,COMAR,COMAR COMET 111,1982,Secondhand,"Comacchio, Italy",11.02m,3.6m,8,,,"€27,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/189658,2026-12-17,voilier
+178070,BENETEAU,BENETEAU OCEANIS 430,1989,Secondhand,"East Attica, Greece",12.96m,4.22m,6,,,"€54,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/178070,2026-12-17,voilier
+114625,CRAGLIETTO,CRAGLIETTO CHANCE 29,1978,Secondhand,"Fiumicino, Italy",9.15m,2.74m,,,,€1 incl. VAT,https://www.bandofboats.com/en/boats-for-sale/114625,2026-12-17,voilier
+202277,LAVEZZI,LAVEZZI 40,2004,Secondhand,Guadeloupe,11.9m,6.5m,8,,,"€159,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/202277,2026-12-17,voilier
+199948,COMAR,COMAR COMET 303,1989,Secondhand,"Chiavari, Italy",9.5m,3.1m,,,,"€26,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199948,2026-12-17,voilier
+199507,META,META 33 OUTREMER,2005,Secondhand,Indonesia,10.1m,3.4m,,,,"€56,208 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199507,2026-12-17,voilier
+197321,LEVRIER,LEVRIER DES MERS,1991,Secondhand,"Kos, Greece",16.15m,4.5m,8,,,"€159,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/197321,2026-12-17,voilier
+199424,BOWMAN,BOWMAN 26,1969,Secondhand,"Povoa de Varzim, Portugal",7.92m,2.44m,4,,,"€7,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199424,2026-12-17,voilier
+193371,LAGOON,LAGOON 43,2026,New,"Barcelona, Spain",13.85m,7.69m,3,,,"€590,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/193371,2026-12-17,voilier
+193226,MELODY,MELODY,1979,Secondhand,"Douarnenez, France",10.25m,3.38m,8,,,"€18,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/193226,2026-12-17,voilier
+193137,GERMAN,GERMAN FRERS 42,1977,Secondhand,"Fiumicino, Italy",12.7m,3.82m,,,,"€23,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/193137,2026-12-17,voilier
+185025,ALPA,ALPA 950,1976,Secondhand,"Ravenna, Italy",10m,2.97m,,,,"€12,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/185025,2026-12-17,voilier
+199436,LEVRIER,LEVRIER DES MERS,1991,Secondhand,"Kos, Greece",15.15m,4.5m,8,,,"€125,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199436,2026-12-17,voilier
+199535,BENETEAU,BENETEAU FIRST 29,1984,Secondhand,"Agde, France",9m,3.02m,,,,"€17,300 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199535,2026-12-17,voilier
+198217,APHRODITE,APHRODITE 101,1990,Secondhand,"Bourg, France",9.95m,2.4m,6,,,"€15,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198217,2026-12-17,voilier
+198573,SIGMA,SIGMA 38,1990,Secondhand,"Gruissan, France",11.58m,3.7m,,,,"€33,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198573,2026-12-17,voilier
+196493,JEANNEAU,JEANNEAU SUN ODYSSEY 42.2,1998,Secondhand,"Vigo, Spain",12.83m,4.1m,6,,,"€55,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/196493,2026-12-17,voilier
+192240,DUFOUR,DUFOUR 425 GRAND LARGE,2008,Secondhand,"La Rochelle, France",12.9m,4.16m,,,,"€90,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/192240,2026-12-17,voilier
+184180,DUFOUR,DUFOUR 43 CLASSIC,1999,Secondhand,"Valencia, Spain",13.4m,4.3m,4,,,"€58,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/184180,2026-12-17,voilier
+140363,V,V BOTTOM 33,2020,Secondhand,"Fiumicino, Italy",10.41m,3.48m,,,,"€28,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/140363,2026-12-17,voilier
+202925,JEANNEAU,JEANNEAU SUN ODYSSEY 35,2004,Secondhand,"La Rochelle, France",10.75m,3.47m,4,,,"€58,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202925,2026-12-17,voilier
+202883,MAHÉ,MAHÉ 36 EVOLUTION,2010,Secondhand,"Le Marin, Martinique",11m,5.9m,,,,"€149,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202883,2026-12-17,voilier
+202824,DUFOUR,DUFOUR 460,2019,Secondhand,"Port-Saint-Louis-du-Rhône, France",14.15m,4.5m,12,,,"€150,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/202824,2026-12-17,voilier
+202107,BENETEAU,BENETEAU OCEANIS 34,2008,Secondhand,"Athens, Greece",9.99m,3.65m,6,,,"€38,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202107,2026-12-17,voilier
+202130,ALUBAT,ALUBAT OVNI 36,1998,Secondhand,"Saint-Malo, France",11.55m,3.75m,,,,"€115,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202130,2026-12-17,voilier
+201597,BENETEAU,BENETEAU OCEANIS 350,1987,Secondhand,"Paimpol, France",10.3m,3.43m,6,,,"€34,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/201597,2026-12-17,voilier
+199498,DUFOUR,DUFOUR 48,1996,Secondhand,"Carentan les Marais, France",14.63m,4.4m,8,,,"€99,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199498,2026-12-17,voilier
+199057,RAVELL,RAVELL REGENT,1972,Secondhand,"Masnou, Spain",11m,3.13m,7,,,"€29,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199057,2026-12-17,voilier
+197391,CNB,CNB 76,1993,Secondhand,"Pisa, Italy",23.16m,6.04m,,,,"€690,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/197391,2026-12-17,voilier
+197214,TAYANA,TAYANA 37 CUTTER,1979,Secondhand,"Porto, Portugal",11.18m,3.5m,6,,,"€34,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/197214,2026-12-17,voilier
+197038,ALUBAT,ALUBAT OVNI 435 DI,2001,Secondhand,"La Rochelle, France",13.37m,4.22m,,,,"€220,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/197038,2026-12-17,voilier
+196378,TURBO,TURBO 950,2000,Secondhand,"Saint-Malo, France",10.35m,3.7m,6,,,"€45,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/196378,2026-12-17,voilier
+191076,NAUTICAT,NAUTICAT 33,1986,Secondhand,"Póvoa de Varzim, Portugal",10.1m,3.31m,6,,,"€94,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/191076,2026-12-17,voilier
+190519,GRAND,GRAND CAP,1977,Secondhand,"Cherbourg-en-Cotentin, France",7.22m,2.49m,4,,,"€4,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/190519,2026-12-17,voilier
+138223,BIANCA,BIANCA NUBA II,1985,Secondhand,"Barcelona, Spain",13.29m,4.1m,8,,,"€39,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/138223,2026-12-17,voilier
+174073,OHLSON,OHLSON 35,1982,Secondhand,"Frossay, France",10.52m,3.2m,3,,,"€35,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/174073,2026-12-17,voilier
+202184,BAVARIA,BAVARIA 41,2002,Secondhand,"La Rochelle, France",12.55m,3.99m,,,,"€49,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202184,2026-12-17,voilier
+195922,DJANGO,DJANGO 7.70,2010,Secondhand,"Saint-Malo, France",7.85m,3m,,,,"€59,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/195922,2026-12-17,voilier
+191964,JAVELIN,JAVELIN 30,1973,Secondhand,"Masnou, Spain",9.5m,2.79m,2,,,"€18,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/191964,2026-12-17,voilier
+186905,DUFOUR,DUFOUR 31,1977,Secondhand,"Royan, France",9.45m,3.2m,6,,,"€20,947 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/186905,2026-12-17,voilier
+185374,BENETEAU,BENETEAU FIRST 36.7,2005,Secondhand,"Cherbourg-en-Cotentin, France",10.98m,3.45m,6,,,"€52,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/185374,2026-12-17,voilier
+176149,DUFOUR,DUFOUR GIB SEA 372 MASTER,1988,Secondhand,"Fiumicino, Italy",10.81m,3.65m,,,,"€36,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/176149,2026-12-17,voilier
+160784,LAGOON,LAGOON 400,2011,Secondhand,"Pomer, Croatia",11.97m,7.25m,,,,"€208,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/160784,2026-12-17,voilier
+158138,OLYMPIC,OLYMPIC QUEEN 41,1985,Secondhand,"Athens, Greece",12.2m,3.4m,8,,,"€36,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/158138,2026-12-17,voilier
+202829,BENETEAU,BENETEAU OCEANIS 43,2010,Secondhand,"Marseille, France",13.1m,4.12m,8,,,"€135,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202829,2026-12-17,voilier
+202538,POGO,POGO 30,2014,Secondhand,"Lorient, France",9.14m,3.7m,6,,,"€95,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202538,2026-12-17,voilier
+200894,LAGOON,LAGOON 420,2008,Secondhand,"Papeete, French Polynesia",12.61m,7.5m,6,,,"€209,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200894,2026-12-17,voilier
+200092,DUFOUR,DUFOUR 405 GRAND LARGE,2009,Secondhand,"Nice, France",11.98m,3.96m,6,,,"€135,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200092,2026-12-17,voilier
+200265,BAVARIA,BAVARIA CRUISER 41 S,2017,Secondhand,"Vodice, Croatia",12.35m,3.96m,8,,,"€77,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/200265,2026-12-17,voilier
+199942,RM,RM 1050,2005,Secondhand,"La Rochelle, France",10.5m,3.95m,,,,"€95,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199942,2026-12-17,voilier
+199580,JEANNEAU,JEANNEAU SUN ODYSSEY 47 CC,1998,Secondhand,"Le Marin, Martinique",14m,4.45m,6,,,"€105,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/199580,2026-12-17,voilier
+199316,JEANNEAU,JEANNEAU SUN 2000,2001,Secondhand,"Trébeurden, France",6.2m,2.55m,4,,,"€8,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199316,2026-12-17,voilier
+198995,WRIGHTON,WRIGHTON BILOUP 109,2016,Secondhand,"Saint-Mandrier-sur-Mer, France",10.7m,3.8m,,,,"€95,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198995,2026-12-17,voilier
+198872,BENETEAU,BENETEAU FIRST 35S5,1990,Secondhand,"Trieste, Italy",10.8m,3.6m,4,,,"€33,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198872,2026-12-17,voilier
+197856,MAXUS,MAXUS 24 EVO,2021,Secondhand,"Mandelieu-la-Napoule, France",7.35m,2.55m,,,,"€48,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/197856,2026-12-17,voilier
+197679,ERYD,ERYD 30,2007,Secondhand,"Ravenna, Italy",9m,2.35m,1,,,"€27,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/197679,2026-12-17,voilier
+197723,SUPER,SUPER ARLEQUIN,1973,Secondhand,"Trébeurden, France",9.2m,2.87m,,,,"€8,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/197723,2026-12-17,voilier
+196886,BENETEAU,BENETEAU OCEANIS 50,2010,Secondhand,"Palmas de Gran Canarias, Spain",15.11m,4.45m,7,,,"€145,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/196886,2026-12-17,voilier
+194500,CATANA,CATANA 46,1989,Secondhand,"Saint-Tropez, France",14.1m,7m,3,,,"€195,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/194500,2026-12-17,voilier
+193530,BAVARIA,BAVARIA 40,2001,Secondhand,"La Rochelle, France",12.7m,3.99m,6,,,"€61,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/193530,2026-12-17,voilier
+193325,NAUTICAT,NAUTICAT 33,1983,Secondhand,"Sète, France",10.99m,3.26m,,,,"€49,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/193325,2026-12-17,voilier
+191725,BENETEAU,BENETEAU OCEANIS 38.1,2019,Secondhand,"Kos, Greece",11.8m,3.99m,8,,,"€95,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/191725,2026-12-17,voilier
+191218,JEANNEAU,JEANNEAU SUN FAST 32,1997,Secondhand,"Saint-Malo, France",9.5m,3.3m,6,,,"€28,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/191218,2026-12-17,voilier
+190458,SWAN,SWAN 60,1996,Secondhand,"Olbia, Italy",18.85m,5.34m,,,,"€445,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/190458,2026-12-17,voilier
+167631,SOTO,SOTO 62,2006,Secondhand,"Barcelona, Spain",19m,5.05m,4,,,"€380,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/167631,2026-12-17,voilier
+188444,ETAP,ETAP 23 IL,1997,Secondhand,"Audierne, France",7.76m,2.49m,,,,"€9,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/188444,2026-12-17,voilier
+187694,HANSE,HANSE 320,2010,Secondhand,"La Rochelle, France",9.63m,3.3m,,,,"€45,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/187694,2026-12-17,voilier
+184827,KIRIE,KIRIE FEELING 416,1991,Secondhand,"La Rochelle, France",12.22m,4.2m,,,,"€65,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/184827,2026-12-17,voilier
+181717,JEANNEAU,JEANNEAU SUN SHINE 36,1983,Secondhand,"Vendres, France",11.8m,3.9m,,,,"€26,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/181717,2026-12-17,voilier
+181593,ALUBAT,ALUBAT CIGALE 18,2008,Secondhand,"Carrara, Italy",18.22m,5.24m,,,,"€420,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/181593,2026-12-17,voilier
+177737,BAVARIA,BAVARIA 40 CRUISER S,2012,Secondhand,"Pula, Croatia",12.35m,3.96m,8,,,"€77,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/177737,2026-12-17,voilier
+177157,PUMA,PUMA 32,1979,Secondhand,"Dénia, Spain",8.67m,3.1m,4,,,"€17,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/177157,2026-12-17,voilier
+172040,FELTZ,FELTZ SKORPION II,1984,Secondhand,"Castelldefels, Spain",11.74m,3.68m,4,,,"€45,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/172040,2026-12-17,voilier
+166520,ELAN,ELAN 37 PERFORMANCE,2007,Secondhand,"Castellón de la Plana, Spain",11.33m,3.65m,,,,"€69,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/166520,2026-12-17,voilier
+161172,KETCH,KETCH STEEL 59,1952,Secondhand,"Roma, Italy",17.94m,4.95m,9,,,"€50,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/161172,2026-12-17,voilier
+141063,BUG,BUG EYE SCHOONER,1986,Secondhand,"Fiumicino, Italy",18m,4.3m,9,,,"€150,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/141063,2026-12-17,voilier
+120960,ALPA,ALPA 15,1967,Secondhand,"La Spezia, Italy",14.7m,3.6m,6,,,"€65,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/120960,2026-12-17,voilier
+202926,RM,RM 1060,2011,Secondhand,"Sitges, Spain",10.57m,3.99m,4,,,"€169,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202926,2026-12-17,voilier
+202784,BENETEAU,BENETEAU 57,2008,Secondhand,Malta,17.8m,4.93m,,,,"€375,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202784,2026-12-17,voilier
+202821,JEANNEAU,JEANNEAU SUN ODYSSEY 469,2015,Secondhand,"Port-Saint-Louis-du-Rhône, France",14.05m,4.49m,10,,,"€120,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/202821,2026-12-17,voilier
+202702,SHAMROCK,SHAMROCK 950,1992,Secondhand,"Saint-Vaast-la-Hougue, France",9.51m,2.49m,6,,,"€19,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202702,2026-12-17,voilier
+201509,DEHLER,DEHLER 31 TOP,1990,Secondhand,"Civitavecchia, Italy",9.4m,3.05m,6,,,"€32,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/201509,2026-12-17,voilier
+201559,WAUQUIEZ,WAUQUIEZ 48 PILOT SALOON,2017,Secondhand,"Le Grau-du-Roi, France",14.77m,4.61m,,,,"€525,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/201559,2026-12-17,voilier
+200276,JONGERT,JONGERT 2200,2006,Secondhand,"Torrevieja, Spain",22.6m,6.25m,8,,,"€1,400,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200276,2026-12-17,voilier
+199147,DUFOUR,DUFOUR GIB SEA 77,1981,Secondhand,"Agde, France",7.92m,2.77m,5,,,"€9,400 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199147,2026-12-17,voilier
+199144,NEPTUNE,NEPTUNE 22,1973,Secondhand,"Bracciano, Italy",7m,2.5m,4,,,"€4,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199144,2026-12-17,voilier
+199451,LUCIA,LUCIA 40,2019,Secondhand,"Calvi, France",11.73m,6.63m,,,,"€280,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199451,2026-12-17,voilier
+199244,CHANCE,CHANCE 37,1972,Secondhand,"Arzon, France",11.25m,3.2m,4,,,"€60,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199244,2026-12-17,voilier
+198444,DERIVEUR,DERIVEUR BOIS VERNI,1960,Secondhand,France,,,,,,"€5,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198444,2026-12-17,voilier
+198934,FISHER,FISHER 30,1975,Secondhand,"Binic-Étables-sur-Mer, France",9.15m,2.85m,3,,,"€24,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198934,2026-12-17,voilier
+192645,JEANNEAU,JEANNEAU SUN ODYSSEY 52.2,2000,Secondhand,"Leucate, France",15.39m,4.85m,,,,"€120,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/192645,2026-12-17,voilier
+198298,WATERLINE,WATERLINE 300 DAY DREAM,2002,Secondhand,"Flotte, France",9.2m,2.54m,4,,,"€28,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198298,2026-12-17,voilier
+198170,BEAUFORT,BEAUFORT 16,1973,Secondhand,"Martigues, France",15.85m,4.32m,5,,,"€98,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198170,2026-12-17,voilier
+198158,BAVARIA,BAVARIA CRUISER 46,2020,Secondhand,"Pula, Croatia",14.27m,4.35m,9,,,"€125,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/198158,2026-12-17,voilier
+197859,BENETEAU,BENETEAU OCEANIS 473 CLIPPER,2002,Secondhand,"Llucmajor, Spain",14.3m,4.31m,,,,"€159,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/197859,2026-12-17,voilier
+197468,WAUQUIEZ,WAUQUIEZ 43,1977,Secondhand,"Lisboa, Portugal",13.03m,4.17m,,,,"€75,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/197468,2026-12-17,voilier
+196944,BENETEAU,BENETEAU FIRST 35 GTE,1980,Secondhand,"Trébeurden, France",10.36m,3.14m,,,,"€19,898 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/196944,2026-12-17,voilier
+195661,VAGABOND,VAGABOND 33 KETCH,1977,Secondhand,"Porto Tolle, Italy",9.97m,3.2m,2,,,"€25,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/195661,2026-12-17,voilier
+192707,VIA,VIA 42,1984,Secondhand,"Frossay, France",12.6m,4.04m,,,,"€115,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/192707,2026-12-17,voilier
+191223,BENETEAU,BENETEAU OCEANIS 50,2009,Secondhand,Greece,15.48m,4.48m,11,,,"€109,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/191223,2026-12-17,voilier
+191600,BENETEAU,BENETEAU FIRST 26 LIFTING KEEL,1985,Secondhand,"Gruissan, France",7.75m,2.8m,4,,,"€12,700 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/191600,2026-12-17,voilier
+187982,BENETEAU,BENETEAU OCEANIS 311 CLIPPER DL,2004,Secondhand,"La Forêt-Fouesnant, France",9.85m,3.23m,7,,,"€42,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/187982,2026-12-17,voilier
+184909,SOLENT,SOLENT ARTHUR ROBB 54,1970,Secondhand,Italy,16.28m,3.96m,6,,,"€75,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/184909,2026-12-17,voilier
+184555,BENETEAU,BENETEAU OCEANIS 523 CLIPPER,2005,Secondhand,"Le Marin, Martinique",16.2m,4.88m,,,,"€150,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/184555,2026-12-17,voilier
+168284,CORONADO,CORONADO 35 KETCH,1976,Secondhand,"Trébeurden, France",10.7m,3.07m,6,,,"€25,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/168284,2026-12-17,voilier
+180835,ELAN,ELAN 320,2014,Secondhand,"Olbia, Italy",9.55m,3.22m,4,,,"€97,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/180835,2026-12-17,voilier
+176614,FORMOSA,FORMOSA 50,1986,Secondhand,"San Javier, Spain",14.85m,4.25m,6,,,"€55,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/176614,2026-12-17,voilier
+173523,CORNISH,CORNISH CRABBER 22,2011,Secondhand,"Crozon, France",8.2m,2.5m,4,,,"€39,900 excluding tax",https://www.bandofboats.com/en/boats-for-sale/173523,2026-12-17,voilier
+160545,BAVARIA,BAVARIA 37 CRUISER,2006,Secondhand,"Saint-Quay-Portrieux, France",11.35m,3.8m,8,,,"€55,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/160545,2026-12-17,voilier
+130280,BENETEAU,BENETEAU OCEANIS 473 CLIPPER,2001,Secondhand,"Porto Lagos, Greece",14.3m,4.31m,,,,"€80,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/130280,2026-12-17,voilier
+142372,DUFOUR,DUFOUR 350 GRAND LARGE,2015,Secondhand,"Port-Saint-Louis-du-Rhône, France",10.28m,3.54m,,,,"€79,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/142372,2026-12-17,voilier
+190454,JEANNEAU,JEANNEAU SUN ODYSSEY 54 DS,2004,Secondhand,Grenade,16.38m,4.89m,3,,,"€139,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/190454,2026-12-17,voilier
+202830,BENETEAU,BENETEAU FIRST 27,1979,Secondhand,"Gruissan, France",8.4m,3m,,,,"€9,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202830,2026-12-17,voilier
+185100,BAVARIA,BAVARIA 42 CRUISER,2006,Secondhand,"Kos, Greece",12.99m,3.99m,6,,,"€70,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/185100,2026-12-17,voilier
+202710,RM,RM 970,2018,Secondhand,"La Rochelle, France",10.57m,3.7m,,,,"€173,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202710,2026-12-17,voilier
+196822,JEANNEAU,JEANNEAU SUN LIGHT 30,1989,Secondhand,"Valencia, Spain",9.15m,3.23m,,,,"€24,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/196822,2026-12-17,voilier
+202443,BENETEAU,BENETEAU OCEANIS 41,2012,Secondhand,"Dunkerque, France",11.97m,4.2m,,,,"€129,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202443,2026-12-17,voilier
+202336,JEANNEAU,JEANNEAU SUN ODYSSEY 45.2,1999,Secondhand,French Polynesia,14.15m,4.48m,8,,,"€110,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202336,2026-12-17,voilier
+194870,CLASSIS,CLASSIS 39 SIR ARTHUR,1981,Secondhand,"Licata, Italy",11.7m,3.9m,6,,,"€45,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/194870,2026-12-17,voilier
+201088,BENETEAU,BENETEAU OCEANIS 323 CLIPPER,2004,Secondhand,"Pornic, France",10.01m,3.27m,6,,,"€48,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/201088,2026-12-17,voilier
+200763,BENETEAU,BENETEAU OCEANIS 350,1989,Secondhand,"Masnou, Spain",10.3m,3.43m,6,,,"€29,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200763,2026-12-17,voilier
+200609,NAUTICART,NAUTICART 6 ARMONIA,1998,Secondhand,"Beaulieu-sur-Mer, France",6m,2.32m,,,,"€8,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200609,2026-12-17,voilier
+200086,BENETEAU,BENETEAU IDYLLE 10.50,1986,Secondhand,"Brest, France",10.5m,3.34m,6,,,"€27,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200086,2026-12-17,voilier
+200379,BENETEAU,BENETEAU FIRST 25.7 LIFTING KEEL,2008,Secondhand,"Sables-d'Olonne, France",7.9m,2.76m,5,,,"€32,300 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200379,2026-12-17,voilier
+200271,MOODY,MOODY 45 DS,2011,Secondhand,"Menton, France",13.72m,4.57m,6,,,"€395,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200271,2026-12-17,voilier
+200272,DUFOUR,DUFOUR GIB SEA 96,1984,Secondhand,"Gruissan, France",10.4m,3.32m,,,,"€21,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200272,2026-12-17,voilier
+199677,GRAND,GRAND SOLEIL 37,1998,Secondhand,"Masnou, Spain",11.6m,3.78m,6,,,"€69,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199677,2026-12-17,voilier
+199423,JEANNEAU,JEANNEAU SUN ODYSSEY 33I,2014,Secondhand,"La Rochelle, France",9.96m,3.42m,,,,"€68,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199423,2026-12-17,voilier
+199146,BENETEAU,BENETEAU CYCLADES 43.3,2005,Secondhand,"Saint-Malo, France",13.26m,4.43m,,,,"€95,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199146,2026-12-17,voilier
+199056,BENETEAU,BENETEAU CYCLADES 39.3,2005,Secondhand,"Gruissan, France",11.97m,3.95m,,,,"€75,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199056,2026-12-17,voilier
+198937,BAVARIA,BAVARIA 36 CRUISER,2003,Secondhand,"Masnou, Spain",10.96m,3.59m,6,,,"€49,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198937,2026-12-17,voilier
+198310,FA,FA GROUP CRUISER 78,2026,Secondhand,"La Spezia, Italy",23.98m,6.75m,10,,,"€1,900,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198310,2026-12-17,voilier
+198564,DROMOR,DROMOR 12 APOLLO PLUS,1990,Secondhand,"Πειραιάς, Greece",12m,3.48m,8,,,"€25,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198564,2026-12-17,voilier
+198738,NAUTICAT,NAUTICAT 33,1991,Secondhand,"La Rochelle, France",11.8m,3.26m,,,,"€72,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198738,2026-12-17,voilier
+198718,KIRIE,KIRIE FEELING 32 DI,2001,Secondhand,"Granville, France",9.68m,3.42m,6,,,"€66,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198718,2026-12-17,voilier
+198724,MOODY,MOODY 31 S,1994,Secondhand,"Barneville-Carteret, France",9.68m,3.3m,,,,"€38,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198724,2026-12-17,voilier
+198155,COMAR,COMAR COMET 38,2001,Secondhand,"Chioggia, Italy",11.48m,3.74m,6,,,"€60,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198155,2026-12-17,voilier
+198090,RM,RM 1060,2013,Secondhand,"La Rochelle, France",11.1m,3.99m,,,,"€128,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198090,2026-12-17,voilier
+197476,WRIGHTON,WRIGHTON BILOUP 78,2017,Secondhand,"Valras-Plage, France",7.8m,2.55m,,,,"€35,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/197476,2026-12-17,voilier
+197396,GRAND,GRAND SOLEIL 46.3,1998,Secondhand,"Fiumicino, Italy",14.42m,4.4m,,,,"€119,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/197396,2026-12-17,voilier
+197301,J,J SEVEN (J 7),2025,Secondhand,"La Forêt-Fouesnant, France",7.04m,2.47m,2,,,"€49,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/197301,2026-12-17,voilier
+197390,DUFOUR,DUFOUR 27,1973,Secondhand,"Masnou, Spain",8.3m,2.79m,2,,,"€8,950 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/197390,2026-12-17,voilier
+196881,JEANNEAU,JEANNEAU YACHTS 54,2017,Secondhand,"Borik, Croatia",16.16m,4.92m,3,,,"€315,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/196881,2026-12-17,voilier
+196475,LAGOON,LAGOON 440,2008,Secondhand,"Roma, Italy",13.7m,7.66m,8,,,"€209,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/196475,2026-12-17,voilier
+196009,WAUQUIEZ,WAUQUIEZ 41 PILOT SALOON,2007,Secondhand,"La Rochelle, France",12.95m,4.04m,6,,,"€129,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/196009,2026-12-17,voilier
+195927,BALI,BALI CATSPACE,2020,Secondhand,"Agde, France",11.88m,6.55m,10,,,"€309,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/195927,2026-12-17,voilier
+195660,COMAR,COMAR COMET 375 ST,1988,Secondhand,"Fiumicino, Italy",11.5m,3.7m,8,,,"€36,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/195660,2026-12-17,voilier
+193467,DUFOUR,DUFOUR 385 GRAND LARGE,2005,Secondhand,"Lavagna, Italy",12m,3.7m,,,,"€75,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/193467,2026-12-17,voilier
+192089,JEANNEAU,JEANNEAU SUN ODYSSEY 34.2,2001,Secondhand,"Borriana/Burriana, Spain",10.3m,3.29m,,,,"€43,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/192089,2026-12-17,voilier
+191955,JEANNEAU,JEANNEAU SUN ODYSSEY 349,2021,Secondhand,"Lavagna, Italy",9.98m,3.44m,4,,,"€120,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/191955,2026-12-17,voilier
+190858,BENETEAU,BENETEAU FIRST 38,1983,Secondhand,"Torhout, Belgium",12.25m,3.9m,,,,"€32,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/190858,2026-12-17,voilier
+190376,DUFOUR,DUFOUR 455 GRAND LARGE,2007,Secondhand,"Cherbourg-en-Cotentin, France",13.76m,4.3m,6,,,"€129,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/190376,2026-12-17,voilier
+181443,KELT,KELT 9M,1982,Secondhand,"Port-Saint-Louis-du-Rhône, France",9.02m,3.1m,,,,"€28,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/181443,2026-12-17,voilier
+189953,BENETEAU,BENETEAU OCEANIS 373 CLIPPER,2005,Secondhand,"Salerno, Italy",11.25m,3.75m,6,,,"€64,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/189953,2026-12-17,voilier
+189517,SOLARIS,SOLARIS 40,2021,Secondhand,"La Spezia, Italy",13m,4.1m,,,,"€399,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/189517,2026-12-17,voilier
+188949,LAGOON,LAGOON 42,2018,Secondhand,"Saint-Raphaël, France",12.8m,7.7m,,,,"€299,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/188949,2026-12-17,voilier
+187593,LAGOON,LAGOON 42,2021,Secondhand,"Papeete, French Polynesia",12.8m,7.68m,8,,,"€430,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/187593,2026-12-17,voilier
+186864,ALUBAT,ALUBAT OVNI 43,1997,Secondhand,"Le Marin, Martinique",13m,4.3m,,,,"€130,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/186864,2026-12-17,voilier
+187223,SUN,SUN FIZZ,1981,Secondhand,"Roses, Spain",12.3m,3.85m,8,,,"€33,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/187223,2026-12-17,voilier
+186416,GRAND,GRAND SOLEIL 52 LC,2020,Secondhand,"Genoa, Italy",16.98m,4.9m,,,,"€770,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/186416,2026-12-17,voilier
+174125,LEISURE,LEISURE 23 SL,1983,Secondhand,"San Javier, Spain",6.8m,2.5m,3,,,"€6,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/174125,2026-12-17,voilier
+157531,DUFOUR,DUFOUR 44 PERFORMANCE,2004,Secondhand,"Imperia, Italy",13.67m,4.25m,8,,,"€100,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/157531,2026-12-17,voilier
+156610,RAIDER,RAIDER 35,1969,Secondhand,"Fiumicino, Italy",10.65m,3.2m,6,,,"€16,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/156610,2026-12-17,voilier
+156527,LAGOON,LAGOON 40,2019,Secondhand,"Olbia, Italy",11.74m,6.76m,8,,,"€220,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/156527,2026-12-17,voilier
+156528,LAGOON,LAGOON 380 S3,2019,Secondhand,"Salerno, Italy",11.55m,6.53m,8,,,"€170,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/156528,2026-12-17,voilier
+135351,EXCESS,EXCESS 11,2023,Secondhand,Croatia,11.42m,6.59m,10,,,"€269,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/135351,2026-12-17,voilier
+127794,MOODY,MOODY 38 CC,1993,Secondhand,"Cicladi, Greece",11.4m,3.85m,7,,,"€60,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/127794,2026-12-17,voilier
+202930,LM,LM 32,1982,Secondhand,"Masnou, Spain",9.75m,3.25m,2,,,"€29,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202930,2026-12-17,voilier
+202942,LLAUT,LLAUT,1967,Secondhand,"Cadaqués, Spain",6.9m,2.25m,4,,,"€30,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202942,2026-12-17,voilier
+202815,BENETEAU,BENETEAU FIRST 40.7,2000,Secondhand,"San Benedetto del Tronto, Italy",11.99m,3.75m,6,,,"€72,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202815,2026-12-17,voilier
+202827,JEANNEAU,JEANNEAU SUN ODYSSEY 479,2017,Secondhand,"Port-Saint-Louis-du-Rhône, France",14.43m,4.49m,10,,,"€140,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/202827,2026-12-17,voilier
+202514,RAPIER,RAPIER 400,2016,Secondhand,"Tahiti, French Polynesia",11.99m,6.7m,5,,,"€165,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/202514,2026-12-17,voilier
+202500,DUFOUR,DUFOUR 460,2018,Secondhand,"Port-Saint-Louis-du-Rhône, France",14.15m,4.5m,10,,,"€140,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/202500,2026-12-17,voilier
+202394,HANSE,HANSE 400 E,2006,Secondhand,"La Spezia, Italy",12.1m,4.04m,8,,,"€85,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202394,2026-12-17,voilier
+202270,COMAR,COMAR COMET 460,1986,Secondhand,"Falconara Marittima, Italy",13.7m,3.78m,6,,,"€62,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202270,2026-12-17,voilier
+202108,VIK,VIK 135,2020,Secondhand,"Arzal, France",13.7m,7.6m,4,,,"€390,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202108,2026-12-17,voilier
+200094,SUNREEF,SUNREEF 60,2024,Secondhand,"Marmaris, Türkiye",18.43m,10.2m,10,,,"€3,850,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/200094,2026-12-17,voilier
+200375,DUFOUR,DUFOUR 41,2027,New,"Athens, Greece",12.75m,4.3m,6,,,"€180,795 excluding tax",https://www.bandofboats.com/en/boats-for-sale/200375,2026-12-17,voilier
+201097,ELAN,ELAN IMPRESSION 45,2018,Secondhand,"Split, Croatia",13.85m,4.18m,10,,,"€119,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/201097,2026-12-17,voilier
+201092,SWAN,SWAN 68,1992,Secondhand,"Gaeta, Italy",21.13m,5.42m,,,,"€515,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/201092,2026-12-17,voilier
+200883,TOBAGO,TOBAGO 35,1998,Secondhand,"La Rochelle, France",10.67m,5.95m,,,,"€116,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200883,2026-12-17,voilier
+200882,ATTALIA,ATTALIA 32,1986,Secondhand,"Gruissan, France",9.7m,3.16m,,,,"€22,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200882,2026-12-17,voilier
+200881,BENETEAU,BENETEAU OCEANIS 350,1987,Secondhand,"San Javier, Spain",10.3m,3.43m,,,,"€25,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200881,2026-12-17,voilier
+200767,BENETEAU,BENETEAU OCEANIS 37,2008,Secondhand,"Dunkerque, France",11.48m,3.92m,4,,,"€70,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200767,2026-12-17,voilier
+200711,FANTASIA,FANTASIA 27,1983,Secondhand,"Frossay, France",8.3m,2.88m,,,,"€13,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200711,2026-12-17,voilier
+200494,ELAN,ELAN 210,2012,Secondhand,"Ancona, Italy",6.34m,2.5m,1,,,"€20,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200494,2026-12-17,voilier
+200438,HALLBERG,HALLBERG RASSY 57,2023,Secondhand,"Bruinisse, Netherlands",18.44m,5.15m,,,,"€2,375,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/200438,2026-12-17,voilier
+200391,DUFOUR,DUFOUR 455 GRAND LARGE,2007,Secondhand,"Oropesa del Mar/Orpesa, Spain",13.76m,4.3m,,,,"€145,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200391,2026-12-17,voilier
+200383,BENETEAU,BENETEAU OCEANIS 51.1,2018,Secondhand,"Olbia, Italy",15.94m,4.8m,12,,,"€228,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/200383,2026-12-17,voilier
+200324,LAGOON,LAGOON 620,2020,Secondhand,"Alimos, Greece",18.9m,10m,,,,"€1,680,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/200324,2026-12-17,voilier
+199186,MATCH,MATCH 33,1999,Secondhand,"Pisa, Italy",9.99m,3.4m,,,,"€35,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199186,2026-12-17,voilier
+192310,DUFOUR,DUFOUR 310 GRAND LARGE,2022,Secondhand,"Grimaud, France",9.67m,3.31m,,,,"€105,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/192310,2026-12-17,voilier
+199561,L'ESPRIT,L'ESPRIT D'EQUIPE,1981,Secondhand,"Frossay, France",17.6m,4.85m,10,,,"€210,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199561,2026-12-17,voilier
+199203,JEANNEAU,JEANNEAU SUN ODYSSEY 26,2000,Secondhand,"Barcelona, Spain",7.59m,2.95m,,,,"€26,400 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199203,2026-12-17,voilier
+199518,BENETEAU,BENETEAU OCEANIS 323 CLIPPER,2004,Secondhand,"Sète, France",10m,3.26m,4,,,"€46,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199518,2026-12-17,voilier
+199513,KIRIE,KIRIE FEELING 1090,1988,Secondhand,"Le Marin, Martinique",11.1m,3.6m,,,,"€44,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199513,2026-12-17,voilier
+199475,CONTEST,CONTEST 31 HTAC,1979,Secondhand,Netherlands,9.3m,3.15m,,,,"€6,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199475,2026-12-17,voilier
+199309,DUFOUR,DUFOUR 360 GRAND LARGE,2019,Secondhand,"Pomer, Croatia",10.3m,3.54m,4,,,"€99,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/199309,2026-12-17,voilier
+199140,WAUQUIEZ,WAUQUIEZ CENTURION 42,1990,Secondhand,"Cherbourg-en-Cotentin, France",12.86m,4.06m,8,,,"€60,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199140,2026-12-17,voilier
+199126,BENETEAU,BENETEAU OCEANIS 37,2009,Secondhand,"Alimos, Greece",11.48m,3.92m,1,,,"€75,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/199126,2026-12-17,voilier
+199049,BENETEAU,BENETEAU OCEANIS 311 CLIPPER,2000,Secondhand,"La Rochelle, France",9.5m,3.23m,,,,"€38,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199049,2026-12-17,voilier
+198374,POGO,POGO 10.50,2009,Secondhand,"Arzal, France",10.5m,3.9m,3,,,"€164,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198374,2026-12-17,voilier
+198373,JEANNEAU,JEANNEAU SUN FAST 40 PERFORMANCE,2000,Secondhand,"La Spezia, Italy",12.2m,3.95m,8,,,"€60,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198373,2026-12-17,voilier
+198229,BENETEAU,BENETEAU OCEANIS 311 CLIPPER,2003,Secondhand,"Anzio, Italy",9.85m,3.23m,,,,"€45,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198229,2026-12-17,voilier
+198164,DUFOUR,DUFOUR 382 GRAND LARGE,2017,Secondhand,"Trogir, Croatia",11.25m,3.85m,8,,,"€80,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/198164,2026-12-17,voilier
+198096,NELSON,NELSON 46,1989,Secondhand,"Trieste, Italy",13.85m,3.85m,6,,,"€39,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198096,2026-12-17,voilier
+197918,NEPTUNE,NEPTUNE 94,1980,Secondhand,"Gruissan, France",9.4m,3.3m,6,,,"€22,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/197918,2026-12-17,voilier
+198010,JEANNEAU,JEANNEAU SUN ODYSSEY 32,2008,Secondhand,"Lorient, France",9.6m,3.3m,6,,,"€49,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198010,2026-12-17,voilier
+197608,DUFOUR,DUFOUR 385 GRAND LARGE,2005,Secondhand,"Vigo, Spain",11.37m,3.93m,6,,,"€78,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/197608,2026-12-17,voilier
+192155,FLORÉAL,FLORÉAL 38,1986,Secondhand,"Minihic-sur-Rance, France",12.3m,4.04m,,,,"€74,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/192155,2026-12-17,voilier
+197157,ZUANELLI,ZUANELLI 40,1989,Secondhand,"Crac'h, France",12.3m,3.99m,,,,"€69,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/197157,2026-12-17,voilier
+197062,LAGOON,LAGOON 380 SÉRIE 2,2008,Secondhand,"Western Greece, Greece",12.1m,6.6m,8,,,"€170,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/197062,2026-12-17,voilier
+196922,VAN,VAN DE STADT 34,1963,Secondhand,Netherlands,10.2m,2.95m,,,,"€5,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/196922,2026-12-17,voilier
+196703,BENETEAU,BENETEAU OCEANIS 323 CLIPPER,2005,Secondhand,"Loctudy, France",10.01m,3.27m,6,,,"€53,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/196703,2026-12-17,voilier
+196695,LAGOON,LAGOON 42,2021,Secondhand,"HKI, Finland",12.8m,7.7m,,,,"€520,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/196695,2026-12-17,voilier
+196608,LAGOON,LAGOON 39,2017,Secondhand,"Pisticci, Italy",11.74m,6.79m,,,,"€215,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/196608,2026-12-17,voilier
+196484,BALI,BALI 4.0,2017,Secondhand,"Cogolin, France",12m,6.7m,10,,,"€312,500 excluding tax",https://www.bandofboats.com/en/boats-for-sale/196484,2026-12-17,voilier
+196288,TRINTELLA,TRINTELLA IV,1974,Secondhand,"Sanxenxo, Spain",12.2m,3.5m,6,,,"€85,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/196288,2026-12-17,voilier
+196380,ALUBAT,ALUBAT OVNI 435,2002,Secondhand,"Saint-Malo, France",13.37m,4.22m,,,,"€190,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/196380,2026-12-17,voilier
+195917,JEANNEAU,JEANNEAU SUN ODYSSEY 39I,2009,Secondhand,"Western Greece, Greece",11.86m,3.88m,,,,"€77,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/195917,2026-12-17,voilier
+195322,WOODEN,WOODEN BOAT GULET,2023,Secondhand,"Göcek, Türkiye",22m,6.5m,6,,,"€1,100,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/195322,2026-12-17,voilier
+194989,JEANNEAU,JEANNEAU SUN ODYSSEY 349 LIFTING KEEL,2017,Secondhand,"La Rochelle, France",9.97m,3.44m,6,,,"€120,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/194989,2026-12-17,voilier
+192837,JEANNEAU,JEANNEAU JOD 24,1995,Secondhand,"Vigo, Spain",7.5m,2.47m,,,,"€15,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/192837,2026-12-17,voilier
+194649,BENETEAU,BENETEAU OCEANIS 343 CLIPPER,2006,Secondhand,"Dubrovnik, Croatia",10.82m,3.48m,6,,,"€54,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/194649,2026-12-17,voilier
+194422,JEANNEAU,JEANNEAU SUN ODYSSEY 39 DS,2007,Secondhand,"South Aegean, Greece",11.81m,3.84m,4,,,"€99,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/194422,2026-12-17,voilier
+194349,BENETEAU,BENETEAU 50,2003,Secondhand,"Vigo, Spain",15.48m,4.48m,6,,,"€135,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/194349,2026-12-17,voilier
+194317,VAGABOND,VAGABOND 41,1977,Secondhand,Greece,12.67m,4.34m,8,,,"€34,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/194317,2026-12-17,voilier
+193967,BENETEAU,BENETEAU OCEANIS 40,2010,Secondhand,"Athens, Greece",12.17m,3.96m,6,,,"€92,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/193967,2026-12-17,voilier
+193623,BENETEAU,BENETEAU OCEANIS 50,2007,Secondhand,"Gruissan, France",15.11m,4.45m,,,,"€155,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/193623,2026-12-17,voilier
+193519,RM,RM 1070,2018,Secondhand,"Port-Saint-Louis-du-Rhône, France",10.7m,4m,6,,,"€220,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/193519,2026-12-17,voilier
+193416,COMAR,COMAR COMET 50,2000,Secondhand,"Catania, Italy",14.35m,4.35m,6,,,"€99,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/193416,2026-12-17,voilier
+193048,CATATHAI,CATATHAI 44,2013,Secondhand,"Phuket, Thailand",11.98m,7m,6,,,"€260,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/193048,2026-12-17,voilier
+193228,PRETORIEN,PRETORIEN,1981,Secondhand,"Saint-Malo, France",11.5m,3.67m,,,,"€39,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/193228,2026-12-17,voilier
+192708,JEANNEAU,JEANNEAU SUN ODYSSEY 47 CC,1995,Secondhand,"Gruissan, France",14.4m,4.45m,,,,"€95,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/192708,2026-12-17,voilier
+192322,JEANNEAU,JEANNEAU SUN ODYSSEY 449,2018,Secondhand,"Náoussa, Greece",13.76m,4.24m,,,,"€135,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/192322,2026-12-17,voilier
+192030,ALUBAT,ALUBAT OVNI 385 DI,1998,Secondhand,"La Rochelle, France",12.4m,3.85m,6,,,"€139,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/192030,2026-12-17,voilier
+191981,ALEGRIA,ALEGRIA 67,2019,Secondhand,"Alimos, Greece",20.43m,9.75m,8,,,"€2,350,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/191981,2026-12-17,voilier
+191595,NEEL,NEEL 51,2018,Secondhand,"Rhodes, Greece",15.5m,8.9m,10,,,"€450,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/191595,2026-12-17,voilier
+191472,LAURINKOSTER,LAURINKOSTER 28,1967,Secondhand,"Oropesa del Mar/Orpesa, Spain",8.34m,2.5m,,,,"€10,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/191472,2026-12-17,voilier
+191225,BENETEAU,BENETEAU OCEANIS 50,2010,Secondhand,"Nydri, Greece",15.48m,4.48m,9,,,"€119,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/191225,2026-12-17,voilier
+191301,BAVARIA,BAVARIA 33 CRUISER,2013,Secondhand,"Biograd na Moru, Croatia",10.06m,3.42m,,,,"€47,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/191301,2026-12-17,voilier
+190596,KIRIE,KIRIE FEELING 39,2003,Secondhand,"Palma  de Mallorca, Spain",11.7m,4.02m,3,,,"€79,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/190596,2026-12-17,voilier
+190506,JEANNEAU,JEANNEAU JOD 35,1992,Secondhand,"Gijón, Spain",10.6m,3.5m,6,,,"€29,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/190506,2026-12-17,voilier
+190155,KIRIE,KIRIE FIFTY 33,1976,Secondhand,"Gruissan, France",10m,3.4m,4,,,"€33,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/190155,2026-12-17,voilier
+183634,BENETEAU,BENETEAU FIRST 50,2007,Secondhand,"Cartagena, Spain",14.99m,4.37m,5,,,"€235,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/183634,2026-12-17,voilier
+177934,X-119,X-119,1991,Secondhand,"Canary Islands, Spain",11.98m,3.28m,,,,"€55,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/177934,2026-12-17,voilier
+184682,SUNBEAM,SUNBEAM 32.1,2022,Secondhand,"P, Germany",9.98m,2.98m,4,,,"€268,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/184682,2026-12-17,voilier
+181737,MASCOT,MASCOT 33,1988,Secondhand,"Barcelona, Spain",8.96m,2.96m,,,,"€47,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/181737,2026-12-17,voilier
+187485,HALLBERG,HALLBERG RASSY 312 MK I,1984,Secondhand,"Camaret-sur-Mer, France",9.42m,3.08m,4,,,"€39,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/187485,2026-12-17,voilier
+187402,DUFOUR,DUFOUR 425,2008,Secondhand,"Marseille, France",12.6m,4.16m,8,,,"€109,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/187402,2026-12-17,voilier
+186533,NAUTICART,NAUTICART RUOCCO GOZZO LIGURE,2000,Secondhand,"Taggia, Italy",4.65m,1.9m,,,,"€6,490 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/186533,2026-12-17,voilier
+186333,HANSE,HANSE 455,2018,Secondhand,"Murter, Croatia",13.95m,4.38m,10,,,"€133,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/186333,2026-12-17,voilier
+185926,BAVARIA,BAVARIA 50 CRUISER,2006,Secondhand,"La Línea de la Concepción, Spain",14.98m,4.49m,,,,"€110,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/185926,2026-12-17,voilier
+185355,BENETEAU,BENETEAU FIRST 45F5,1991,Secondhand,"Attica, Greece",14.2m,4.25m,,,,"€45,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/185355,2026-12-17,voilier
+181884,JEANNEAU,JEANNEAU VOYAGE 12.50,1989,Secondhand,"Le Marin, Martinique",12.5m,4.05m,,,,"€45,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/181884,2026-12-17,voilier
+183711,DUFOUR,DUFOUR 2800,1980,Secondhand,"Mesquer, France",8.25m,2.93m,4,,,"€7,100 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/183711,2026-12-17,voilier
+183569,DUFOUR,DUFOUR GIB SEA 126 MASTER,1986,Secondhand,"Comacchio, Italy",13.04m,4.1m,8,,,"€59,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/183569,2026-12-17,voilier
+183383,KIRIE,KIRIE FIFTY 33,1982,Secondhand,"Bandol, France",9.8m,3.27m,3,,,"€29,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/183383,2026-12-17,voilier
+182951,HANSE,HANSE 415,2012,Secondhand,"Gruissan, France",12.4m,4.17m,,,,"€109,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/182951,2026-12-17,voilier
+180637,CHEOY,CHEOY LEE 42 KETCH,1976,Secondhand,"Borriana/Burriana, Spain",12.85m,3.65m,4,,,"€78,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/180637,2026-12-17,voilier
+180300,JEANNEAU,JEANNEAU SUN ODYSSEY 440,2023,Secondhand,"Split, Croatia",13m,4.29m,8,,,"€199,500 excluding tax",https://www.bandofboats.com/en/boats-for-sale/180300,2026-12-17,voilier
+180020,BENETEAU,BENETEAU OCEANIS 473 CLIPPER,2002,Secondhand,"Ravenna, Italy",14.3m,4.31m,,,,"€100,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/180020,2026-12-17,voilier
+177243,CONTENTION,CONTENTION 33,1976,Secondhand,"La Spezia, Italy",9.98m,3.16m,,,,"€13,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/177243,2026-12-17,voilier
+173834,JEANNEAU,JEANNEAU SUN ODYSSEY 50 DS,2011,Secondhand,"Civitavecchia, Italy",14.72m,4.51m,,,,"€179,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/173834,2026-12-17,voilier
+173053,ATTALIA,ATTALIA 32,1988,Secondhand,"Fiumicino, Italy",9.7m,3.18m,,,,"€21,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/173053,2026-12-17,voilier
+172876,BALI,BALI 4.2,2024,Secondhand,"Marseille, France",12.45m,7.07m,3,,,"€500,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/172876,2026-12-17,voilier
+169556,JEANNEAU,JEANNEAU SUN ODYSSEY 43,2003,Secondhand,"Naples, Italy",13.21m,4.19m,,,,"€78,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/169556,2026-12-17,voilier
+169548,VAGABOND,VAGABOND 53,1984,Secondhand,"Naples, Italy",16.21m,4.9m,9,,,"€80,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/169548,2026-12-17,voilier
+169406,KUFNER,KUFNER 50,2020,Secondhand,"Seget Donji, Croatia",15.08m,4.74m,10,,,"€180,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/169406,2026-12-17,voilier
+168333,RM,RM 970,2017,Secondhand,"Monte Argentario, Italy",10.5m,3.7m,,,,"€165,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/168333,2026-12-17,voilier
+166862,SUN,SUN LEGENDE 41,1987,Secondhand,"Peloponnese, Greece",12.35m,1.94m,6,,,"€48,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/166862,2026-12-17,voilier
+162916,NAUDAR,NAUDAR 40,1988,Secondhand,"Porto, Portugal",11.04m,3.81m,,,,"€62,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/162916,2026-12-17,voilier
+161638,ALPA,ALPA 42 KETCH,1976,Secondhand,"La Spezia, Italy",12.4m,3.5m,8,,,"€38,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/161638,2026-12-17,voilier
+159376,ORCA,ORCA 43,1980,Secondhand,"Fiumicino, Italy",13.3m,3.95m,,,,"€49,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/159376,2026-12-17,voilier
+156604,BENETEAU,BENETEAU OCEANIS 51.1,2019,Secondhand,"Salerno, Italy",15.94m,4.8m,,,,"€290,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/156604,2026-12-17,voilier
+155841,SHINE,SHINE 30,2024,New,"Meaux, France",9.5m,3.05m,8,,,"€54,500 excluding tax",https://www.bandofboats.com/en/boats-for-sale/155841,2026-12-17,voilier
+149257,BENETEAU,BENETEAU OCEANIS 373 CLIPPER,2005,Secondhand,"Castelldefels, Spain",11m,3.72m,,,,"€75,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/149257,2026-12-17,voilier
+144578,BENETEAU,BENETEAU OCEANIS 40.1,2021,Secondhand,"Split, Croatia",11.98m,4.2m,6,,,"€175,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/144578,2026-12-17,voilier
+140169,SLOOP,SLOOP CN MAG GILLES VATON,1985,Secondhand,"Fiumicino, Italy",20.3m,5.58m,,,,"€260,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/140169,2026-12-17,voilier
+138167,BENETEAU,BENETEAU FIRST 38,1984,Secondhand,"Le Marin, Martinique",12.25m,3.9m,,,,"€29,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/138167,2026-12-17,voilier
+203032,BAVARIA,BAVARIA 50 CRUISER,2013,Secondhand,"Murter, Croatia",15.57m,4.67m,11,,,"€129,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/203032,2026-12-17,voilier
+202946,JEANNEAU,JEANNEAU SUN ODYSSEY 519,2018,Secondhand,"Port-Saint-Louis-du-Rhône, France",15.75m,4.69m,12,,,"€160,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/202946,2026-12-17,voilier
+202934,TOFINOU,TOFINOU 9.7,2022,Secondhand,"La Rochelle, France",9.82m,2.99m,4,,,"€312,103 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202934,2026-12-17,voilier
+202937,BAVARIA,BAVARIA 36 CRUISER,2004,Secondhand,"Valencia, Spain",11.4m,3.6m,6,,,"€60,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202937,2026-12-17,voilier
+202943,NAUTITECH,NAUTITECH 40 OPEN,2020,Secondhand,"Le Marin, Martinique",11.98m,6.91m,6,,,"€330,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/202943,2026-12-17,voilier
+200841,GRAND,GRAND SOLEIL 37,2002,Secondhand,"Hyères, France",11.6m,3.78m,,,,"€110,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200841,2026-12-17,voilier
+202822,DUFOUR,DUFOUR 520,2019,Secondhand,"Port-Saint-Louis-du-Rhône, France",14.75m,4.18m,12,,,"€180,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/202822,2026-12-17,voilier
+202785,NAUTITECH,NAUTITECH 40,2022,Secondhand,"Vibo Valentia, Italy",11.98m,6.91m,,,,"€399,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/202785,2026-12-17,voilier
+202743,SUN,SUN DANCE 36,1990,Secondhand,"Nieuport, Belgium",11m,3.81m,7,,,"€49,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202743,2026-12-17,voilier
+202709,MOODY,MOODY 33 ECLIPSE MK II,1992,Secondhand,"La Coruña, Spain",9.91m,3.4m,2,,,"€45,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202709,2026-12-17,voilier
+201230,HANSE,HANSE 455,2017,Secondhand,"Marseille, France",13.95m,4.38m,,,,"€179,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/201230,2026-12-17,voilier
+202701,LAGOON,LAGOON 42,2023,Secondhand,"Athens, Greece",13.22m,7.7m,,,,"€450,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/202701,2026-12-17,voilier
+202566,LAGOON,LAGOON 42,2017,Secondhand,"Le Grau-du-Roi, France",13.34m,7.7m,,,,"€399,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202566,2026-12-17,voilier
+202502,DUFOUR,DUFOUR GIB SEA 51,2003,Secondhand,"Marsala, Italy",15.8m,4.68m,10,,,"€159,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202502,2026-12-17,voilier
+202573,BENETEAU,BENETEAU OCEANIS 37,2008,Secondhand,"Brest, France",11.48m,3.92m,8,,,"€97,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202573,2026-12-17,voilier
+202568,SUN,SUN LEGENDE 41,1987,Secondhand,"Le Marin, Martinique",12.5m,3.94m,,,,"€59,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202568,2026-12-17,voilier
+202503,HUNTER,HUNTER 42 PASSAGE,1990,Secondhand,"Le Marin, Martinique",12.95m,4.27m,,,,"€55,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/202503,2026-12-17,voilier
+202495,ATHENA,ATHENA 38,2006,Secondhand,"Grau de Castelló, Spain",11.6m,6.3m,,,,"€149,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202495,2026-12-17,voilier
+202241,SELECTION,SELECTION 37,1988,Secondhand,"Martigues, France",10.9m,3.29m,7,,,"€19,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202241,2026-12-17,voilier
+202132,BAVARIA,BAVARIA 32,2003,Secondhand,"La Rochelle, France",10.3m,3.35m,,,,"€40,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202132,2026-12-17,voilier
+202131,BENETEAU,BENETEAU OCEANIS 38,2016,Secondhand,"Trogir, Croatia",11.5m,3.99m,8,,,"€79,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/202131,2026-12-17,voilier
+202126,TOFINOU,TOFINOU 7,1989,Secondhand,"Cherbourg-en-Cotentin, France",7m,2.25m,,,,"€25,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202126,2026-12-17,voilier
+201687,HUSTLER,HUSTLER 32,1999,Secondhand,"Lymington, United Kingdom",9.85m,3.43m,5,,,"€8,966 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/201687,2026-12-17,voilier
+201503,BAVARIA,BAVARIA VISION 44,2007,Secondhand,"Tallinn, Estonia",13.7m,4.39m,6,,,"€139,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/201503,2026-12-17,voilier
+201248,DIVA,DIVA 38,2003,Secondhand,"Masnou, Spain",11.6m,3.58m,4,,,"€66,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/201248,2026-12-17,voilier
+201093,BENETEAU,BENETEAU FIRST 50,2011,Secondhand,"Valencia, Spain",14.99m,4.41m,,,,"€190,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/201093,2026-12-17,voilier
+201189,SURPRISE,SURPRISE,1992,Secondhand,"Messery, France",7m,2.48m,2,,,"€17,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/201189,2026-12-17,voilier
+196276,SUPER,SUPER MARAMU 2000,2002,Secondhand,"Marseille, France",16m,4.6m,7,,,"€199,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/196276,2026-12-17,voilier
+201171,TOFINOU,TOFINOU 7.9,2024,New,"Le Grau-du-Roi, France",7.95m,2.27m,1,,,"€135,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/201171,2026-12-17,voilier
+200741,BENETEAU,BENETEAU OCEANIS 343 CLIPPER,2005,Secondhand,"La Rochelle, France",10.66m,3.48m,6,,,"€56,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200741,2026-12-17,voilier
+200690,ARCHAMBAULT,ARCHAMBAULT A 31,2011,Secondhand,"Larmor-Plage, France",9.55m,3.23m,6,,,"€70,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200690,2026-12-17,voilier
+200559,BENETEAU,BENETEAU OCEANIS 40,2007,Secondhand,"Quiberon, France",12.15m,3.96m,6,,,"€99,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200559,2026-12-17,voilier
+200555,BENETEAU,BENETEAU OCEANIS 311 CLIPPER,2002,Secondhand,"Alicante, Spain",9.85m,3.23m,4,,,"€50,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200555,2026-12-17,voilier
+200527,NAUTITECH,NAUTITECH 395,2000,Secondhand,"Arzal, France",11.89m,6.4m,10,,,"€198,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200527,2026-12-17,voilier
+200442,JEANNEAU,JEANNEAU SUN ODYSSEY 45,2006,Secondhand,"Masnou, Spain",13.72m,4.37m,6,,,"€149,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200442,2026-12-17,voilier
+200428,DUFOUR,DUFOUR GIB SEA 312,1989,Secondhand,"Roche-Bernard, France",9.5m,3.3m,,,,"€23,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200428,2026-12-17,voilier
+200037,LUCIA,LUCIA 40,2019,Secondhand,"Le marin, Martinique",11.73m,6.63m,8,,,"€216,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/200037,2026-12-17,voilier
+199992,DUFOUR,DUFOUR GIB SEA 352,1990,Secondhand,"Trébeurden, France",10.05m,3.48m,,,,"€30,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199992,2026-12-17,voilier
+199684,BENETEAU,BENETEAU OCEANIS 51.1,2022,Secondhand,"Kos, Greece",15.94m,4.8m,8,,,"€399,999 excluding tax",https://www.bandofboats.com/en/boats-for-sale/199684,2026-12-17,voilier
+199932,BALI,BALI 4.6,2021,Secondhand,"Marseille, France",14.33m,7.66m,8,,,"€660,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199932,2026-12-17,voilier
+199578,BREEHORN,BREEHORN 44,2014,Secondhand,"Bruinisse, Netherlands",13.2m,3.96m,,,,"€395,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199578,2026-12-17,voilier
+199499,DUFOUR,DUFOUR 3800,1983,Secondhand,"Cherbourg-en-Cotentin, France",9.35m,3.25m,4,,,"€29,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199499,2026-12-17,voilier
+199471,DUFOUR,DUFOUR 385 GRAND LARGE,2006,Secondhand,"Roma, Italy",11.72m,3.93m,6,,,"€62,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/199471,2026-12-17,voilier
+199036,DUFOUR,DUFOUR 382 GRAND LARGE,2016,Secondhand,"Syracuse, Italy",11.23m,3.85m,,,,"€125,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199036,2026-12-17,voilier
+198871,X-50,X-50,2005,Secondhand,"Llucmajor, Spain",15.24m,4.28m,,,,"€225,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198871,2026-12-17,voilier
+198857,BENETEAU,BENETEAU OCEANIS 350,1988,Secondhand,"Trébeurden, France",10.5m,3.45m,,,,"€35,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198857,2026-12-17,voilier
+198569,JEANNEAU,JEANNEAU SUN ODYSSEY 379,2012,Secondhand,"Saint-Malo, France",11.34m,3.76m,,,,"€108,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198569,2026-12-17,voilier
+191597,PRESTIGE,PRESTIGE 36,2002,Secondhand,"Cogolin, France",11.6m,3.84m,4,370hp,Inboard,"€84,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/191597,2026-12-17,bateau a moteur
+202334,CRANCHI,CRANCHI MEDITERRANEE 47 HT,2007,Secondhand,"Ameglia, Italy",14.45m,4.1m,4,575hp,Inboard,"€145,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202334,2026-12-17,bateau a moteur
+192020,QUICKSILVER,QUICKSILVER 700 WEEKEND,2008,Secondhand,"Ouistreham, France",7.65m,2.74m,4,150hp,Inboard,"€32,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/192020,2026-12-17,bateau a moteur
+202645,JEANNEAU,JEANNEAU CAP CAMARAT 6.5 WA SÉRIE 3,2025,New,"Agde, France",6.31m,2.48m,,,,"€66,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202645,2026-12-17,bateau a moteur
+196372,PACIFIC,PACIFIC CRAFT 550 OPEN,2006,Secondhand,"Saint-Quay-Portrieux, France",5.55m,2.47m,,,Outboard Engine,"€10,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/196372,2026-12-17,bateau a moteur
+199993,SEALINE,SEALINE F34,2007,Secondhand,"Malaga, Spain",11.29m,3.31m,,260hp,Inboard,"€115,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199993,2026-12-17,bateau a moteur
+171872,JEANNEAU,JEANNEAU CAP CAMARAT 6.5 WA SÉRIE 3,2024,Secondhand,"Sète, France",6.86m,2.48m,,,,,https://www.bandofboats.com/en/boats-for-sale/171872,2026-12-17,bateau a moteur
+196596,SBPEM,SBPEM 600 EUROFISH,1998,Secondhand,France,6.04m,2.4m,,50hp,,"€5,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/196596,2026-12-17,bateau a moteur
+199295,RIO,RIO 750 DAY CRUISER,2005,Secondhand,"Saint-Raphaël, France",7.46m,2.55m,,160hp,,"€25,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199295,2026-12-17,bateau a moteur
+200530,SHATAM,SHATAM 42,1981,Secondhand,"Castelló d'Empúries (Empuriabrava), Spain",15.5m,4.58m,4,450hp,Inboard,"€36,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200530,2026-12-17,bateau a moteur
+193587,JEANNEAU,JEANNEAU MERRY FISHER 695,2017,Secondhand,"Saint-Raphaël, France",6.95m,2.55m,4,150hp,Outboard Engine,"€59,400 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/193587,2026-12-17,bateau a moteur
+202494,ZODIAC,ZODIAC ZODIAC NZO 760,2014,Secondhand,"Grimaud, France",7.6m,3.04m,,150hp,Outboard Engine,"€37,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202494,2026-12-17,bateau a moteur
+200620,JEANNEAU,JEANNEAU CAP CAMARAT 6.5 WA,2018,Secondhand,"La Forêt-Fouesnant, France",6.59m,2.48m,,,,"€36,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200620,2026-12-17,bateau a moteur
+197012,SALPA,SALPA 30 SOLEIL,2023,Secondhand,"Aigues-Mortes, France",9.1m,3.25m,,,Outboard Engine,"€134,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/197012,2026-12-17,bateau a moteur
+196817,LOMAC,LOMAC 660 IN,2005,Secondhand,"Saint-Raphaël, France",6.6m,2.59m,,,Outboard Engine,"€16,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/196817,2026-12-17,bateau a moteur
+186407,JEANNEAU,JEANNEAU CAP CAMARAT 6.5 CC SÉRIE 3,2026,New,"Ouistreham, France",6.86m,2.46m,,,Outboard Engine,"€63,250 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/186407,2026-12-17,bateau a moteur
+202857,MAR.CO,MAR.CO 32 EMOTION,2008,Secondhand,"Saint-Raphaël, France",9.6m,3.3m,,,,"€59,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202857,2026-12-17,bateau a moteur
+201132,BENETEAU,BENETEAU GRAN TURISMO 34,2013,Secondhand,"Saint-Cyprien, France",10m,3.38m,4,200hp,Inboard,"€109,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/201132,2026-12-17,bateau a moteur
+200896,JEANNEAU,JEANNEAU MERRY FISHER 895 OFFSHORE,2020,Secondhand,"Antibes, France",8.9m,2.99m,6,200hp,,"€119,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200896,2026-12-17,bateau a moteur
+200989,BENETEAU,BENETEAU ANTARES 9,2018,Secondhand,"Le Grau-du-Roi, France",9.12m,2.99m,6,175hp,Outboard Engine,"€109,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200989,2026-12-17,bateau a moteur
+199264,QUICKSILVER,QUICKSILVER ACTIV 555 OPEN,2013,Secondhand,"Leucate, France",5.55m,2.24m,,,,"€14,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199264,2026-12-17,bateau a moteur
+196578,JEANNEAU,JEANNEAU CAP CAMARAT 6.5 WA SÉRIE 3,2023,New,"Arzon, France",6.31m,2.48m,,,,"€65,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/196578,2026-12-17,bateau a moteur
+191063,BENETEAU,BENETEAU ANTARES 7 OB,2022,Secondhand,"Saint-Raphaël, France",6.46m,2.51m,,,,"€72,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/191063,2026-12-17,bateau a moteur
+198379,JEANNEAU,JEANNEAU CAP CAMARAT 6.5 WA SÉRIE 3,2023,New,"Arzon, France",6.31m,2.48m,,,,"€54,917 excluding tax",https://www.bandofboats.com/en/boats-for-sale/198379,2026-12-17,bateau a moteur
+194558,JEANNEAU,JEANNEAU CAP CAMARAT 6.5 WA SÉRIE 3,2022,Secondhand,"Arzon, France",6.31m,2.51m,,,,"€52,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/194558,2026-12-17,bateau a moteur
+171955,ARVOR,ARVOR 20 FISHERMAN,1997,Secondhand,"Trébeurden, France",6.1m,2.4m,,50hp,Inboard,"€4,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/171955,2026-12-17,bateau a moteur
+183371,ARVOR,ARVOR 215,2007,Secondhand,"Pornichet, France",6.85m,2.54m,2,100hp,Inboard,"€14,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/183371,2026-12-17,bateau a moteur
+202639,RANIERI,RANIERI 17 VOYAGER,2021,Secondhand,"Dénia, Spain",5.1m,2.1m,,,Outboard Engine,"€19,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202639,2026-12-17,bateau a moteur
+190375,EOLO,EOLO 590 CABIN,2010,Secondhand,"Nettuno, Italy",5.9m,2.5m,2,115hp,Outboard Engine,"€16,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/190375,2026-12-17,bateau a moteur
+202931,GALEON,GALEON 305 HTS,2015,Secondhand,"Le Grau-du-Roi, France",9.6m,2.94m,4,370hp,Inboard,"€98,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202931,2026-12-17,bateau a moteur
+198745,BENETEAU,BENETEAU FLYER 750 SUNDECK,2007,Secondhand,"Arcachon, France",6.98m,2.51m,,,Outboard Engine,"€26,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198745,2026-12-17,bateau a moteur
+192657,MY,MY 37,2020,Secondhand,"Sukošan, Croatia",11m,5.1m,9,220hp,Inboard,"€298,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/192657,2026-12-17,bateau a moteur
+187140,BENETEAU,BENETEAU ANTARES 7 OB V2,2023,Secondhand,"Deauville, France",7.48m,2.53m,3,200hp,Outboard Engine,"€79,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/187140,2026-12-17,bateau a moteur
+152759,OCQUETEAU,OCQUETEAU 625,2000,Secondhand,"Trébeurden, France",6.25m,2.45m,,50hp,Inboard,"€11,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/152759,2026-12-17,bateau a moteur
+202397,JEANNEAU,JEANNEAU MERRY FISHER 795 SÉRIE 2,2024,Secondhand,"Piombino, Italy",7.43m,2.81m,4,250hp,Outboard Engine,"€85,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202397,2026-12-17,bateau a moteur
+198782,JEANNEAU,JEANNEAU CAP CAMARAT 7.5 WA,2012,Secondhand,"La Rochelle, France",7.42m,2.55m,,,,"€34,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198782,2026-12-17,bateau a moteur
+180725,QUICKSILVER,QUICKSILVER ACTIV 555 OPEN,2019,Secondhand,"Pouliguen, France",5.33m,2.4m,,,,"€11,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/180725,2026-12-17,bateau a moteur
+178140,BENETEAU,BENETEAU SWIFT TRAWLER 37 SEDAN,2025,New,"Genoa, Italy",11.29m,3.94m,6,400hp,Inboard,,https://www.bandofboats.com/en/boats-for-sale/178140,2026-12-17,bateau a moteur
+202166,NORAY,NORAY 30 S,1976,Secondhand,"Marseille, France",8.56m,3.1m,,102hp,,"€8,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202166,2026-12-17,bateau a moteur
+202095,DAYTONA,DAYTONA 50,2023,Secondhand,"Saint-Raphaël, France",15m,4.2m,,550hp,,"€600,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202095,2026-12-17,bateau a moteur
+199646,JEANNEAU,JEANNEAU CAP CAMARAT 7.5 WA,2011,Secondhand,"Lège-Cap-Ferret, France",7.5m,,,250hp,,"€43,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199646,2026-12-17,bateau a moteur
+199257,GOBBI,GOBBI 27,1994,Secondhand,"Roma, Italy",8.6m,3m,3,225hp,Outboard Engine,"€49,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199257,2026-12-17,bateau a moteur
+199089,JEANNEAU,JEANNEAU CAP CAMARAT 7.5 WA,2012,Secondhand,"Agde, France",7.42m,2.55m,,,,"€37,800 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199089,2026-12-17,bateau a moteur
+198318,BENETEAU,BENETEAU ANTARES 9,2020,Secondhand,"Loctudy, France",9.12m,2.99m,6,200hp,,"€113,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198318,2026-12-17,bateau a moteur
+196598,JEANNEAU,JEANNEAU CAP CAMARAT 7.5 WA SÉRIE 2,2019,Secondhand,France,6.96m,2.5m,,,,"€53,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/196598,2026-12-17,bateau a moteur
+195383,JEANNEAU,JEANNEAU MERRY FISHER 750,2026,New,France,12.56m,3.8m,,300hp,,"€599,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/195383,2026-12-17,bateau a moteur
+192968,JEANNEAU,JEANNEAU LEADER 9,2014,Secondhand,France,9.77m,3.3m,4,200hp,Inboard,"€109,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/192968,2026-12-17,bateau a moteur
+186539,RAPALA,RAPALA 19,1996,Secondhand,"Binic-Étables-sur-Mer, France",5.6m,2.49m,,,,"€12,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/186539,2026-12-17,bateau a moteur
+190169,QUICKSILVER,QUICKSILVER 635 WA COMMANDER,2006,Secondhand,"Sète, France",6.25m,2.47m,2,150hp,,"€15,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/190169,2026-12-17,bateau a moteur
+189437,JEANNEAU,JEANNEAU LEADER 805,2009,Secondhand,"Aix-en-Provence, France",,,4,,,"€25,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/189437,2026-12-17,bateau a moteur
+188989,BENETEAU,BENETEAU FLYER 6.6 SUNDECK,2015,Secondhand,"Mandelieu-la-Napoule, France",6.8m,2.52m,,,,"€31,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/188989,2026-12-17,bateau a moteur
+182229,MONTE,MONTE FINO 75,1995,Secondhand,"Castelló d'Empúries (Empuriabrava), Spain",22.4m,5.2m,,1200hp,,"€250,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/182229,2026-12-17,bateau a moteur
+178533,JEANNEAU,JEANNEAU LEADER 805,2004,Secondhand,"Saint-Raphaël, France",7.49m,2.95m,,320hp,,"€36,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/178533,2026-12-17,bateau a moteur
+175458,SESSA,SESSA MARINE ISLAMORADA 23,2006,Secondhand,"La Rochelle, France",6.83m,2.5m,,,,"€18,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/175458,2026-12-17,bateau a moteur
+173740,JEANNEAU,JEANNEAU MERRY FISHER 1295 COUPE,2026,New,"Mainz, Germany",12.41m,3.8m,,,,"€553,350 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/173740,2026-12-17,bateau a moteur
+161765,JEANNEAU,JEANNEAU MERRY FISHER 1295 COUPE,2025,New,"Bönningstedt, Germany",12.41m,3.8m,6,300hp,Outboard Engine,"€559,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/161765,2026-12-17,bateau a moteur
+154228,JEANNEAU,JEANNEAU MERRY FISHER 1295 COUPE,2027,New,"Schwebheim, Germany",12.41m,3.8m,,,Outboard Engine,"€599,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/154228,2026-12-17,bateau a moteur
+202539,BENETEAU,BENETEAU ANTARES 7 OB,2021,Secondhand,"Saint-Tropez, France",7.48m,2.53m,,,,"€72,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202539,2026-12-17,bateau a moteur
+199604,WELLCRAFT,WELLCRAFT 38 EXPLORER,2023,Secondhand,"SAINT CYPRIEN, France",11.85m,3.3m,4,300hp,,"€310,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199604,2026-12-17,bateau a moteur
+197756,ARVOR,ARVOR 215,2004,Secondhand,"Binic-Étables-sur-Mer, France",6.88m,2.54m,,85hp,,"€12,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/197756,2026-12-17,bateau a moteur
+194907,CRANCHI,CRANCHI ZAFFIRO 37,1999,Secondhand,"Rosolina, Italy",10.35m,3.5m,4,230hp,Inboard,"€65,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/194907,2026-12-17,bateau a moteur
+194464,BENETEAU,BENETEAU ANTARES 7 OB,2023,New,"Lorient, France",7.48m,2.53m,2,200hp,Inboard,"€79,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/194464,2026-12-17,bateau a moteur
+193969,BOMBARD,BOMBARD 500 RIBSTER,2010,Secondhand,"Saint-Vaast-la-Hougue, France",4.98m,2.08m,,,Outboard Engine,"€7,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/193969,2026-12-17,bateau a moteur
+188180,FRAM,FRAM 25,1975,Secondhand,"Rønnede, Denmark",7.63m,2.55m,,,Inboard,"€6,554 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/188180,2026-12-17,bateau a moteur
+188181,BONANZA,BONANZA 28,1986,Secondhand,"Rønnede, Denmark",8.55m,3.15m,,,Inboard,"€6,674 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/188181,2026-12-17,bateau a moteur
+187751,CRANCHI,CRANCHI ZAFFIRO 34,2002,Secondhand,"Amposta, Spain",10.35m,3.49m,3,227hp,Inboard,"€59,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/187751,2026-12-17,bateau a moteur
+161993,JEANNEAU,JEANNEAU LEADER 805,2003,Secondhand,"La Grande-Motte, France",7.49m,2.95m,,230hp,,"€39,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/161993,2026-12-17,bateau a moteur
+167983,BENETEAU,BENETEAU ANTARES 7 OB,2023,Secondhand,"La Forêt-Fouesnant, France",7.48m,2.53m,4,200hp,,"€79,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/167983,2026-12-17,bateau a moteur
+159218,JEANNEAU,JEANNEAU CAP CAMARAT 6.5 WA,2026,New,"Bönningstedt, Germany",6.31m,2.52m,,,Outboard Engine,"€59,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/159218,2026-12-17,bateau a moteur
+131178,BENETEAU,BENETEAU ANTARES 7 FISHING,2023,New,France,6.98m,2.77m,2,150hp,,"€69,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/131178,2026-12-17,bateau a moteur
+118142,BENETEAU,BENETEAU ANTARES 7 OB V2,2023,Secondhand,"Pornichet, France",7.48m,2.53m,4,200hp,,"€79,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/118142,2026-12-17,bateau a moteur
+200088,BENETEAU,BENETEAU ANTARES 780,2015,Secondhand,"Jerez de la Frontera, Spain",7.23m,2.78m,4,150hp,Outboard Engine,"€35,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200088,2026-12-17,bateau a moteur
+115032,PERSHING,PERSHING 8X,2022,Secondhand,"Barcelona, Spain",25.55m,5.86m,2,2638hp,,"€4,750,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/115032,2026-12-17,bateau a moteur
+185985,JEANNEAU,JEANNEAU MERRY FISHER 805,2005,Secondhand,"Rochefort, France",8.25m,2.94m,4,200hp,Inboard,"€29,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/185985,2026-12-17,bateau a moteur
+200430,ASTONDOA,ASTONDOA 43 GLX,2001,Secondhand,Gibraltar,13.11m,3.96m,6,370hp,Inboard,"€101,625 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200430,2026-12-17,bateau a moteur
+202708,PRINCESS,PRINCESS 415,1988,Secondhand,"Castelló d'Empúries (Empuriabrava), Spain",12m,4.24m,6,306hp,Inboard,"€45,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202708,2026-12-17,bateau a moteur
+172741,VEDETTE,VEDETTE DE PASSAGER,1995,Secondhand,"Cabourg, France",9.84m,3.26m,,219.99hp,Inboard,"€4,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/172741,2026-12-17,bateau a moteur
+200529,TROJAN,TROJAN F-32,1977,Secondhand,"Castelló d'Empúries (Empuriabrava), Spain",9.75m,2.9m,4,250hp,Inboard,"€15,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200529,2026-12-17,bateau a moteur
+168389,BENETEAU,BENETEAU ANTARES 8.60,1983,Secondhand,"Camaret-sur-Mer, France",8.6m,3m,1,255hp,Inboard,"€13,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/168389,2026-12-17,bateau a moteur
+168041,MONTE,MONTE FINO 75,1995,Secondhand,"Malaga, Spain",22.7m,5.4m,8,1200hp,,"€250,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/168041,2026-12-17,bateau a moteur
+202187,BENETEAU,BENETEAU ANTARES SERIE 6,1996,Secondhand,"Trébeurden, France",6.15m,2.49m,2,50hp,Inboard,"€5,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202187,2026-12-17,bateau a moteur
+192619,POWLES,POWLES 46,1977,Secondhand,"Alcúdia, Spain",14.2m,4.57m,3,399.77hp,Inboard,"€10,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/192619,2026-12-17,bateau a moteur
+190456,JEANNEAU,JEANNEAU MERRY FISHER 925,2009,Secondhand,"Port-des-Barques, France",9.76m,3.16m,4,320hp,Inboard,"€48,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/190456,2026-12-17,bateau a moteur
+193908,B2,B2 MARINE CAP FERRET 552 CC,2006,Secondhand,"Cherbourg-en-Cotentin, France",5.45m,2.15m,,60hp,Outboard Engine,"€6,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/193908,2026-12-17,bateau a moteur
+168279,JEANNEAU,JEANNEAU SKANES 575,1979,Secondhand,"La Seyne-sur-Mer, France",5.75m,2.3m,,,Inboard,"€3,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/168279,2026-12-17,bateau a moteur
+199404,B2,B2 MARINE CAP FERRET 720 TC,2010,Secondhand,"Talmont-Saint-Hilaire, France",6.95m,2.48m,2,150hp,Outboard Engine,"€21,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199404,2026-12-17,bateau a moteur
+187568,ASTONDOA,ASTONDOA 102 GLX,2005,Secondhand,"Alicante, Spain",31.45m,7.03m,1,2285hp,,"€2,000,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/187568,2026-12-17,bateau a moteur
+185397,ASTONDOA,ASTONDOA 72 GLX,2001,Secondhand,"Valencia, Spain",22.2m,5.5m,8,1200hp,Inboard,"€550,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/185397,2026-12-17,bateau a moteur
+182616,BURGUNDY,BURGUNDY 1200,1997,Secondhand,"Auxerre, France",12m,3.25m,4,0.03hp,,"€29,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/182616,2026-12-17,bateau a moteur
+202317,POWER,POWER 67,2022,Secondhand,"Valencia, Spain",19.49m,9.84m,11,480hp,Inboard,"€3,570,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202317,2026-12-17,bateau a moteur
+198088,BENETEAU,BENETEAU ANTARES 7.50,2010,Secondhand,"Talmont-Saint-Hilaire, France",8m,2.85m,2,150hp,Outboard Engine,"€29,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198088,2026-12-17,bateau a moteur
+183686,JEANNEAU,JEANNEAU MERRY FISHER 705,2008,Secondhand,"Pornichet, France",6.92m,2.77m,2,150hp,Inboard,"€30,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/183686,2026-12-17,bateau a moteur
+163750,SAN,SAN LORENZO 94,2013,Secondhand,"Marseille, France",28.6m,6.75m,14,2184hp,,"€3,600,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/163750,2026-12-17,bateau a moteur
+197398,BENETEAU,BENETEAU SWIFT TRAWLER 44,2015,Secondhand,"East Attica, Greece",13.88m,4.25m,7,600hp,Inboard,"€310,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/197398,2026-12-17,bateau a moteur
+194354,BENETEAU,BENETEAU ANTARES 600 HB,1999,Secondhand,"Trébeurden, France",6.3m,2.4m,2,60hp,Outboard Engine,"€11,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/194354,2026-12-17,bateau a moteur
+187950,SPX,SPX RIB 24 DINETTE,2020,Secondhand,"Saint-Florent, France",8m,2.8m,,,Outboard Engine,"€70,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/187950,2026-12-17,bateau a moteur
+187421,ARCOA,ARCOA 1075,1989,Secondhand,"Hyères, France",10.75m,3.65m,4,600hp,Inboard,"€31,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/187421,2026-12-17,bateau a moteur
+182241,EUROCLASSIC,EUROCLASSIC 139,2004,Secondhand,"Auxerre, France",13.72m,4.12m,6,62hp,,"€85,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/182241,2026-12-17,bateau a moteur
+200605,YACHT,YACHT 21,2014,Secondhand,Belgium,21m,5m,6,0.3hp,,"€132,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200605,2026-12-17,bateau a moteur
+200611,JEANNEAU,JEANNEAU MERRY FISHER 655 MARLIN,2010,Secondhand,"Dunkerque, France",6.66m,2.64m,,110hp,Inboard,"€23,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200611,2026-12-17,bateau a moteur
+199999,JEANNEAU,JEANNEAU CAP CAMARAT 7.5 WA,2011,Secondhand,"Saint-Malo, France",7.19m,2.52m,,,Outboard Engine,"€30,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199999,2026-12-17,bateau a moteur
+191779,PARKER,PARKER 790 EXPLORER,2020,Secondhand,"Villeneuve-Loubet, France",8.44m,2.87m,4,250hp,Outboard Engine,"€79,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/191779,2026-12-17,bateau a moteur
+196763,MOCHI,MOCHI 42 DOMINATOR,1981,Secondhand,"Chioggia, Italy",12.5m,3.85m,6,370hp,Inboard,"€30,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/196763,2026-12-17,bateau a moteur
+192237,VALINCO,VALINCO 830,1983,Secondhand,"Trébeurden, France",7.7m,2.89m,4,200hp,Inboard,"€12,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/192237,2026-12-17,bateau a moteur
+191528,TECNOMARINE,TECNOMARINE 50,1989,Secondhand,"La Spezia, Italy",16.17m,4.22m,4,,,"€99,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/191528,2026-12-17,bateau a moteur
+178072,BAVARIA,BAVARIA S33,2021,Secondhand,"Roma, Italy",9.86m,3.3m,5,250hp,Inboard,"€85,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/178072,2026-12-17,bateau a moteur
+202315,BENETEAU,BENETEAU ANTARES 780,2013,Secondhand,"Brest, France",6.97m,2.84m,4,150hp,Outboard Engine,"€34,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202315,2026-12-17,bateau a moteur
+199583,BENETEAU,BENETEAU ANTARES 6.80,2012,Secondhand,"Agde, France",6.48m,2.5m,3,115hp,Outboard Engine,"€29,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199583,2026-12-17,bateau a moteur
+199119,MERY,MERY 540 TEYCHAN WA,2002,Secondhand,"Saint-Jean-de-Luz, France",5.4m,2.48m,,,Outboard Engine,"€11,800 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199119,2026-12-17,bateau a moteur
+198863,HIGHFIELD,HIGHFIELD 520 SPORT,2020,Secondhand,Andorra,5.2m,2.46m,,,Outboard Engine,"€13,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198863,2026-12-17,bateau a moteur
+198866,GOBBI,GOBBI 35,1986,Secondhand,"Fiumicino, Italy",9.87m,3.45m,6,200hp,Inboard,"€34,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198866,2026-12-17,bateau a moteur
+198748,PRESTIGE,PRESTIGE 400 FLY,2012,Secondhand,"Royan, France",12.15m,3.9m,4,380hp,Inboard,"€162,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198748,2026-12-17,bateau a moteur
+194010,JEANNEAU,JEANNEAU LEADER 805,2003,Secondhand,"Sète, France",7.8m,2.95m,4,320hp,Inboard,"€24,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/194010,2026-12-17,bateau a moteur
+190587,PURSUIT,PURSUIT 285 OS OFFSHORE,2010,Secondhand,"Ametlla de Mar, Spain",9.1m,2.9m,1,250hp,Outboard Engine,"€69,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/190587,2026-12-17,bateau a moteur
+190100,JEANNEAU,JEANNEAU MERRY FISHER 795 SPORT,2022,Secondhand,"Hendaye, France",,,,,,"€70,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/190100,2026-12-17,bateau a moteur
+188936,AZZURRO,AZZURRO 20,2000,Secondhand,"Venice, Italy",20m,5.08m,8,420hp,,"€290,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/188936,2026-12-17,bateau a moteur
+185241,BENETEAU,BENETEAU ANTARES 8.00,1989,Secondhand,"Deauville, France",8m,2.86m,4,190hp,Inboard,"€18,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/185241,2026-12-17,bateau a moteur
+183875,VALIANT,VALIANT 620 DR,2007,Secondhand,"Guérande, France",6.2m,2.5m,,,Outboard Engine,"€18,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/183875,2026-12-17,bateau a moteur
+178086,JEANNEAU,JEANNEAU CAP CAMARAT 9.0 WA,2021,Secondhand,"Cogolin, France",8.6m,2.98m,,,Outboard Engine,"€109,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/178086,2026-12-17,bateau a moteur
+173136,ZODIAC,ZODIAC NZO 700,2019,Secondhand,"Naples, Italy",6.99m,3.2m,,,Outboard Engine,"€74,998 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/173136,2026-12-17,bateau a moteur
+171997,JEANNEAU,JEANNEAU CAP CAMARAT 6.5 WA SÉRIE 3,2023,Secondhand,"Grimaud, France",6.31m,2.51m,,,Outboard Engine,"€54,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/171997,2026-12-17,bateau a moteur
+161366,MARAM,MARAM,1989,Secondhand,"Borriana/Burriana, Spain",29.85m,5.25m,10,750hp,,"€450,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/161366,2026-12-17,bateau a moteur
+202744,BENETEAU,BENETEAU FLYER 8 SUNDECK,2020,Secondhand,"Vigo, Spain",817m,253m,,,Outboard Engine,€99 incl. VAT,https://www.bandofboats.com/en/boats-for-sale/202744,2026-12-17,bateau a moteur
+202731,JEANNEAU,JEANNEAU MERRY FISHER 795 SÉRIE 2,2027,New,"Saint-Quay-Portrieux, France",7.74m,2.8m,4,200hp,Outboard Engine,"€109,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202731,2026-12-17,bateau a moteur
+202576,JEANNEAU,JEANNEAU LEADER 705,2001,Secondhand,"Flotte, France",7.15m,2.59m,,,Outboard Engine,"€12,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202576,2026-12-17,bateau a moteur
+202567,JEANNEAU,JEANNEAU CAP CAMARAT 6.5 CC SÉRIE 3,2022,Secondhand,"Noirmoutier, France",6.86m,2.48m,,,Outboard Engine,"€48,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202567,2026-12-17,bateau a moteur
+201245,EM,EM 600,2014,Secondhand,"Messina, Italy",19.3m,5.2m,6,1800hp,Inboard,"€429,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/201245,2026-12-17,bateau a moteur
+200318,GUY,GUY COUACH 1201,1990,Secondhand,"Masnou, Spain",11.8m,3.8m,1,375hp,Inboard,"€45,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200318,2026-12-17,bateau a moteur
+199997,TULLIO,TULLIO ABBATE 25 ELITE,1991,Secondhand,"LAGO MAGGIORE, Italy",7.5m,2.34m,,,Inboard,"€23,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199997,2026-12-17,bateau a moteur
+199502,ARVOR,ARVOR 23,2002,Secondhand,"Flamanville, France",7.3m,2.7m,,110hp,Inboard,"€11,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199502,2026-12-17,bateau a moteur
+199401,JEANNEAU,JEANNEAU MERRY FISHER 695,2016,Secondhand,"Talmont-Saint-Hilaire, France",6.45m,2.54m,2,150hp,Outboard Engine,"€44,600 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199401,2026-12-17,bateau a moteur
+198634,JEANNEAU,JEANNEAU CAP CAMARAT 545 STYLE,2008,Secondhand,"Île-d'Yeu, France",5.43m,2.35m,,,Outboard Engine,"€11,800 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198634,2026-12-17,bateau a moteur
+198301,T,T 62,1992,Secondhand,"La Spezia, Italy",18.9m,5.25m,7,1000hp,,"€260,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198301,2026-12-17,bateau a moteur
+198174,JEANNEAU,JEANNEAU CAP CAMARAT 5.5 BR SÉRIE 2,2017,Secondhand,"Nice, France",5.21m,2.36m,,,Outboard Engine,"€22,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198174,2026-12-17,bateau a moteur
+197749,SEA,SEA WATER 300 PHANTOM,2024,Secondhand,"Arzachena, Italy",9.99m,3.6m,,350hp,Outboard Engine,"€199,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/197749,2026-12-17,bateau a moteur
+197052,BENETEAU,BENETEAU ANTARES SERIE 8,1996,Secondhand,"Noirmoutier, France",7.98m,2.95m,1,200hp,Inboard,"€46,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/197052,2026-12-17,bateau a moteur
+196874,GALEON,GALEON 360 FLY,2022,Secondhand,"Saltsjöbaden, Sweden",11.37m,3.48m,6,250hp,Inboard,"€333,794 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/196874,2026-12-17,bateau a moteur
+196342,BENETEAU,BENETEAU ANTARES 8 IB,2008,Secondhand,"Saint-Malo, France",8.36m,2.95m,4,200hp,Inboard,"€49,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/196342,2026-12-17,bateau a moteur
+196179,STARFISHER,STARFISHER 840,2009,Secondhand,"Vigo, Spain",8.4m,3.1m,4,260hp,Inboard,"€49,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/196179,2026-12-17,bateau a moteur
+184608,ACM,ACM HERITAGE 26,1999,Secondhand,"Pornichet, France",7.99m,2.6m,4,150hp,Inboard,"€39,990 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/184608,2026-12-17,bateau a moteur
+193796,CONAM,CONAM 40 SYNTHESI,1992,Secondhand,"Naples, Italy",11.98m,3.5m,2,231hp,Inboard,"€35,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/193796,2026-12-17,bateau a moteur
+193428,RIVA,RIVA 76 PERSEO,2018,Secondhand,"Olbia, Italy",23.35m,5.75m,6,1800hp,,"€2,550,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/193428,2026-12-17,bateau a moteur
+193275,CRUISERS,CRUISERS 3672 EXPRESS,2000,Secondhand,"Vallauris, France",12.3m,4m,5,700hp,Inboard,"€75,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/193275,2026-12-17,bateau a moteur
+192320,FERRETTI,FERRETTI 39,1990,Secondhand,"Fiumicino, Italy",12m,3.94m,3,380hp,Inboard,"€65,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/192320,2026-12-17,bateau a moteur
+191459,WAALSHOKKER,WAALSHOKKER,1930,Secondhand,"Joinville-le-Pont, France",14.84m,4.6m,1,,,"€153,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/191459,2026-12-17,bateau a moteur
+188553,JEANNEAU,JEANNEAU CAP CAMARAT 7.5 WA,2012,Secondhand,"Matignon, France",7.42m,2.55m,,,Outboard Engine,"€36,400 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/188553,2026-12-17,bateau a moteur
+186519,BENETEAU,BENETEAU ANTARES 30,2013,Secondhand,"Pornic, France",10.22m,3.35m,6,370hp,Inboard,"€78,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/186519,2026-12-17,bateau a moteur
+185989,JEANNEAU,JEANNEAU CAP CAMARAT 635 CC,2007,Secondhand,"Cherbourg-en-Cotentin, France",6.23m,2.48m,,,Outboard Engine,"€22,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/185989,2026-12-17,bateau a moteur
+179403,RIVA,RIVA 102 CORSARO SUPER,2022,Secondhand,"Pisa, Italy",30.24m,6.7m,10,2638hp,,"€9,800,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/179403,2026-12-17,bateau a moteur
+183019,BENETEAU,BENETEAU BARRACUDA 7,2018,Secondhand,"Pornichet, France",7.39m,2.5m,2,200hp,Outboard Engine,"€49,990 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/183019,2026-12-17,bateau a moteur
+158854,BENETEAU,BENETEAU SWIFT TRAWLER 30,2019,Secondhand,"Naples, Italy",9.99m,3.53m,2,370hp,Inboard,"€158,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/158854,2026-12-17,bateau a moteur
+156175,LOOKER,LOOKER 350,2015,Secondhand,"Lagoa, Portugal",10.5m,4.14m,,370hp,Inboard,"€179,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/156175,2026-12-17,bateau a moteur
+202948,WIMBI,WIMBI BOATS W7I,2019,Secondhand,"Alicante, Spain",7.99m,2.75m,,,Inboard,"€45,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202948,2026-12-17,bateau a moteur
+202887,JEANNEAU,JEANNEAU MERRY FISHER 855,2013,Secondhand,"Saint-Raphaël, France",7.95m,2.92m,4,300hp,Outboard Engine,"€65,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202887,2026-12-17,bateau a moteur
+202783,BAVARIA,BAVARIA SPORT 38,2006,Secondhand,"Nice, France",11.35m,3.84m,1,310hp,Inboard,"€66,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202783,2026-12-17,bateau a moteur
+202707,JEANNEAU,JEANNEAU MERRY FISHER 755 MARLIN,2014,Secondhand,"La Trinité-sur-Mer, France",7.74m,2.81m,2,200hp,Outboard Engine,"€39,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202707,2026-12-17,bateau a moteur
+202381,BENETEAU,BENETEAU ANTARES SERIE 9,1999,Secondhand,"La Rochelle, France",9.18m,3.13m,4,230hp,Inboard,"€39,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202381,2026-12-17,bateau a moteur
+202125,EAU,EAU CLAIRE 930,1985,Secondhand,"Seurre, France",9.3m,3.6m,5,34hp,,"€26,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202125,2026-12-17,bateau a moteur
+202129,BENETEAU,BENETEAU ANTARES 780,2014,Secondhand,"Masnou, Spain",7.23m,2.78m,2,150hp,Outboard Engine,"€47,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202129,2026-12-17,bateau a moteur
+201251,MENORQUIN,MENORQUIN 31,1991,Secondhand,"Masnou, Spain",6.01m,2.26m,2,30hp,Inboard,"€15,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/201251,2026-12-17,bateau a moteur
+201259,COMAR,COMAR CLANSHIP 52 FLY,1992,Secondhand,"Ancona, Italy",18m,4.81m,10,535hp,Inboard,"€129,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/201259,2026-12-17,bateau a moteur
+201182,RHEA,RHEA 23,2025,New,"La Rochelle, France",6.9m,2.5m,,,Outboard Engine,"€92,496 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/201182,2026-12-17,bateau a moteur
+201117,FOUR,FOUR SEAS FS 7,2027,Secondhand,"Castelló d'Empúries (Empuriabrava), Spain",7m,2.6m,,,,"€29,068 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/201117,2026-12-17,bateau a moteur
+201095,FAETON,FAETON 620 CC,1994,Secondhand,"Masnou, Spain",6.15m,2.27m,2,175hp,Inboard,"€4,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/201095,2026-12-17,bateau a moteur
+199055,HATTERAS,HATTERAS 72,1985,Secondhand,"Cambrils, Spain",22.15m,5.69m,10,870hp,Inboard,"€145,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199055,2026-12-17,bateau a moteur
+201089,CRANCHI,CRANCHI MEDITERRANEE 50 OPEN,2004,Secondhand,"Leghorn, Italy",16m,4.2m,6,715hp,Inboard,"€169,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/201089,2026-12-17,bateau a moteur
+200835,BARGE,BARGE ALU,1991,Secondhand,"Matignon, France",5.5m,2.09m,,,Outboard Engine,"€7,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200835,2026-12-17,bateau a moteur
+199950,JEANNEAU,JEANNEAU MERRY FISHER 650,1996,Secondhand,"Bandol, France",6.7m,2.48m,,90hp,Inboard,"€17,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199950,2026-12-17,bateau a moteur
+199530,JEANNEAU,JEANNEAU MERRY FISHER 805,2003,Secondhand,"La Grande-Motte, France",8.25m,2.94m,4,200hp,Inboard,"€29,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199530,2026-12-17,bateau a moteur
+199510,3D,3D TENDER XPRO 535,2026,New,"Saint-Vaast-la-Hougue, France",5.35m,2.08m,,50hp,Outboard Engine,"€18,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199510,2026-12-17,bateau a moteur
+199258,TUCCOLI,TUCCOLI T 25,1994,Secondhand,"Sanremo, Italy",7.06m,2.47m,4,130hp,Inboard,"€37,800 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199258,2026-12-17,bateau a moteur
+199050,JEANNEAU,JEANNEAU CAP CAMARAT 7.5 WA SÉRIE 2,2021,Secondhand,"Pornichet, France",7.19m,2.51m,,,Outboard Engine,"€57,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199050,2026-12-17,bateau a moteur
+171496,SERENITY,SERENITY,2010,Secondhand,"Istanbul, Türkiye",40.18m,7.91m,13,1.17hp,,"€8,500,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/171496,2026-12-17,bateau a moteur
+198716,JEANNEAU,JEANNEAU MERRY FISHER 755 MARLIN,2015,Secondhand,"Oostende, Belgium",7.74m,2.81m,,,Outboard Engine,"€49,998 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198716,2026-12-17,bateau a moteur
+198371,ZODIAC,ZODIAC MEDLINE 9 NEO,2023,Secondhand,"Saint-Pierre-d'Oléron, France",8.9m,3.06m,,,Outboard Engine,"€124,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198371,2026-12-17,bateau a moteur
+198074,PRESTIGE,PRESTIGE PRESTIGE 520,2018,Secondhand,"Saint-Laurent-du-Var, France",14.5m,4.49m,,440hp,Inboard,"€695,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198074,2026-12-17,bateau a moteur
+196942,JEANNEAU,JEANNEAU CAP CAMARAT 7.5 CC SÉRIE 3,2023,Secondhand,"Pornichet, France",6.96m,2.5m,,,Outboard Engine,"€79,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/196942,2026-12-17,bateau a moteur
+197734,TECHNO,TECHNO 12 PUMA,1996,Secondhand,"Riva Trigoso, Italy",,,,,,"€29,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/197734,2026-12-17,bateau a moteur
+197671,SESSA,SESSA MARINE DORADO 32,2003,Secondhand,"Jesolo, Italy",9.96m,3.49m,5,245hp,Inboard,"€114,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/197671,2026-12-17,bateau a moteur
+197313,JEANNEAU,JEANNEAU CAP CAMARAT 6.5 CC SÉRIE 3,2021,Secondhand,"Capbreton, France",6.11m,2.48m,,,Outboard Engine,"€44,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/197313,2026-12-17,bateau a moteur
+197229,ULTRAMAR,ULTRAMAR 450 CABINE,1993,Secondhand,"Barcarès, France",4.5m,1.4m,,,Outboard Engine,"€4,100 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/197229,2026-12-17,bateau a moteur
+197158,NICOLS,NICOLS YACHT CONFORT 900 DP,1999,Secondhand,"Saint-Jean-de-Losne, France",8.85m,3.4m,7,36.71hp,,"€49,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/197158,2026-12-17,bateau a moteur
+196943,PESCADOR,PESCADOR 485,2022,Secondhand,"Trébeurden, France",4.82m,2.1m,,,Outboard Engine,"€12,990 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/196943,2026-12-17,bateau a moteur
+196884,JEANNEAU,JEANNEAU LEADER 8,2010,Secondhand,"Biscarrosse, France",8.95m,2.99m,4,320hp,Inboard,"€49,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/196884,2026-12-17,bateau a moteur
+196603,JEANNEAU,JEANNEAU CAP CAMARAT 7.5 CC SÉRIE 3,2022,Secondhand,"Hendaye, France",7.74m,2.55m,,,Outboard Engine,"€69,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/196603,2026-12-17,bateau a moteur
+196105,CAP,CAP 32 WA,2007,Secondhand,"La Spezia, Italy",9m,3m,,,Inboard,"€68,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/196105,2026-12-17,bateau a moteur
+195952,MAGNUM,MAGNUM 45,1987,Secondhand,"Leghorn, Italy",16.13m,4.8m,,,Inboard,"€330,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/195952,2026-12-17,bateau a moteur
+195863,DIESEL,DIESEL DUCK 44 TRAWLER MOTORSAILER,2003,Secondhand,"Attica, Greece",14.07m,4.35m,4,150hp,Inboard,"€240,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/195863,2026-12-17,bateau a moteur
+195856,ARVOR,ARVOR 230 AS,2008,Secondhand,"Dunkerque, France",7.3m,2.78m,2,150hp,Inboard,"€25,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/195856,2026-12-17,bateau a moteur
+195670,EIDER,EIDER 8500 SEA ROVER,1992,Secondhand,"Saint-Malo, France",8.5m,2.98m,4,140hp,Inboard,"€20,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/195670,2026-12-17,bateau a moteur
+195065,DC,DC 10 S,2004,Secondhand,"Portoscuso, Italy",11.5m,3.5m,6,370hp,Inboard,"€88,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/195065,2026-12-17,bateau a moteur
+194840,BENETEAU,BENETEAU FLYER 6.6 SPACEDECK,2017,Secondhand,"Lecci, France",6.8m,2.52m,,,,"€26,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/194840,2026-12-17,bateau a moteur
+194299,GRONINGER,GRONINGER TJALK,1922,Secondhand,"Moissac, France",19.6m,4.05m,6,105hp,,"€85,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/194299,2026-12-17,bateau a moteur
+192927,RAFFAELLI,RAFFAELLI 50 COMPASS ROSE,2001,Secondhand,"Ischia, Italy",14.99m,4.34m,7,456hp,Inboard,"€175,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/192927,2026-12-17,bateau a moteur
+192713,BENETEAU,BENETEAU BARRACUDA 7,2012,Secondhand,"Matignon, France",7.39m,2.66m,,,Outboard Engine,"€45,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/192713,2026-12-17,bateau a moteur
+192316,SCIALLINO,SCIALLINO 33,1995,Secondhand,"Cogoleto, Italy",10m,3.27m,6,220hp,Inboard,"€85,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/192316,2026-12-17,bateau a moteur
+192134,SAVER,SAVER 650 CABINE,2025,New,"Roma, Italy",6.5m,2.55m,,,Inboard,"€31,229 excluding tax",https://www.bandofboats.com/en/boats-for-sale/192134,2026-12-17,bateau a moteur
+192058,GRAND,GRAND BANKS 42 CLASSIC,1975,Secondhand,"Vallauris, France",11.3m,4.13m,2,130hp,Inboard,"€99,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/192058,2026-12-17,bateau a moteur
+191475,BENETEAU,BENETEAU ANTARES 10.20,1989,Secondhand,"La Rochelle, France",10.2m,3.4m,,192hp,Inboard,"€23,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/191475,2026-12-17,bateau a moteur
+190153,NUOVA,NUOVA JOLLY 35 CC PRINCE,2015,Secondhand,"Saint-Raphaël, France",9.92m,3.77m,,,Outboard Engine,"€88,997 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/190153,2026-12-17,bateau a moteur
+189875,REGAL,REGAL 2760 COMMODORE,1998,Secondhand,"Arenzano, Italy",8.76m,3.02m,1,270hp,Inboard,"€39,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/189875,2026-12-17,bateau a moteur
+189709,BERTRAM,BERTRAM 31,1987,Secondhand,"Olbia, Italy",9.15m,3.34m,,,Inboard,"€130,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/189709,2026-12-17,bateau a moteur
+189673,OCQUETEAU,OCQUETEAU OLYMPIO 630,2002,Secondhand,"Pornichet, France",6.28m,2.45m,,,Outboard Engine,"€9,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/189673,2026-12-17,bateau a moteur
+189089,ARS,ARS 24 RS,1991,Secondhand,"lampedusa, Italy",8.5m,2.6m,1,90hp,Inboard,"€20,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/189089,2026-12-17,bateau a moteur
+187077,PRESTIGE,PRESTIGE 32,2003,Secondhand,"Agde, France",9.9m,3.6m,4,285hp,Inboard,"€74,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/187077,2026-12-17,bateau a moteur
+187018,SESSA,SESSA MARINE KEY LARGO 34,2017,Secondhand,"Sant Andreu de Llavaneres, Spain",11.1m,3.3m,2,448hp,Inboard,"€138,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/187018,2026-12-17,bateau a moteur
+186951,AZIMUT,AZIMUT S6,2019,Secondhand,Italy,18m,4.75m,6,550hp,,"€1,250,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/186951,2026-12-17,bateau a moteur
+185231,JEANNEAU,JEANNEAU CAP CAMARAT 9.0 WA,2022,Secondhand,"Pornic, France",8.6m,2.98m,,,Outboard Engine,"€125,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/185231,2026-12-17,bateau a moteur
+185017,ISLAND,ISLAND GIPSY 32 SEDAN,1995,Secondhand,"Sari-Solenzara, France",9.76m,3.66m,3,210hp,Inboard,"€43,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/185017,2026-12-17,bateau a moteur
+185010,AZIMUT,AZIMUT 68 PLUS,2002,Secondhand,"Masnou, Spain",21.6m,5.5m,12,1050hp,Inboard,"€490,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/185010,2026-12-17,bateau a moteur
+184891,SESSA,SESSA MARINE KEY LARGO 20 DECK,2005,Secondhand,"Pornichet, France",6.3m,2.27m,,,Outboard Engine,"€17,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/184891,2026-12-17,bateau a moteur
+184897,CARVER,CARVER 33,1994,Secondhand,"Emilia-Romagna, Italy",11.87m,4.04m,6,200hp,Inboard,"€50,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/184897,2026-12-17,bateau a moteur
+183105,SUNSEEKER,SUNSEEKER TOMAHAWK 37,1989,Secondhand,"Hyères, France",11.2m,3.16m,2,435hp,Inboard,"€34,996 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/183105,2026-12-17,bateau a moteur
+181707,MERY,MERY 650 ARGUIN,1999,Secondhand,"Gruissan, France",6.58m,2.52m,2,75hp,Outboard Engine,"€12,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/181707,2026-12-17,bateau a moteur
+181272,RHEA,RHEA 28 TIMONIER,2012,Secondhand,"Frossay, France",8.5m,3m,,260hp,Inboard,"€75,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/181272,2026-12-17,bateau a moteur
+180237,CAMPI,CAMPI 460,2023,Secondhand,"Agde, France",12.5m,4.6m,7,25hp,,"€106,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/180237,2026-12-17,bateau a moteur
+178875,AZIMUT,AZIMUT 55 FLY,2003,Secondhand,"Castellón de la Plana, Spain",16.7m,4.75m,4,660hp,Inboard,"€255,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/178875,2026-12-17,bateau a moteur
+178417,JEANNEAU,JEANNEAU MERRY FISHER 610 HB,2000,Secondhand,"Pornic, France",6.06m,2.48m,2,80hp,Outboard Engine,"€19,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/178417,2026-12-17,bateau a moteur
+176300,HATTERAS,HATTERAS 53,1974,Secondhand,"Olbia, Italy",17.05m,4.98m,6,650hp,Inboard,"€109,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/176300,2026-12-17,bateau a moteur
+176013,NICOLS,NICOLS YACHT ESTIVALE DUO,2010,Secondhand,"Aigues-Mortes, France",8.85m,3.4m,4,40hp,,"€47,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/176013,2026-12-17,bateau a moteur
+173063,JEANNEAU,JEANNEAU MERRY FISHER 895 MARLIN OFFSHORE,2019,Secondhand,"Altea, Spain",7.98m,2.94m,5,200hp,Outboard Engine,"€114,950 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/173063,2026-12-17,bateau a moteur
+168618,BENETEAU,BENETEAU FLYER 8 SUNDECK,2022,Secondhand,"Castelló d'Empúries (Empuriabrava), Spain",8.17m,2.5m,,,Outboard Engine,"€80,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/168618,2026-12-17,bateau a moteur
+168114,FAETON,FAETON MORAGA 840,2004,Secondhand,"Borriana/Burriana, Spain",8.4m,2.98m,1,260hp,Inboard,"€39,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/168114,2026-12-17,bateau a moteur
+152122,GALEON,GALEON 280 FLYBRIDGE,2002,Secondhand,"Castelló d'Empúries (Empuriabrava), Spain",8.83m,3m,4,260hp,Inboard,"€55,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/152122,2026-12-17,bateau a moteur
+151603,SAN,SAN LORENZO 82,2013,Secondhand,"Genoa, Italy",25m,6.17m,12,3450hp,,"€2,100,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/151603,2026-12-17,bateau a moteur
+151583,RIVA,RIVA 68 EGO SUPER,2006,Secondhand,"Roma, Italy",20.8m,5.45m,7,3100hp,,"€880,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/151583,2026-12-17,bateau a moteur
+202932,JEANNEAU,JEANNEAU LEADER 805,2001,Secondhand,"Noirmoutier, France",7.8m,2.95m,2,230hp,Inboard,"€15,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202932,2026-12-17,bateau a moteur
+202893,SAGEMAR,SAGEMAR 35 SAGENE,1991,Secondhand,"Ancona, Italy",10.4m,3.72m,4,300hp,Inboard,"€60,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202893,2026-12-17,bateau a moteur
+183707,JEANNEAU,JEANNEAU CAP CAMARAT 7.5 CC SÉRIE 3,2026,New,"Hendaye, France",7.74m,2.55m,,,Outboard Engine,"€84,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/183707,2026-12-17,bateau a moteur
+202878,AQUILA,AQUILA 35 SPORT,2027,New,"Barcelona, Spain",10.81m,4.49m,1,300hp,Outboard Engine,"€430,928 excluding tax",https://www.bandofboats.com/en/boats-for-sale/202878,2026-12-17,bateau a moteur
+202884,ZODIAC,ZODIAC MEDLINE 7.5 NEO,2027,New,"Saint Pierre d'Oléron, France",7.34m,2.95m,,250hp,Outboard Engine,"€95,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202884,2026-12-17,bateau a moteur
+202875,KARDIS,KARDIS K12,2010,Secondhand,"Olbia, Italy",13m,3.95m,,,Inboard,"€110,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202875,2026-12-17,bateau a moteur
+202873,JEANNEAU,JEANNEAU CAP CAMARAT 515,2003,Secondhand,"Lézardrieux, France",5.15m,2.12m,,,Outboard Engine,"€13,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202873,2026-12-17,bateau a moteur
+202747,JEANNEAU,JEANNEAU CAP CAMARAT 755 WA,2002,Secondhand,"Arcachon, France",7.52m,2.59m,,,,"€27,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202747,2026-12-17,bateau a moteur
+202740,B2,B2 MARINE CAP FERRET 672 SUN DECK,2017,Secondhand,"La Seyne-sur-Mer, France",6.38m,2.48m,2,150hp,Outboard Engine,"€32,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202740,2026-12-17,bateau a moteur
+202703,JEANNEAU,JEANNEAU CAP CAMARAT 10.5 WA SÉRIE 2,2024,Secondhand,"Bandol, France",9.95m,3.25m,4,350hp,Outboard Engine,"€270,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202703,2026-12-17,bateau a moteur
+202695,SUNSEEKER,SUNSEEKER 82,2005,Secondhand,"Istanbul, Türkiye",23.63m,6.19m,10,1.65hp,Inboard,"€850,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/202695,2026-12-17,bateau a moteur
+202617,ZODIAC,ZODIAC PRO OPEN 650 ULTIMATE,2018,Secondhand,"Île-d'Yeu, France",6.5m,2.5m,,,Outboard Engine,"€22,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202617,2026-12-17,bateau a moteur
+202621,RHEA,RHEA 850 TIMONIER,2011,Secondhand,"Le Grau-du-Roi, France",8.5m,3.3m,4,200hp,Inboard,"€122,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202621,2026-12-17,bateau a moteur
+200923,DE,DE ANTONIO D32,2027,New,"Pornichet, France",9.9m,3.2m,4,200hp,Outboard Engine,"€321,600 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200923,2026-12-17,bateau a moteur
+202321,LAGOON,LAGOON SEVENTY 8,2020,Secondhand,"Marigot, Saint-Martin (FR)",23.8m,11m,12,580hp,Inboard,"€3,800,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/202321,2026-12-17,bateau a moteur
+202274,PACIFIC,PACIFIC CRAFT 550 OPEN,2005,Secondhand,"Castelló d'Empúries (Empuriabrava), Spain",5.57m,2.48m,,,Outboard Engine,"€15,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202274,2026-12-17,bateau a moteur
+202211,MOTOVEDETTA,MOTOVEDETTA,2000,Secondhand,"Liguria, Italy",15m,4.1m,4,672hp,,"€80,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202211,2026-12-17,bateau a moteur
+202222,QUICKSILVER,QUICKSILVER 580 PILOTHOUSE,2008,Secondhand,"La Forêt-Fouesnant, France",5.72m,2.54m,,,,"€12,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202222,2026-12-17,bateau a moteur
+202164,BAYLINER,BAYLINER AVANTI 8,2008,Secondhand,"La Seyne-sur-Mer, France",7.26m,2.57m,,260hp,,"€5,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202164,2026-12-17,bateau a moteur
+202133,GOYMAR,GOYMAR 740,1998,Secondhand,"Alicante, Spain",7.4m,2.6m,2,170hp,Inboard,"€30,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202133,2026-12-17,bateau a moteur
+201751,JEANNEAU,JEANNEAU CAP CAMARAT 6.5 CC STYLE,2013,Secondhand,"Pornic, France",6.23m,2.48m,,,Outboard Engine,"€25,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/201751,2026-12-17,bateau a moteur
+201192,CIENNEBI,CIENNEBI 960,2021,Secondhand,"Ancona, Italy",9.24m,0.5m,,,Outboard Engine,"€45,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/201192,2026-12-17,bateau a moteur
+200688,RHEA,RHEA 23,2022,New,"Le Grau-du-Roi, France",6.9m,2.49m,,,Outboard Engine,"€79,790 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200688,2026-12-17,bateau a moteur
+200691,RHEA,RHEA 27 OPEN,2023,New,"Le Grau-du-Roi, France",7.5m,2.8m,,,Outboard Engine,"€105,920 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200691,2026-12-17,bateau a moteur
+201174,BENETEAU,BENETEAU FLYER 8.8 SUNDECK,2020,Secondhand,"Genoa, Italy",8.5m,2.94m,4,250hp,Outboard Engine,"€105,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/201174,2026-12-17,bateau a moteur
+201100,BENETEAU,BENETEAU ANTARES 7 OB,2017,Secondhand,"Lagoa, Portugal",6.48m,2.5m,3,175hp,Outboard Engine,"€50,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/201100,2026-12-17,bateau a moteur
+200717,BAYLINER,BAYLINER TROPHY 2302,1996,Secondhand,"Leghorn, Italy",7m,,,115hp,,"€18,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200717,2026-12-17,bateau a moteur
+200628,BENETEAU,BENETEAU ANTARES 550 CALANQUE,1995,Secondhand,"Calvados, France",5.5m,2.3m,,50hp,,"€7,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200628,2026-12-17,bateau a moteur
+200562,GRAND,GRAND BANKS 32,1995,Secondhand,"Punat, Croatia",9.79m,3.53m,4,90hp,Inboard,"€150,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200562,2026-12-17,bateau a moteur
+200329,ORIGINAL,ORIGINAL 800,2024,Secondhand,"Terracina, Italy",8.4m,2.92m,,,Outboard Engine,"€69,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200329,2026-12-17,bateau a moteur
+200243,SACS,SACS 47 REBEL,2020,Secondhand,"Naples, Italy",14.06m,4.03m,,,Inboard,"€495,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200243,2026-12-17,bateau a moteur
+200017,ULTRAMAR,ULTRAMAR 450 CABINE,1993,Secondhand,"Barcarès, France",4.5m,1.4m,,,Outboard Engine,"€4,170 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200017,2026-12-17,bateau a moteur
+199514,3D,3D TENDER PATROL 550,2026,New,"Cherbourg-en-Cotentin, France",5.5m,2.4m,,,Outboard Engine,"€26,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199514,2026-12-17,bateau a moteur
+199508,SEALINE,SEALINE 37,1996,Secondhand,"Flamanville, France",11.3m,3.7m,4,220hp,Inboard,"€49,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199508,2026-12-17,bateau a moteur
+199400,JEANNEAU,JEANNEAU CAP CAMARAT 9.0 WA,2018,Secondhand,"Oostende, Belgium",8.6m,2.98m,,,Outboard Engine,"€90,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199400,2026-12-17,bateau a moteur
+184655,ACM,ACM 1155,1995,Secondhand,"Vannes, France",11.55m,3.4m,6,230hp,Inboard,"€59,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/184655,2026-12-17,bateau a moteur
+199138,B2,B2 MARINE CAP FERRET 550 SUN DECK,2005,Secondhand,"Cherbourg-en-Cotentin, France",5.35m,2.15m,,,Outboard Engine,"€13,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199138,2026-12-17,bateau a moteur
+199133,ACM,ACM 1155,1993,Secondhand,"Arzon, France",11.82m,3.6m,6,230hp,Inboard,"€39,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/199133,2026-12-17,bateau a moteur
+198626,FAIRLINE,FAIRLINE PHANTOM 46,2004,Secondhand,"Masnou, Spain",14.59m,4.32m,6,480hp,Inboard,"€215,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198626,2026-12-17,bateau a moteur
+198363,CATHARSIS,CATHARSIS 930,2026,New,"Cannes, France",9.3m,3m,4,350hp,Outboard Engine,"€165,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198363,2026-12-17,bateau a moteur
+198828,B2,B2 MARINE CAP FERRET 500 S2,2003,Secondhand,"Pornic, France",4.82m,1.95m,,,Outboard Engine,"€9,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198828,2026-12-17,bateau a moteur
+198731,ZODIAC,ZODIAC MEDLINE 6.8,2027,New,"Le Grau-du-Roi, France",6.99m,2.55m,,,Outboard Engine,"€83,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198731,2026-12-17,bateau a moteur
+198719,BENETEAU,BENETEAU ANTARES 750 HB,2011,Secondhand,"Arcachon, France",6.97m,2.78m,3,135hp,Outboard Engine,"€42,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198719,2026-12-17,bateau a moteur
+198642,GUY,GUY COUACH 950,1990,Secondhand,"Arcachon, France",9.8m,3.26m,4,400hp,Inboard,"€25,800 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198642,2026-12-17,bateau a moteur
+198575,PRESTIGE,PRESTIGE PRESTIGE 420,2024,Secondhand,"Fréjus, France",11.36m,4.1m,4,380hp,Inboard,"€530,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/198575,2026-12-17,bateau a moteur
+198447,JEANNEAU,JEANNEAU MERRY FISHER 1095,2020,Secondhand,"Torrevieja, Spain",10.45m,3.32m,6,200hp,Outboard Engine,"€165,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198447,2026-12-17,bateau a moteur
+198291,GUY,GUY COUACH 660,1989,Secondhand,"Sanary-sur-Mer, France",6.54m,2.45m,2,80hp,Inboard,"€7,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198291,2026-12-17,bateau a moteur
+198118,JEANNEAU,JEANNEAU CAP CAMARAT 7.5 WA,2022,Secondhand,"Pornic, France",7.42m,2.55m,,,Outboard Engine,"€85,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/198118,2026-12-17,bateau a moteur
+197843,CANTIERE,CANTIERE NAUTICO MONOPOLI GOZZO,1966,Secondhand,"Bari, Italy",12.3m,3.5m,,,Inboard,"€30,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/197843,2026-12-17,bateau a moteur
+197209,VALIANT,VALIANT 750 VANGUARD CRUISER,2007,Secondhand,"Fréjus, France",7.49m,2.85m,,,Outboard Engine,"€27,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/197209,2026-12-17,bateau a moteur
+197155,BARCA,BARCA PILOTINA ENTROBORDO,1987,Secondhand,"Alassio, Italy",8m,2.7m,2,220hp,Inboard,"€28,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/197155,2026-12-17,bateau a moteur
+196971,BENETEAU,BENETEAU ANTARES 6 OB,2008,Secondhand,"Saint-Malo, France",7.21m,2.59m,2,110hp,,"€22,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/196971,2026-12-17,bateau a moteur
+196895,AZIMUT,AZIMUT S7,2019,Secondhand,"San Roque, Spain",21.68m,5.15m,10,800hp,,"€2,150,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/196895,2026-12-17,bateau a moteur
+196892,BENETEAU,BENETEAU BARRACUDA 6,2020,Secondhand,"Pornichet, France",5.52m,2.4m,2,115hp,Outboard Engine,"€33,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/196892,2026-12-17,bateau a moteur
+196698,OCQUETEAU,OCQUETEAU 600 OSTREA T TOP,2015,Secondhand,"Pornichet, France",5.99m,2.45m,,,Outboard Engine,"€29,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/196698,2026-12-17,bateau a moteur
+196491,ZODIAC,ZODIAC OPEN 7 NEO,2018,Secondhand,"Pornic, France",6.95m,2.54m,,,Outboard Engine,"€38,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/196491,2026-12-17,bateau a moteur
+195778,MYABCA,MYABCA 32,1985,Secondhand,"Masnou, Spain",9.36m,3.5m,2,140hp,Inboard,"€49,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/195778,2026-12-17,bateau a moteur
+195732,BENETEAU,BENETEAU ANTARES SERIE 9.80 FLY,2006,Secondhand,"Le Verdon-sur-Mer, France",9.56m,3.36m,4,200hp,Inboard,"€79,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/195732,2026-12-17,bateau a moteur
+195354,CAPELLI,CAPELLI TEMPEST 900 WA,2019,Secondhand,"Alicante, Spain",8.76m,3.21m,,300hp,Outboard Engine,"€80,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/195354,2026-12-17,bateau a moteur
+195151,BAIA,BAIA 50 FORCE ONE,1990,Secondhand,"Terracina, Italy",14.8m,4.26m,6,725hp,Inboard,"€130,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/195151,2026-12-17,bateau a moteur
+195092,BENETEAU,BENETEAU FLYER 6.6 SPACEDECK,2015,Secondhand,"Arcachon, France",6.4m,2.52m,,,,"€29,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/195092,2026-12-17,bateau a moteur
+194829,BENETEAU,BENETEAU ANTARES 8 OB,2022,Secondhand,"Lagoa, Portugal",8.06m,2.8m,4,250hp,Outboard Engine,"€90,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/194829,2026-12-17,bateau a moteur
+193896,CUSTOM,CUSTOM 90 FT,2026,Secondhand,"Dubai, United Arab Emirates",27.43m,6m,8,1hp,,€1 incl. VAT,https://www.bandofboats.com/en/boats-for-sale/193896,2026-12-17,bateau a moteur
+193897,BAGLIETTO,BAGLIETTO CUSTOM 54M,2009,Secondhand,"Ancona, Italy",54m,10.2m,10,1939hp,,"€17,500,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/193897,2026-12-17,bateau a moteur
+193234,SIBE,SIBE MARINE 730,1993,Secondhand,"Andora, Italy",7.3m,2.8m,1,182hp,Inboard,"€18,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/193234,2026-12-17,bateau a moteur
+193138,SEALINE,SEALINE S41,1999,Secondhand,"San Javier, Spain",12.56m,4.06m,4,570hp,Inboard,"€105,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/193138,2026-12-17,bateau a moteur
+192284,CANALETTI,CANALETTI ONE-OFF 13.20,1982,Secondhand,"La Spezia, Italy",13.21m,4.24m,6,270hp,Inboard,"€95,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/192284,2026-12-17,bateau a moteur
+192470,BENETEAU,BENETEAU FLYER 8 SUNDECK V2,2022,Secondhand,"Saint-Pierre-d'Oléron, France",8.17m,2.52m,,,Outboard Engine,"€72,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/192470,2026-12-17,bateau a moteur
+192275,GREENLINE,GREENLINE 33,2013,Secondhand,"Vendée, France",9.99m,3.47m,4,,,"€129,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/192275,2026-12-17,bateau a moteur
+192370,SAVER,SAVER 870 CABIN,2026,New,"Roma, Italy",8.7m,2.99m,,,Inboard,"€125,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/192370,2026-12-17,bateau a moteur
+192426,BENETEAU,BENETEAU ANTARES 780,2012,Secondhand,"Jesolo, Italy",7m,2.84m,2,200hp,Outboard Engine,"€55,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/192426,2026-12-17,bateau a moteur
+192368,PONCELET,PONCELET 4.65,1971,Secondhand,"Gent, Belgium",4.65m,1.85m,,,Outboard Engine,"€17,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/192368,2026-12-17,bateau a moteur
+192149,MITCHELL,MITCHELL 31 MK II,1978,Secondhand,"Saint-Quay-Portrieux, France",9.45m,3.35m,2,320hp,Inboard,"€29,990 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/192149,2026-12-17,bateau a moteur
+191772,JEANNEAU,JEANNEAU MERRY FISHER 795 SÉRIE 2,2026,Secondhand,"Talmont-Saint-Hilaire, France",8.14m,2.82m,,200hp,Outboard Engine,"€99,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/191772,2026-12-17,bateau a moteur
+191649,BENETEAU,BENETEAU SWIFT TRAWLER 50,2013,Secondhand,"Marignane, France",14.99m,4.65m,7,435hp,Inboard,"€379,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/191649,2026-12-17,bateau a moteur
+191190,BAJA,BAJA BANDIT 223,1993,Secondhand,"Guardistallo, Italy",6.8m,2.4m,,,Inboard,"€22,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/191190,2026-12-17,bateau a moteur
+191461,GECKO,GECKO 730 FX,2012,Secondhand,"Roma, Italy",7.3m,2.45m,,,Outboard Engine,"€18,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/191461,2026-12-17,bateau a moteur
+191507,BOSTON,BOSTON WHALER OUTRAGE 21,1996,Secondhand,"Theix-Noyalo, France",6.5m,2.25m,,,Outboard Engine,,https://www.bandofboats.com/en/boats-for-sale/191507,2026-12-17,bateau a moteur
+191088,MARCHI,MARCHI 44,1987,Secondhand,"Trieste, Italy",13.58m,4.43m,4,435hp,Inboard,"€69,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/191088,2026-12-17,bateau a moteur
+191316,JEANNEAU,JEANNEAU CAP CAMARAT 6.5 WA,2014,Secondhand,"Saint-Jean-Cap-Ferrat, France",6.59m,2.48m,,,,"€25,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/191316,2026-12-17,bateau a moteur
+190865,OCQUETEAU,OCQUETEAU 705,2012,Secondhand,"La Trinité-sur-Mer, France",7.6m,2.63m,,150hp,Inboard,"€31,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/190865,2026-12-17,bateau a moteur
+190840,BOSTON,BOSTON WHALER CONQUEST 305,2008,Secondhand,"Roma, Italy",9.8m,3.2m,,,Outboard Engine,"€85,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/190840,2026-12-17,bateau a moteur
+190676,JEANNEAU,JEANNEAU CAP CAMARAT 715 WA,2007,Secondhand,"Alicante, Spain",6.85m,2.52m,,,Outboard Engine,"€29,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/190676,2026-12-17,bateau a moteur
+190671,JEANNEAU,JEANNEAU MERRY FISHER 895 SPORT SÉRIE 2,2024,Secondhand,"Pornic, France",8.94m,2.95m,6,200hp,Outboard Engine,"€196,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/190671,2026-12-17,bateau a moteur
+190013,DC,DC 14,1998,Secondhand,"Ravenna, Italy",14m,4.86m,6,600hp,Inboard,"€140,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/190013,2026-12-17,bateau a moteur
+190277,JEANNEAU,JEANNEAU MERRY FISHER 695 SPORT SÉRIE 2,2026,New,"Cherbourg-en-Cotentin, France",6.71m,2.54m,1,150hp,Outboard Engine,"€78,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/190277,2026-12-17,bateau a moteur
+189742,JEANNEAU,JEANNEAU LEADER 625,2006,Secondhand,"La Rochelle, France",6.23m,2.48m,2,200hp,Outboard Engine,"€15,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/189742,2026-12-17,bateau a moteur
+189626,RAFFAELLI,RAFFAELLI 40 SHAMAL,2002,Secondhand,"Genoa, Italy",12.2m,3.6m,2,600hp,Inboard,"€99,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/189626,2026-12-17,bateau a moteur
+189471,BENETEAU,BENETEAU FLYER 7.7 SPACEDECK,2015,Secondhand,"Bénodet, France",7.64m,2.66m,,,,"€33,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/189471,2026-12-17,bateau a moteur
+189052,WELLCRAFT,WELLCRAFT 28 T-TOP SPORT,2026,New,"Lagoa, Portugal",8.51m,2.9m,,,Outboard Engine,"€119,880 excluding tax",https://www.bandofboats.com/en/boats-for-sale/189052,2026-12-17,bateau a moteur
+188277,MER,MER VISTA FMDA 860,2024,Secondhand,"Palermo, Italy",8.6m,3m,,,Inboard,"€65,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/188277,2026-12-17,bateau a moteur
+187863,SEALINE,SEALINE 290,1991,Secondhand,"Ravenna, Italy",9.3m,1m,,1hp,Inboard,"€27,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/187863,2026-12-17,bateau a moteur
+187564,CRUISERS,CRUISERS 300 EXPRESS,2006,Secondhand,"Palma  de Mallorca, Spain",10m,3.3m,,,Inboard,"€99,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/187564,2026-12-17,bateau a moteur
+187209,MX,MX 650 PRO,2017,Secondhand,"Palma  de Mallorca, Spain",6.8m,2.69m,,115hp,Outboard Engine,"€45,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/187209,2026-12-17,bateau a moteur
+187068,ARVOR,ARVOR 250 AS,2005,Secondhand,"Pornichet, France",8.3m,2.93m,2,230hp,Inboard,"€34,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/187068,2026-12-17,bateau a moteur
+186693,BATEAU,BATEAU DE PECHE ALUMINIUM,2019,Secondhand,"Saint-Laurent-de-la-Prée, France",6.99m,2.5m,,,Outboard Engine,"€42,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/186693,2026-12-17,bateau a moteur
+186687,JEANNEAU,JEANNEAU MERRY FISHER 925,2005,Secondhand,"Ouistreham, France",9.76m,3.16m,5,285hp,Inboard,"€58,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/186687,2026-12-17,bateau a moteur
+186522,BEACH,BEACH CRAFT,1981,Secondhand,Belgium,9.38m,2.96m,3,220hp,,"€35,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/186522,2026-12-17,bateau a moteur
+186415,JEANNEAU,JEANNEAU CAP CAMARAT 10.5 WA,2016,Secondhand,"Agde, France",9.36m,3.21m,,,Outboard Engine,"€122,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/186415,2026-12-17,bateau a moteur
+186088,DOQUEVE,DOQUEVE 460 MAJESTIC,2003,Secondhand,"Masnou, Spain",14.95m,4.05m,8,480hp,Inboard,"€179,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/186088,2026-12-17,bateau a moteur
+185988,JEANNEAU,JEANNEAU MERRY FISHER 795,2024,Secondhand,"Cherbourg-en-Cotentin, France",7.9m,2.81m,,200hp,Outboard Engine,"€84,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/185988,2026-12-17,bateau a moteur
+185932,TECNOMAR,TECNOMAR FOR LAMBORGHINI 63,2026,Secondhand,"La Spezia, Italy",19.98m,5.42m,4,1.97hp,,"€4,980,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/185932,2026-12-17,bateau a moteur
+185440,JEANNEAU,JEANNEAU MERRY FISHER 705,2011,Secondhand,"Propriano, France",6.92m,2.77m,,,Inboard,"€38,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/185440,2026-12-17,bateau a moteur
+184846,RIVA,RIVA 88 FOLGORE,2024,Secondhand,"La Spezia, Italy",26.92m,6.31m,10,2638hp,,"€7,200,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/184846,2026-12-17,bateau a moteur
+184677,BENETEAU,BENETEAU BARRACUDA 8,2017,Secondhand,"Hendaye, France",7.99m,2.8m,2,150hp,Outboard Engine,"€77,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/184677,2026-12-17,bateau a moteur
+177845,JEANNEAU,JEANNEAU MERRY FISHER 605 SÉRIE 2,2023,Secondhand,Slovakia,6.65m,2.42m,1,115hp,Outboard Engine,"€50,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/177845,2026-12-17,bateau a moteur
+183022,BWA,BWA PREMIUM 34,2016,Secondhand,Portugal,10.2m,3.65m,,,Outboard Engine,"€165,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/183022,2026-12-17,bateau a moteur
+184448,DIPOL,DIPOL 600 CP OPEN,2025,New,"Malaga, Spain",5.95m,2.32m,,,,,https://www.bandofboats.com/en/boats-for-sale/184448,2026-12-17,bateau a moteur
+184339,JEANNEAU,JEANNEAU MERRY FISHER 805,2003,Secondhand,"Cadaqués, Spain",8.25m,2.88m,1,200hp,Inboard,"€39,800 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/184339,2026-12-17,bateau a moteur
+184188,AZIMUT,AZIMUT ATLANTIS 35,2007,Secondhand,"Venice, Italy",10.4m,3.55m,,310hp,Inboard,"€133,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/184188,2026-12-17,bateau a moteur
+127711,RIVA,RIVA 66 RIBELLE,2019,Secondhand,"Palma  de Mallorca, Spain",20.67m,5.29m,6,1550hp,,"€2,495,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/127711,2026-12-17,bateau a moteur
+172043,RIVA,RIVA 76 PERSEO,2024,Secondhand,"Barcelona, Spain",23.25m,5.75m,8,1800hp,,"€4,250,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/172043,2026-12-17,bateau a moteur
+183714,JEANNEAU,JEANNEAU MERRY FISHER 895,2022,Secondhand,"Pornichet, France",9.07m,2.99m,4,175hp,Outboard Engine,"€138,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/183714,2026-12-17,bateau a moteur
+183095,JEANNEAU,JEANNEAU CAP CAMARAT 755 WA,2003,Secondhand,"Pornichet, France",7.52m,2.59m,,,Outboard Engine,"€20,400 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/183095,2026-12-17,bateau a moteur
+183377,SESSA,SESSA MARINE OYSTER 42,2004,Secondhand,"San Javier, Spain",12.9m,3.85m,2,570hp,Inboard,"€120,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/183377,2026-12-17,bateau a moteur
+183234,CS10,CS10 HT,2027,New,"La Croix-Valmer, France",10.65m,3.3m,4,350hp,Outboard Engine,"€386,940 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/183234,2026-12-17,bateau a moteur
+182891,BAVARIA,BAVARIA 37 SPORT,2004,Secondhand,"Nettuno, Italy",11.3m,3.84m,4,300hp,Inboard,"€99,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/182891,2026-12-17,bateau a moteur
+182406,JEANNEAU,JEANNEAU MERRY FISHER 855 LEGENDE,2015,Secondhand,"Saint-Quay-Portrieux, France",8.72m,2.99m,6,150hp,Outboard Engine,"€75,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/182406,2026-12-17,bateau a moteur
+182314,JEANNEAU,JEANNEAU MERRY FISHER 695 SPORT SÉRIE 2,2023,New,"Matignon, France",7.61m,2.53m,,150hp,Outboard Engine,"€87,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/182314,2026-12-17,bateau a moteur
+182217,JEANNEAU,JEANNEAU CAP CAMARAT 7.5 WA SÉRIE 3,2024,Secondhand,"Dinard, France",7.37m,6.96m,,,Outboard Engine,"€84,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/182217,2026-12-17,bateau a moteur
+182050,JEANNEAU,JEANNEAU MERRY FISHER 695 SPORT SÉRIE 2,2024,New,"Plourhan, France",7.62m,2.54m,2,150hp,Outboard Engine,"€84,800 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/182050,2026-12-17,bateau a moteur
+181629,JEANNEAU,JEANNEAU CAP CAMARAT 7.5 WA SÉRIE 3,2024,Secondhand,"Dinard, France",7.37m,2.55m,,,Outboard Engine,"€117,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/181629,2026-12-17,bateau a moteur
+181576,APREA,APREA 50 SORRENTO,2014,Secondhand,"La Spezia, Italy",16.3m,5.5m,,530hp,Inboard,"€375,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/181576,2026-12-17,bateau a moteur
+180356,CHRIS,CHRIS CRAFT CONCEPT 19,1997,Secondhand,"San Javier, Spain",5.64m,2.44m,,,Inboard,"€7,995 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/180356,2026-12-17,bateau a moteur
+180126,JEANNEAU,JEANNEAU NC 11,2013,Secondhand,"La Trinité-sur-Mer, France",10.55m,3.73m,6,200hp,Inboard,"€125,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/180126,2026-12-17,bateau a moteur
+180083,SPX,SPX RIB 24 DINETTE,2026,Secondhand,"Le Grau-du-Roi, France",8m,2.8m,,,Outboard Engine,"€126,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/180083,2026-12-17,bateau a moteur
+180013,JEANNEAU,JEANNEAU NC 9,2013,Secondhand,"Saint-Florent, France",9.43m,3.15m,6,260hp,Inboard,"€118,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/180013,2026-12-17,bateau a moteur
+179566,FAETON,FAETON MORAGA 910,2003,Secondhand,"La Grande-Motte, France",9.22m,3.25m,,200hp,,"€39,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/179566,2026-12-17,bateau a moteur
+179018,JEANNEAU,JEANNEAU CAP CAMARAT 10.5 WA SÉRIE 2,2024,Secondhand,"Massanassa, Spain",9.95m,3.25m,4,300hp,Outboard Engine,"€329,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/179018,2026-12-17,bateau a moteur
+178935,BENETEAU,BENETEAU GRAN TURISMO 34,2014,Secondhand,"Turballe, France",10m,3.35m,6,220hp,Inboard,"€134,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/178935,2026-12-17,bateau a moteur
+177967,BENETEAU,BENETEAU ANTARES 9,2020,Secondhand,"Split, Croatia",9.12m,2.95m,4,200hp,Outboard Engine,"€89,900 excluding tax",https://www.bandofboats.com/en/boats-for-sale/177967,2026-12-17,bateau a moteur
+176301,AIRONE,AIRONE,2000,Secondhand,"Olbia, Italy",11.75m,4.34m,,,Outboard Engine,"€49,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/176301,2026-12-17,bateau a moteur
+174401,JEANNEAU,JEANNEAU LEADER 805,2002,Secondhand,"Beaulieu-sur-Mer, France",7.8m,2.95m,4,285hp,Inboard,"€35,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/174401,2026-12-17,bateau a moteur
+172445,BAVARIA,BAVARIA SPORT 38,2006,Secondhand,"Fiumicino, Italy",11.9m,3.84m,5,310hp,Inboard,"€75,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/172445,2026-12-17,bateau a moteur
+171793,CAT,CAT 12.0 CRUISE,2018,Secondhand,"Lagoa, Portugal",11.9m,5.95m,4,0.07hp,Inboard,"€342,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/171793,2026-12-17,bateau a moteur
+169512,JEANNEAU,JEANNEAU CAP CAMARAT 7.5 CC SÉRIE 2,2012,Secondhand,"Saint-Pierre-d'Oléron, France",6.95m,2.54m,,,Outboard Engine,"€32,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/169512,2026-12-17,bateau a moteur
+169094,BAVARIA,BAVARIA 34 SPORT,2011,Secondhand,"Salerno, Italy",10.28m,3.59m,6,220hp,Inboard,"€89,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/169094,2026-12-17,bateau a moteur
+169077,JEANNEAU,JEANNEAU CAP CAMARAT 635 WA,2010,Secondhand,"La Seyne-sur-Mer, France",6.23m,2.48m,,,Outboard Engine,"€24,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/169077,2026-12-17,bateau a moteur
+168775,KADEY-KROGEN,KADEY-KROGEN 42,1985,Secondhand,"Cartagena, Spain",12.87m,4.82m,6,134.99hp,Inboard,"€199,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/168775,2026-12-17,bateau a moteur
+168404,HATTERAS,HATTERAS 45 CONVERTIBILE,1988,Secondhand,"Goro, Italy",13.84m,4.42m,2,535hp,Inboard,"€40,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/168404,2026-12-17,bateau a moteur
+167699,JEANNEAU,JEANNEAU CAP CAMARAT 7.5 WA SÉRIE 2,2021,Secondhand,"Orihuela, Spain",6.96m,2.5m,,,Outboard Engine,"€75,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/167699,2026-12-17,bateau a moteur
+167298,NUOVA,NUOVA JOLLY 700 XL,2019,Secondhand,"Grimaud, France",7.7m,3.24m,,200hp,Outboard Engine,"€34,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/167298,2026-12-17,bateau a moteur
+167292,STARFISHER,STARFISHER 840,2006,Secondhand,"Castelldefels, Spain",7.49m,3.03m,2,165hp,Inboard,"€43,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/167292,2026-12-17,bateau a moteur
+165330,FAIRLINE,FAIRLINE 24 CARRERA MK II,1987,Secondhand,"Roma, Italy",7.34m,2.87m,4,130hp,Inboard,"€19,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/165330,2026-12-17,bateau a moteur
+160163,CAPELLI,CAPELLI TEMPEST 900 WA,2023,Secondhand,"Bandol, France",8.76m,3.3m,,,Outboard Engine,"€141,250 excluding tax",https://www.bandofboats.com/en/boats-for-sale/160163,2026-12-17,bateau a moteur
+155751,ZODIAC,ZODIAC X10CC,2025,New,"La Rochelle, France",9.99m,3.8m,,400hp,Outboard Engine,"€359,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/155751,2026-12-17,bateau a moteur
+153855,JEANNEAU,JEANNEAU CAP CAMARAT 925 WA,2006,Secondhand,"Pornic, France",9.54m,3.1m,,,Outboard Engine,"€70,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/153855,2026-12-17,bateau a moteur
+153670,EMERA,EMERA,1974,Secondhand,"Genoa, Italy",40m,7.32m,15,3000hp,,"€2,200,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/153670,2026-12-17,bateau a moteur
+151602,PERSHING,PERSHING 80,2009,Secondhand,"Genoa, Italy",23.99m,6m,11,4800hp,,"€2,200,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/151602,2026-12-17,bateau a moteur
+150899,SEA,SEA RAY 340 EXPRESS CRUISER,1989,Secondhand,"San Javier, Spain",10.01m,3.5m,,,Inboard,"€49,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/150899,2026-12-17,bateau a moteur
+147959,EDERSHIP,EDERSHIP SYMBOL 50,1991,Secondhand,Croatia,15.85m,4.88m,,,,"€55,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/147959,2026-12-17,bateau a moteur
+147005,FAETON,FAETON SCAPE 26,2006,Secondhand,"San Javier, Spain",7.49m,2.79m,1,255hp,Inboard,"€32,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/147005,2026-12-17,bateau a moteur
+136702,BALI,BALI MY 4.3,2019,Secondhand,"Castelldefels, Spain",12.98m,7.12m,8,500hp,Inboard,"€715,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/136702,2026-12-17,bateau a moteur
+125128,TRADEWIND,TRADEWIND 43,1988,Secondhand,"Calabria, Italy",14.5m,4.45m,7,306hp,,"€140,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/125128,2026-12-17,bateau a moteur
+108746,CHANTIER,CHANTIER BERTIN CUSTOM BUILT,2019,New,"Hurghada, Egypt",43m,9.3m,25,1350hp,,"€3,278,802 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/108746,2026-12-17,bateau a moteur
+202939,ZODIAC,ZODIAC MEDLINE 500,2021,Secondhand,"Cadaqués, Spain",5.01m,2.24m,,,Outboard Engine,"€24,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202939,2026-12-17,bateau a moteur
+202929,QUICKSILVER,QUICKSILVER 525 OPEN,2027,New,"Saint-Pierre-d'Oléron, France",4.93m,1.95m,,,Outboard Engine,"€29,950 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202929,2026-12-17,bateau a moteur
+202900,JEANNEAU,JEANNEAU CAP CAMARAT 6.5 CC SÉRIE 3,2019,Secondhand,"Lorient, France",6.59m,2.48m,,,,"€24,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202900,2026-12-17,bateau a moteur
+184681,JEANNEAU,JEANNEAU MERRY FISHER 795 SPORT SÉRIE 2,2026,New,"Hendaye, France",7.19m,2.79m,2,200hp,Outboard Engine,"€109,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/184681,2026-12-17,bateau a moteur
+202837,CRANCHI,CRANCHI ZAFFIRO 28,2004,Secondhand,"Praia a Mare, Italy",8.75m,2.94m,4,225hp,Inboard,"€39,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202837,2026-12-17,bateau a moteur
+202831,BENETEAU,BENETEAU FLYER 750 WA,2006,Secondhand,"Lagoa, Portugal",7.2m,2.51m,,,Outboard Engine,"€39,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202831,2026-12-17,bateau a moteur
+202810,BENETEAU,BENETEAU ANTARES 10.80,1999,Secondhand,"Quiberon, France",10.8m,3.4m,,260hp,,"€55,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202810,2026-12-17,bateau a moteur
+202809,BENETEAU,BENETEAU ANTARES 8,2018,Secondhand,"Arzal, France",6.98m,2.76m,,,Outboard Engine,"€57,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202809,2026-12-17,bateau a moteur
+202782,BENETEAU,BENETEAU ANTARES 9 OB,2018,Secondhand,"Lézardrieux, France",9.15m,2.98m,6,200hp,Outboard Engine,"€110,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202782,2026-12-17,bateau a moteur
+202768,JEANNEAU,JEANNEAU LEADER 805,2007,Secondhand,"Carqueiranne, France",7.49m,2.95m,4,260hp,,"€42,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202768,2026-12-17,bateau a moteur
+202742,PRESTIGE,PRESTIGE 46,2005,Secondhand,"San Javier, Spain",14.55m,4.36m,6,960hp,Inboard,"€229,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202742,2026-12-17,bateau a moteur
+202739,JEANNEAU,JEANNEAU CAP CAMARAT 7.5 WA SÉRIE 2,2017,Secondhand,"Menton, France",7.37m,2.48m,,,Outboard Engine,"€59,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202739,2026-12-17,bateau a moteur
+202746,BENETEAU,BENETEAU ANTARES 8 OB,2019,Secondhand,"Arzal, France",7.12m,2.79m,4,200hp,Outboard Engine,"€59,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202746,2026-12-17,bateau a moteur
+202521,MOTORYACHT,MOTORYACHT SEEWOLF,1964,Secondhand,"Schleswig-Holstein, Germany",12.5m,3.38m,4,150hp,Inboard,"€63,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202521,2026-12-17,bateau a moteur
+202705,ROBALO,ROBALO 2160,1992,Secondhand,"Genoa, Italy",6.58m,2.48m,1,200hp,Inboard,"€44,800 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202705,2026-12-17,bateau a moteur
+202698,B2,B2 MARINE CAP FERRET 552 OPEN,2012,Secondhand,"Saint-Vaast-la-Hougue, France",5.35m,2.15m,,,Outboard Engine,"€14,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202698,2026-12-17,bateau a moteur
+202632,BIMAX,BIMAX 750 WA,2006,Secondhand,"Genoa, Italy",7.49m,2.49m,4,225hp,Inboard,"€25,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202632,2026-12-17,bateau a moteur
+202637,MANO,MANO 32.50,2008,Secondhand,"Chioggia, Italy",9.92m,3.14m,4,225hp,Inboard,"€79,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202637,2026-12-17,bateau a moteur
+202660,JEANNEAU,JEANNEAU CAP CAMARAT 9.0 WA,2017,Secondhand,"Lorient, France",9.12m,2.98m,,,,"€89,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202660,2026-12-17,bateau a moteur
+202677,SESSA,SESSA MARINE KEY LARGO 25,2007,Secondhand,"Biscarrosse, France",7.3m,2.55m,,,Outboard Engine,"€29,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202677,2026-12-17,bateau a moteur
+202663,QUICKSILVER,QUICKSILVER 640 PILOTHOUSE,2005,Secondhand,"Palavas-les-Flots, France",6.29m,2.54m,,,,"€12,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202663,2026-12-17,bateau a moteur
+202636,CAPELLI,CAPELLI TEMPEST 900 WA,2019,Secondhand,"Alicante, Spain",8.72m,3.3m,,300hp,Outboard Engine,"€145,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202636,2026-12-17,bateau a moteur
+202613,KYMERA,KYMERA 53,2025,Secondhand,"Roma, Italy",16.15m,4.39m,,,Outboard Engine,"€750,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202613,2026-12-17,bateau a moteur
+201037,BENETEAU,BENETEAU GRAN TURISMO 40,2016,Secondhand,"Genoa, Italy",11.5m,3.85m,4,300hp,Inboard,"€260,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/201037,2026-12-17,bateau a moteur
+202624,CAPELLI,CAPELLI TEMPEST 44,2015,Secondhand,"La Croix-Valmer, France",13.1m,3.96m,,350hp,Outboard Engine,"€225,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202624,2026-12-17,bateau a moteur
+202618,CAPELLI,CAPELLI TEMPEST 505,2012,Secondhand,"La Croix-Valmer, France",5.05m,2.28m,,70hp,Outboard Engine,"€12,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202618,2026-12-17,bateau a moteur
+202601,SESSA,SESSA MARINE KEY LARGO 22 DECK,2012,Secondhand,"Saint-Raphaël, France",6.45m,2.48m,,,,"€23,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202601,2026-12-17,bateau a moteur
+202578,BENETEAU,BENETEAU ANTARES 650,2008,Secondhand,"Matignon, France",6.3m,2.47m,,115hp,Outboard Engine,"€20,300 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202578,2026-12-17,bateau a moteur
+202509,BENETEAU,BENETEAU ANTARES 11,2022,Secondhand,"Lagoa, Portugal",9.9m,3.43m,5,250hp,Outboard Engine,"€229,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202509,2026-12-17,bateau a moteur
+202086,JEANNEAU,JEANNEAU MERRY FISHER 695,2019,Secondhand,"Canet-en-Roussillon, France",6.71m,2.54m,4,150hp,,"€49,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202086,2026-12-17,bateau a moteur
+202405,GUY,GUY MARINE ANTIOCHE 650,2007,Secondhand,"Binic-Étables-sur-Mer, France",6.49m,2.55m,1,115hp,,"€9,990 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202405,2026-12-17,bateau a moteur
+202436,FAETON,FAETON MORAGA 850,2006,Secondhand,"Lagos, Portugal",7.49m,2.98m,1,176hp,Inboard,"€60,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202436,2026-12-17,bateau a moteur
+202446,ZODIAC,ZODIAC PRO 6.5,2023,Secondhand,"Le Grau-du-Roi, France",6.5m,2.54m,,,Outboard Engine,"€32,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202446,2026-12-17,bateau a moteur
+202431,CAPTUR,CAPTUR 500 PILOTHOUSE,2009,Secondhand,"Alpes-Maritimes, France",5m,2.3m,,50hp,,"€9,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202431,2026-12-17,bateau a moteur
+202460,QUICKSILVER,QUICKSILVER 650 CRUISER,2005,Secondhand,"Granville, France",6.47m,2.54m,2,150hp,,"€8,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202460,2026-12-17,bateau a moteur
+202455,BENETEAU,BENETEAU FLYER 8 SPACEDECK,2020,Secondhand,"Lecci, France",8.17m,2.53m,,,,"€54,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202455,2026-12-17,bateau a moteur
+202389,RHEA,RHEA 28 TIMONIER,2011,Secondhand,"La Rochelle, France",8.5m,3m,2,200hp,Inboard,"€69,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202389,2026-12-17,bateau a moteur
+202382,FERRETTI,FERRETTI 800,2013,Secondhand,"Istanbul, Türkiye",25m,6.48m,8,1950hp,,"€2,300,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202382,2026-12-17,bateau a moteur
+202189,WHITE,WHITE SHARK 190 CC,2027,New,"Dunkerque, France",5.48m,2.3m,,,Outboard Engine,"€37,600 excluding tax",https://www.bandofboats.com/en/boats-for-sale/202189,2026-12-17,bateau a moteur
+202345,KOTTERYACHT,"KOTTERYACHT 13,20M",1981,Secondhand,Germany,13.24m,4.15m,6,120hp,Inboard,"€29,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202345,2026-12-17,bateau a moteur
+202339,JEANNEAU,JEANNEAU CAP CAMARAT 5.5 WA,2011,Secondhand,"Marseille, France",5.48m,2.35m,,,,"€18,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202339,2026-12-17,bateau a moteur
+202298,MK,MK 6 HD,2012,Secondhand,Netherlands,7m,2.88m,,,,"€3,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/202298,2026-12-17,bateau a moteur
+202332,BENETEAU,BENETEAU FLYER 7 SPACEDECK,2024,Secondhand,"Six-Fours-les-Plages, France",6.13m,2.45m,,,Outboard Engine,"€67,600 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202332,2026-12-17,bateau a moteur
+202333,BENETEAU,BENETEAU FLYER 9 SUNDECK,2024,Secondhand,"Lagoa, Portugal",9.1m,2.97m,4,250hp,Outboard Engine,"€175,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202333,2026-12-17,bateau a moteur
+202316,JEANNEAU,JEANNEAU CAP CAMARAT 9.0 WA,2020,Secondhand,"Valencia, Spain",9.12m,2.98m,,,Outboard Engine,"€135,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202316,2026-12-17,bateau a moteur
+202310,JEANNEAU,JEANNEAU CAP CAMARAT 6.5 WA,2014,Secondhand,"Andernos-les-Bains, France",6.06m,2.48m,,,Outboard Engine,"€32,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202310,2026-12-17,bateau a moteur
+202324,JEANNEAU,JEANNEAU EX 34 CABIN,2027,New,"Saint-Quay-Portrieux, France",10.66m,3.27m,4,350hp,Outboard Engine,"€258,583 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202324,2026-12-17,bateau a moteur
+202318,RHEA,RHEA 730 TIMONIER,2011,Secondhand,"Brest, France",7.3m,3m,2,200hp,Inboard,"€49,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202318,2026-12-17,bateau a moteur
+202312,PRINCESS,PRINCESS 40,1999,Secondhand,"Sanary-sur-Mer, France",12.35m,3.9m,6,370hp,Inboard,"€129,500 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202312,2026-12-17,bateau a moteur
+202278,JEANNEAU,JEANNEAU CAP CAMARAT 6.5 WA,2014,Secondhand,"Andernos-les-Bains, France",6.59m,2.48m,,,,"€32,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202278,2026-12-17,bateau a moteur
+202244,STINGRAY,STINGRAY 240 CS,2002,Secondhand,Netherlands,7.2m,2.5m,,,Inboard,"€7,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202244,2026-12-17,bateau a moteur
+202233,JEANNEAU,JEANNEAU MERRY FISHER 655,2008,Secondhand,"Saint-Brieuc, France",6.42m,2.62m,2,110hp,,"€26,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202233,2026-12-17,bateau a moteur
+202193,BLUMAR,BLUMAR 26,2008,Secondhand,"Viareggio, Italy",8m,2.85m,4,0.3hp,Inboard,"€35,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202193,2026-12-17,bateau a moteur
+202190,PRINCESS,PRINCESS 60 FLYBRIDGE,2017,Secondhand,"Istanbul, Türkiye",18.55m,4.83m,6,1800hp,Inboard,"€1,250,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202190,2026-12-17,bateau a moteur
+201102,NEXT,NEXT 195,2024,Secondhand,"Roma, Italy",5.9m,2.2m,,,Outboard Engine,"€35,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/201102,2026-12-17,bateau a moteur
+202136,LAGOON,LAGOON EIGHTY 3,2027,New,"Alicante, Spain",24m,11m,7,580hp,Inboard,,https://www.bandofboats.com/en/boats-for-sale/202136,2026-12-17,bateau a moteur
+202127,SUNSEEKER,SUNSEEKER PREDATOR 54,1994,Secondhand,"San Javier, Spain",15.75m,4.4m,6,1600hp,Inboard,"€190,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202127,2026-12-17,bateau a moteur
+181431,PRINCESS,PRINCESS 55,1992,Secondhand,"Porto-Vecchio, France",16.12m,4.5m,,480hp,,"€140,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/181431,2026-12-17,bateau a moteur
+202121,FOUR,FOUR SEAS GT 8,2027,New,"Castelló d'Empúries (Empuriabrava), Spain",8.6m,3.1m,,,,"€44,077 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202121,2026-12-17,bateau a moteur
+202123,DYNA,DYNA 50,1992,Secondhand,Italy,14.05m,4.72m,6,,,"€49,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202123,2026-12-17,bateau a moteur
+202045,JEANNEAU,JEANNEAU CAP CAMARAT 9.0 CC,2020,Secondhand,",",9.12m,2.98m,,,Outboard Engine,"€99,900 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/202045,2026-12-17,bateau a moteur
+201964,PRINCESS,PRINCESS V42,1999,Secondhand,"Chichester, United Kingdom",13.56m,3.99m,4,260hp,,"€113,521 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/201964,2026-12-17,bateau a moteur
+178079,RANIERI,RANIERI 31 CAYMAN,2018,Secondhand,"Cogolin, France",9.4m,3.38m,,,Outboard Engine,"€82,500 excluding tax",https://www.bandofboats.com/en/boats-for-sale/178079,2026-12-17,bateau a moteur
+200738,VEDETTE,VEDETTE TRAWLER 49,1978,Secondhand,"Palavas-les-Flots, France",14.93m,4.32m,,105hp,,"€69,000 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/200738,2026-12-17,bateau a moteur
+201834,QUICKSILVER,QUICKSILVER 640 PILOTHOUSE,2005,Secondhand,"Swansea, United Kingdom",6.4m,2.54m,2,115hp,,"€21,760 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/201834,2026-12-17,bateau a moteur
+201786,PRESTIGE,PRESTIGE 32,2008,Secondhand,"Swansea, United Kingdom",10.36m,3.63m,6,225hp,,"€107,603 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/201786,2026-12-17,bateau a moteur
+201448,30M,30M CUSTOM STEEL COMMERCIAL PASSENGER VESSEL,1992,Secondhand,"Kavála, Greece",30.18m,6.1m,12,496hp,,"€295,000 excluding tax",https://www.bandofboats.com/en/boats-for-sale/201448,2026-12-17,bateau a moteur
+201740,BENETEAU,BENETEAU BARRACUDA 9,2012,Secondhand,"Poole, United Kingdom",8.92m,2.94m,2,300hp,,"€59,720 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/201740,2026-12-17,bateau a moteur
+201183,RHEA,RHEA MARINE TRAWLER 34,2023,Secondhand,"La Rochelle, France",10.4m,3.95m,6,440hp,Inboard,"€585,420 incl. VAT",https://www.bandofboats.com/en/boats-for-sale/201183,2026-12-17,bateau a moteur
