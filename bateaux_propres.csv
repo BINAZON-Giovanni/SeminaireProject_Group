@@ -1,0 +1,901 @@
+﻿id,marque,modele,annee,age,etat,ville,pays,longueur,largeur,couchages,puissance,type_moteur,prix,taxe,prix_par_metre,lien,date_collecte,categorie
+81162,BENETEAU,BENETEAU OCEANIS 50,2011,15,Occasion,Lavrio,Grèce,14.95,4.85,,,,129000.0,HT,8629.0,https://www.bandofboats.com/en/boats-for-sale/81162,2026-12-17,voilier
+202257,BAVARIA,BAVARIA 42 CRUISER,2004,22,Occasion,Kranídi,Grèce,12.8,3.99,,,,119000.0,TTC,9297.0,https://www.bandofboats.com/en/boats-for-sale/202257,2026-12-17,voilier
+169404,DUFOUR,DUFOUR 382 GRAND LARGE,2017,9,Occasion,Seget Donji,Croatie,11.23,3.85,,,,79000.0,HT,7035.0,https://www.bandofboats.com/en/boats-for-sale/169404,2026-12-17,voilier
+134575,DUFOUR,DUFOUR GIB SEA 92,1986,40,Occasion,Marseille,France,9.2,3.2,6,,,12900.0,TTC,1402.0,https://www.bandofboats.com/en/boats-for-sale/134575,2026-12-17,voilier
+140164,PAPERINI,DUCK 31,1985,41,Occasion,Fiumicino,Italie,9.3,3.2,8,,,4700.0,TTC,505.0,https://www.bandofboats.com/en/boats-for-sale/140164,2026-12-17,voilier
+202176,BENETEAU,BENETEAU OCEANIS 45,2012,14,Occasion,Vejer de la Frontera,Espagne,13.94,4.5,4,,,87000.0,TTC,6241.0,https://www.bandofboats.com/en/boats-for-sale/202176,2026-12-17,voilier
+201292,BENETEAU,BENETEAU OCEANIS 390,1988,38,Occasion,Arzon,France,11.5,3.9,,,,25000.0,TTC,2174.0,https://www.bandofboats.com/en/boats-for-sale/201292,2026-12-17,voilier
+197654,JEANNEAU,JEANNEAU SUN ODYSSEY 36,2007,19,Occasion,Bandol,France,10.69,3.59,,,,54900.0,TTC,5136.0,https://www.bandofboats.com/en/boats-for-sale/197654,2026-12-17,voilier
+197399,BENETEAU,BENETEAU FIRST 31.7,2000,26,Occasion,Saint-Malo,France,9.61,3.23,,,,37000.0,TTC,3850.0,https://www.bandofboats.com/en/boats-for-sale/197399,2026-12-17,voilier
+202686,JEANNEAU,JEANNEAU SUN ODYSSEY 42 DS,2007,19,Occasion,Puerto Real,Espagne,12.93,4.13,4,,,86000.0,TTC,6651.0,https://www.bandofboats.com/en/boats-for-sale/202686,2026-12-17,voilier
+185946,FOUNTAINE PAJOT,LAVEZZI 40,2004,22,Occasion,Split,Croatie,11.9,6.5,10,,,129900.0,HT,10916.0,https://www.bandofboats.com/en/boats-for-sale/185946,2026-12-17,voilier
+196556,LAGOON,LAGOON 440,2008,18,Occasion,Roma,Italie,13.7,7.7,8,,,199000.0,HT,14526.0,https://www.bandofboats.com/en/boats-for-sale/196556,2026-12-17,voilier
+194031,DUFOUR,DUFOUR 35,1978,48,Occasion,Palavas-les-Flots,France,10.6,3.45,,,,22800.0,TTC,2151.0,https://www.bandofboats.com/en/boats-for-sale/194031,2026-12-17,voilier
+104023,JEANNEAU,JEANNEAU SUN ODYSSEY 44I,2009,17,Occasion,Sicily,Italie,13.41,4.37,8,,,,,,https://www.bandofboats.com/en/boats-for-sale/104023,2026-12-17,voilier
+196954,METALU,FLOT 32,1982,44,Occasion,Trébeurden,France,9.6,3.35,,,,21000.0,TTC,2188.0,https://www.bandofboats.com/en/boats-for-sale/196954,2026-12-17,voilier
+196963,WESTERLY MARINE,WESTERLY 32 RENOWN,1973,53,Occasion,Palma  de Mallorca,Espagne,9.9,2.88,,,,14500.0,TTC,1465.0,https://www.bandofboats.com/en/boats-for-sale/196963,2026-12-17,voilier
+200920,HANSE YACHTS,HANSE 292,2000,26,Occasion,Salò,Italie,8.99,2.78,6,,,15000.0,TTC,1669.0,https://www.bandofboats.com/en/boats-for-sale/200920,2026-12-17,voilier
+182600,FISHER YACHTS,FISHER 34,1980,46,Occasion,Zumaia,Espagne,10.46,3.42,6,,,64000.0,TTC,6119.0,https://www.bandofboats.com/en/boats-for-sale/182600,2026-12-17,voilier
+199252,BALI CATAMARANS,BALI 4.5,2017,9,Occasion,Genoa,Italie,13.6,7.42,6,,,368000.0,TTC,27059.0,https://www.bandofboats.com/en/boats-for-sale/199252,2026-12-17,voilier
+201185,LITEBOAT,LITE XP16,2019,7,Occasion,Mercadal,Espagne,5.99,1.78,,,,20000.0,TTC,3339.0,https://www.bandofboats.com/en/boats-for-sale/201185,2026-12-17,voilier
+198176,RM YACHTS,RM 890,2014,12,Occasion,Trébeurden,France,8.9,3.42,6,,,129500.0,TTC,14551.0,https://www.bandofboats.com/en/boats-for-sale/198176,2026-12-17,voilier
+156611,LAGOON,LAGOON 42,2019,7,Occasion,Capo d'Orlando,Italie,12.8,7.7,8,,,280000.0,HT,21875.0,https://www.bandofboats.com/en/boats-for-sale/156611,2026-12-17,voilier
+169612,JEANNEAU,JEANNEAU SUN ODYSSEY 44I,2009,17,Occasion,Zadar,Croatie,13.75,4.37,8,,,79000.0,TTC,5745.0,https://www.bandofboats.com/en/boats-for-sale/169612,2026-12-17,voilier
+198400,JEANNEAU,JEANNEAU SUN ODYSSEY 410,2021,5,Occasion,Sicily,Italie,11.99,3.99,6,,,175000.0,HT,14595.0,https://www.bandofboats.com/en/boats-for-sale/198400,2026-12-17,voilier
+192116,BENETEAU,BENETEAU OCEANIS 31,2011,15,Occasion,Arzon,France,9.66,3.39,,,,50000.0,TTC,5176.0,https://www.bandofboats.com/en/boats-for-sale/192116,2026-12-17,voilier
+160850,JEANNEAU,JEANNEAU SUN ODYSSEY 410,2023,3,Occasion,,Croatie,12.95,3.99,8,,,149900.0,HT,11575.0,https://www.bandofboats.com/en/boats-for-sale/160850,2026-12-17,voilier
+156529,JEANNEAU,JEANNEAU SUN ODYSSEY 410,2019,7,Occasion,Olbia,Italie,12.43,3.81,6,,,140000.0,HT,11263.0,https://www.bandofboats.com/en/boats-for-sale/156529,2026-12-17,voilier
+201874,BALI CATAMARANS,BALI 4.5,2016,10,Occasion,Préveza,Grèce,14.05,7.32,8,,,260000.0,HT,18505.0,https://www.bandofboats.com/en/boats-for-sale/201874,2026-12-17,voilier
+194128,NORDIA,NORDIA 45 KETCH,1977,49,Occasion,Palma  de Mallorca,Espagne,14.9,3.84,,,,19500.0,TTC,1309.0,https://www.bandofboats.com/en/boats-for-sale/194128,2026-12-17,voilier
+201039,BAVARIA,BAVARIA 50 CRUISER,2009,17,Occasion,Benalmádena,Espagne,15.43,4.55,8,,,80000.0,TTC,5185.0,https://www.bandofboats.com/en/boats-for-sale/201039,2026-12-17,voilier
+155028,BENETEAU,BENETEAU FIRST 41S5,1992,34,Occasion,Fiumicino,Italie,12.3,3.9,6,,,30000.0,TTC,2439.0,https://www.bandofboats.com/en/boats-for-sale/155028,2026-12-17,voilier
+200601,BENETEAU,BENETEAU OCEANIS 40.1,2022,4,Occasion,Cadiz,Espagne,11.99,4.18,6,,,161000.0,TTC,13428.0,https://www.bandofboats.com/en/boats-for-sale/200601,2026-12-17,voilier
+198571,BENETEAU,BENETEAU FIRST 27.7,2005,21,Occasion,Sables-d'Olonne,France,8.3,3.0,6,,,36000.0,TTC,4337.0,https://www.bandofboats.com/en/boats-for-sale/198571,2026-12-17,voilier
+184844,YACHTING FRANCE,YACHTING FRANCE JOUET 33 FANDANGO,1974,52,Occasion,Gruissan,France,10.1,3.25,,,,6000.0,TTC,594.0,https://www.bandofboats.com/en/boats-for-sale/184844,2026-12-17,voilier
+187954,LAGOON,LAGOON 42,2019,7,Occasion,Fort-de-France,Martinique,13.22,7.68,,,,289000.0,HT,21861.0,https://www.bandofboats.com/en/boats-for-sale/187954,2026-12-17,voilier
+201096,CUSTOM,COTRE A CORNE SAINT ANTOINE,1989,37,Occasion,Frossay,France,12.5,3.75,,,,7500.0,TTC,600.0,https://www.bandofboats.com/en/boats-for-sale/201096,2026-12-17,voilier
+188685,MAC GREGOR,MAC GREGOR 65,1990,36,Occasion,San Javier,Espagne,19.81,3.65,6,,,65000.0,TTC,3281.0,https://www.bandofboats.com/en/boats-for-sale/188685,2026-12-17,voilier
+185979,JEANNEAU,JEANNEAU SUN ODYSSEY 44I PERFORMANCE,2010,16,Occasion,Le Marin,Martinique,13.75,4.37,,,,95000.0,TTC,6909.0,https://www.bandofboats.com/en/boats-for-sale/185979,2026-12-17,voilier
+194342,LAGOON,LAGOON 450 F,2019,7,Occasion,Toulon,France,13.96,7.84,,,,295000.0,HT,21132.0,https://www.bandofboats.com/en/boats-for-sale/194342,2026-12-17,voilier
+202506,DUFOUR,DUFOUR 385 GRAND LARGE,2004,22,Occasion,Imperia,Italie,11.39,3.93,8,,,78000.0,TTC,6848.0,https://www.bandofboats.com/en/boats-for-sale/202506,2026-12-17,voilier
+181785,POUVREAU,POUVREAU ROMANEE,1979,47,Occasion,Saint-Malo,France,10.2,3.52,6,,,30000.0,TTC,2941.0,https://www.bandofboats.com/en/boats-for-sale/181785,2026-12-17,voilier
+202177,DUFOUR,DUFOUR 36 CLASSIC,1999,27,Occasion,Gruissan,France,11.0,3.77,,,,49000.0,TTC,4455.0,https://www.bandofboats.com/en/boats-for-sale/202177,2026-12-17,voilier
+201203,JEANNEAU,JEANNEAU SUN WAY 25,1994,32,Occasion,,France,7.7,2.83,4,,,5900.0,TTC,766.0,https://www.bandofboats.com/en/boats-for-sale/201203,2026-12-17,voilier
+198751,JEANNEAU,JEANNEAU SUN ODYSSEY 36I,2007,19,Occasion,Concarneau,France,10.8,,8,,,64500.0,TTC,5972.0,https://www.bandofboats.com/en/boats-for-sale/198751,2026-12-17,voilier
+198856,BENETEAU,BENETEAU 50,1998,28,Occasion,Roma,Italie,14.48,4.48,11,,,97000.0,TTC,6699.0,https://www.bandofboats.com/en/boats-for-sale/198856,2026-12-17,voilier
+187085,LAGOON,LAGOON 52 F,2014,12,Occasion,TURCHIA,Turquie,15.94,8.74,4,,,450000.0,TTC,28231.0,https://www.bandofboats.com/en/boats-for-sale/187085,2026-12-17,voilier
+197973,CAMPER AND NICHOLSON,NICHOLSON 38,1968,58,Occasion,Toulon,France,11.44,3.13,,,,29000.0,TTC,2535.0,https://www.bandofboats.com/en/boats-for-sale/197973,2026-12-17,voilier
+200991,DUFOUR,DUFOUR GIB SEA 362,1992,34,Occasion,Le Grau-du-Roi,France,10.9,3.55,8,,,36000.0,TTC,3303.0,https://www.bandofboats.com/en/boats-for-sale/200991,2026-12-17,voilier
+200323,JEANNEAU,JEANNEAU SUN ODYSSEY 410,2020,6,Occasion,Alimos,Grèce,12.02,3.99,6,,,175000.0,HT,14559.0,https://www.bandofboats.com/en/boats-for-sale/200323,2026-12-17,voilier
+198305,BENETEAU,BENETEAU FIRST 24,1983,43,Occasion,Vigo,Espagne,7.35,2.49,6,,,11500.0,TTC,1565.0,https://www.bandofboats.com/en/boats-for-sale/198305,2026-12-17,voilier
+186743,NAB YACHTS,NAB 32,1976,50,Occasion,Palma  de Mallorca,Espagne,9.76,3.05,,,,17500.0,TTC,1793.0,https://www.bandofboats.com/en/boats-for-sale/186743,2026-12-17,voilier
+202690,HANSE YACHTS,HANSE 315,2018,8,Occasion,Agde,France,9.62,3.35,,,,89000.0,TTC,9252.0,https://www.bandofboats.com/en/boats-for-sale/202690,2026-12-17,voilier
+188070,COMAR,COMAR COMET 33,2007,19,Occasion,Fiumicino,Italie,9.99,3.29,,,,55000.0,TTC,5506.0,https://www.bandofboats.com/en/boats-for-sale/188070,2026-12-17,voilier
+181992,LAGOON,LAGOON 42,2020,6,Occasion,Vieste,Italie,12.8,7.68,,,,425000.0,TTC,33203.0,https://www.bandofboats.com/en/boats-for-sale/181992,2026-12-17,voilier
+178847,JEANNEAU,JEANNEAU SUN ODYSSEY 410,2020,6,Occasion,Lefkáda,Grèce,12.35,3.99,5,,,195000.0,HT,15789.0,https://www.bandofboats.com/en/boats-for-sale/178847,2026-12-17,voilier
+178266,BENETEAU,BENETEAU FIRST 31.7,2006,20,Occasion,Saint-Raphaël,France,9.5,3.23,,,,39900.0,TTC,4200.0,https://www.bandofboats.com/en/boats-for-sale/178266,2026-12-17,voilier
+159023,LAGOON,LAGOON 450 F,2014,12,Occasion,Canet-en-Roussillon,France,13.96,7.87,3,,,395000.0,TTC,28295.0,https://www.bandofboats.com/en/boats-for-sale/159023,2026-12-17,voilier
+202772,MOODY,MOODY 36 CC,1981,45,Occasion,Port-Saint-Louis-du-Rhône,France,10.97,3.76,6,,,29900.0,TTC,2726.0,https://www.bandofboats.com/en/boats-for-sale/202772,2026-12-17,voilier
+201956,NEPTUNE,NEPTUNE 33,1975,51,Occasion,Chichester,Royaume-Uni,9.98,3.35,4,,,17874.0,TTC,1791.0,https://www.bandofboats.com/en/boats-for-sale/201956,2026-12-17,voilier
+200673,BAVARIA,BAVARIA 42 MATCH,2006,20,Occasion,,Guadeloupe,12.46,3.74,4,,,49000.0,TTC,3933.0,https://www.bandofboats.com/en/boats-for-sale/200673,2026-12-17,voilier
+199228,HANSE YACHTS,HANSE 388,2019,7,Occasion,Dubrovnik,Croatie,11.4,3.9,8,,,124800.0,HT,10947.0,https://www.bandofboats.com/en/boats-for-sale/199228,2026-12-17,voilier
+199023,DUFOUR,DUFOUR GIB SEA 84,1984,42,Occasion,La Rochelle,France,8.4,3.05,,,,12500.0,TTC,1488.0,https://www.bandofboats.com/en/boats-for-sale/199023,2026-12-17,voilier
+198348,ELAN,ELAN 31,2006,20,Occasion,Brittany,France,9.4,3.2,,,,49900.0,TTC,5309.0,https://www.bandofboats.com/en/boats-for-sale/198348,2026-12-17,voilier
+198002,MOODY,MOODY 33,1983,43,Occasion,Athens,Grèce,10.0,3.5,,,,18000.0,HT,1800.0,https://www.bandofboats.com/en/boats-for-sale/198002,2026-12-17,voilier
+196925,JEANNEAU,JEANNEAU SUN ODYSSEY 36I,2009,17,Occasion,Le Lavandou,France,10.69,3.59,6,,,76000.0,TTC,7109.0,https://www.bandofboats.com/en/boats-for-sale/196925,2026-12-17,voilier
+196745,ALESIA MARINE,GOELETTE 50,1979,47,Occasion,,France,15.3,4.68,,,,99000.0,TTC,6471.0,https://www.bandofboats.com/en/boats-for-sale/196745,2026-12-17,voilier
+196499,BENETEAU,BENETEAU FIRST 36S7,1995,31,Occasion,Var,France,10.49,3.8,6,,,33500.0,TTC,3194.0,https://www.bandofboats.com/en/boats-for-sale/196499,2026-12-17,voilier
+191997,BENETEAU,BENETEAU OCEANIS 54,2013,13,Occasion,,Grèce,17.12,5.0,6,,,175000.0,HT,10222.0,https://www.bandofboats.com/en/boats-for-sale/191997,2026-12-17,voilier
+191162,LAGOON,LAGOON 42,2017,9,Occasion,Split,Croatie,12.8,7.7,,,,250000.0,HT,19531.0,https://www.bandofboats.com/en/boats-for-sale/191162,2026-12-17,voilier
+182429,LAGOON,LAGOON 421,2011,15,Occasion,Latium,Italie,12.61,7.5,10,,,199000.0,HT,15781.0,https://www.bandofboats.com/en/boats-for-sale/182429,2026-12-17,voilier
+180624,BENETEAU,BENETEAU FIRST 31.7,2005,21,Occasion,,France,9.61,3.23,,,,46000.0,TTC,4787.0,https://www.bandofboats.com/en/boats-for-sale/180624,2026-12-17,voilier
+161760,BALI CATAMARANS,BALI 4.5,2017,9,Occasion,,Croatie,13.6,7.42,11,,,299500.0,HT,22022.0,https://www.bandofboats.com/en/boats-for-sale/161760,2026-12-17,voilier
+148773,ATLANTIC,ATLANTIC 61,1993,33,Occasion,,Grèce,20.0,5.0,12,,,75000.0,TTC,3750.0,https://www.bandofboats.com/en/boats-for-sale/148773,2026-12-17,voilier
+202728,HALLBERG RASSY,HALLBERG RASSY 40,2004,22,Occasion,Lagos,Portugal,12.4,3.82,,,,240000.0,TTC,19355.0,https://www.bandofboats.com/en/boats-for-sale/202728,2026-12-17,voilier
+200508,DUFOUR,DUFOUR 405 GRAND LARGE,2009,17,Occasion,Palavas-les-Flots,France,11.9,3.98,,,,109500.0,TTC,9202.0,https://www.bandofboats.com/en/boats-for-sale/200508,2026-12-17,voilier
+200499,LAGOON,LAGOON 57,1999,27,Occasion,Basilicata,Italie,17.0,9.2,8,,,300000.0,TTC,17647.0,https://www.bandofboats.com/en/boats-for-sale/200499,2026-12-17,voilier
+198185,LAGOON,LAGOON 450 F,2013,13,Occasion,Split,Croatie,13.96,7.87,,,,315000.0,HT,22564.0,https://www.bandofboats.com/en/boats-for-sale/198185,2026-12-17,voilier
+197718,BAVARIA,BAVARIA VISION 46,2007,19,Occasion,Valencia,Espagne,15.7,4.49,6,,,149000.0,TTC,9490.0,https://www.bandofboats.com/en/boats-for-sale/197718,2026-12-17,voilier
+197576,BAVARIA,BAVARIA 36 HOLIDAY,1998,28,Occasion,Préveza,Grèce,11.18,3.7,,,,46000.0,HT,4114.0,https://www.bandofboats.com/en/boats-for-sale/197576,2026-12-17,voilier
+196457,JEANNEAU,JEANNEAU SUN WAY 29,1992,34,Occasion,Saint-Raphaël,France,8.5,2.99,,,,18000.0,TTC,2118.0,https://www.bandofboats.com/en/boats-for-sale/196457,2026-12-17,voilier
+196206,JEANNEAU,JEANNEAU SUN ODYSSEY 410,2021,5,Occasion,Tuscany,Italie,11.99,3.99,8,,,187000.0,HT,15596.0,https://www.bandofboats.com/en/boats-for-sale/196206,2026-12-17,voilier
+177685,HALLBERG RASSY,HALLBERG RASSY 36 MK II,1995,31,Occasion,Binic-Étables-sur-Mer,France,11.31,3.55,,,,100000.0,TTC,8842.0,https://www.bandofboats.com/en/boats-for-sale/177685,2026-12-17,voilier
+190547,SALONA YACHTS,SALONA 40,2004,22,Occasion,Frederiksværk,Danemark,11.99,4.0,8,,,98977.0,TTC,8255.0,https://www.bandofboats.com/en/boats-for-sale/190547,2026-12-17,voilier
+190183,BOREAL YACHTS,BOREAL 44,2014,12,Occasion,Port-Jérôme-sur-Seine,France,13.0,4.0,8,,,500000.0,TTC,38462.0,https://www.bandofboats.com/en/boats-for-sale/190183,2026-12-17,voilier
+189512,NAUTICAT,NAUTICAT 33,1975,51,Occasion,La Grande-Motte,France,10.1,3.36,6,,,16000.0,TTC,1584.0,https://www.bandofboats.com/en/boats-for-sale/189512,2026-12-17,voilier
+189502,JEANNEAU,JEANNEAU YACHTS 64,2016,10,Occasion,Swanwick,Royaume-Uni,20.2,5.4,,,,896689.0,TTC,44391.0,https://www.bandofboats.com/en/boats-for-sale/189502,2026-12-17,voilier
+189310,JEANNEAU,JEANNEAU SUN ODYSSEY 50 DS,2010,16,Occasion,Marseille,France,15.07,4.49,6,,,169000.0,TTC,11214.0,https://www.bandofboats.com/en/boats-for-sale/189310,2026-12-17,voilier
+188676,BAVARIA,BAVARIA 38,1997,29,Occasion,Brittany,France,11.7,3.87,,,,52000.0,TTC,4444.0,https://www.bandofboats.com/en/boats-for-sale/188676,2026-12-17,voilier
+188321,DELPHIA YACHTS,DELPHIA 28 SPORT,2007,19,Occasion,La Rochelle,France,8.83,2.95,,,,25000.0,TTC,2831.0,https://www.bandofboats.com/en/boats-for-sale/188321,2026-12-17,voilier
+187599,AMEL,SUPER MARAMU 53,1991,35,Occasion,Split,Croatie,16.72,4.6,7,,,139900.0,TTC,8367.0,https://www.bandofboats.com/en/boats-for-sale/187599,2026-12-17,voilier
+184381,JEANNEAU,JEANNEAU SUN ODYSSEY 45 DS,2011,15,Occasion,Hamble,Royaume-Uni,13.75,4.37,,,,161404.0,TTC,11738.0,https://www.bandofboats.com/en/boats-for-sale/184381,2026-12-17,voilier
+179702,JEANNEAU,JEANNEAU SUN ODYSSEY 410,2020,6,Occasion,Saint-Mandrier-sur-Mer,France,11.99,3.99,8,,,169900.0,TTC,14170.0,https://www.bandofboats.com/en/boats-for-sale/179702,2026-12-17,voilier
+177777,BENETEAU,BENETEAU FIRST 210 SPIRIT,1995,31,Occasion,Pouliguen,France,6.47,2.48,,,,8500.0,TTC,1314.0,https://www.bandofboats.com/en/boats-for-sale/177777,2026-12-17,voilier
+169628,LAGOON,LAGOON 450 F,2015,11,Occasion,Šibenik,Croatie,13.96,7.84,12,,,280000.0,HT,20057.0,https://www.bandofboats.com/en/boats-for-sale/169628,2026-12-17,voilier
+167258,BRENTA,BRENTA 55,2003,23,Occasion,Rostock,Allemagne,17.1,4.4,6,,,180000.0,TTC,10526.0,https://www.bandofboats.com/en/boats-for-sale/167258,2026-12-17,voilier
+158254,VANCOUVER,VANCOUVER 27,1980,46,Occasion,,Italie,8.23,2.64,5,,,44000.0,TTC,5346.0,https://www.bandofboats.com/en/boats-for-sale/158254,2026-12-17,voilier
+139602,LAGOON,LAGOON 450 F,2013,13,Occasion,Grimaud,France,13.96,7.87,6,,,379000.0,TTC,27149.0,https://www.bandofboats.com/en/boats-for-sale/139602,2026-12-17,voilier
+199560,MULTICAP CARAIBES,PUNCH 50,2009,17,Occasion,Le Marin,Martinique,14.9,8.2,8,,,129500.0,HT,8691.0,https://www.bandofboats.com/en/boats-for-sale/199560,2026-12-17,voilier
+202507,DUFOUR,DUFOUR GIB SEA 33,1977,49,Occasion,Toulon,France,9.9,3.45,4,,,20000.0,TTC,2020.0,https://www.bandofboats.com/en/boats-for-sale/202507,2026-12-17,voilier
+195072,FOUNTAINE PAJOT,FOUNTAIN PAJOT 37,1991,35,Occasion,Ayamonte,Espagne,11.0,6.0,8,,,87000.0,TTC,7909.0,https://www.bandofboats.com/en/boats-for-sale/195072,2026-12-17,voilier
+198478,NEPTUNE,TRIDENT 80,1977,49,Occasion,,Grèce,8.0,2.9,,,,4500.0,TTC,562.0,https://www.bandofboats.com/en/boats-for-sale/198478,2026-12-17,voilier
+195082,BAVARIA,BAVARIA 42,2001,25,Occasion,Gruissan,France,13.4,3.95,6,,,52000.0,TTC,3881.0,https://www.bandofboats.com/en/boats-for-sale/195082,2026-12-17,voilier
+180857,DUFOUR,DUFOUR 385 GRAND LARGE,2007,19,Occasion,La Seyne-sur-Mer,France,12.0,3.93,3,,,69000.0,TTC,5750.0,https://www.bandofboats.com/en/boats-for-sale/180857,2026-12-17,voilier
+198874,MOODY,MOODY 419,1984,42,Occasion,Ravenna,Italie,12.75,4.01,6,,,55000.0,TTC,4314.0,https://www.bandofboats.com/en/boats-for-sale/198874,2026-12-17,voilier
+198442,MOINARD YACHTING,LOKKI MOINARD,1997,29,Occasion,Grimaud,France,9.6,2.4,4,,,12000.0,TTC,1250.0,https://www.bandofboats.com/en/boats-for-sale/198442,2026-12-17,voilier
+195152,JEANNEAU,JEANNEAU SUN ODYSSEY 49 DS,2007,19,Occasion,Camargo,Espagne,14.98,4.49,,,,,,,https://www.bandofboats.com/en/boats-for-sale/195152,2026-12-17,voilier
+199681,BENETEAU,BENETEAU FIRST 210 SPIRIT,1994,32,Occasion,Trébeurden,France,6.2,2.48,4,,,4500.0,TTC,726.0,https://www.bandofboats.com/en/boats-for-sale/199681,2026-12-17,voilier
+199442,X-YACHTS,X-99,1986,40,Occasion,Saint-Genis-Pouilly,France,10.0,2.99,8,,,14500.0,TTC,1450.0,https://www.bandofboats.com/en/boats-for-sale/199442,2026-12-17,voilier
+196811,CUSTOM,TRIMARAN,2007,19,Occasion,Calais,France,12.0,8.0,7,,,43000.0,TTC,3583.0,https://www.bandofboats.com/en/boats-for-sale/196811,2026-12-17,voilier
+178857,CHANTIER NAVAL DE BIOT,TRIREME 43,1981,45,Occasion,Le Marin,Martinique,13.6,4.23,,,,49500.0,TTC,3640.0,https://www.bandofboats.com/en/boats-for-sale/178857,2026-12-17,voilier
+184951,OUTREMER CATAMARANS,OUTREMER 40,1996,30,Occasion,Le Marin,Martinique,11.99,6.2,,,,128000.0,TTC,10676.0,https://www.bandofboats.com/en/boats-for-sale/184951,2026-12-17,voilier
+85803,CUSTOM,KETCH 50,1974,52,Occasion,Roda de Berà,Espagne,15.0,4.0,10,,,28000.0,TTC,1867.0,https://www.bandofboats.com/en/boats-for-sale/85803,2026-12-17,voilier
+200561,BENETEAU,BENETEAU FIRST 211,2000,26,Occasion,Ameglia,Italie,6.4,2.48,,,,12500.0,TTC,1953.0,https://www.bandofboats.com/en/boats-for-sale/200561,2026-12-17,voilier
+195926,BENETEAU,BENETEAU IDYLLE 11.50,1984,42,Occasion,Gruissan,France,11.52,3.7,,,,23000.0,TTC,1997.0,https://www.bandofboats.com/en/boats-for-sale/195926,2026-12-17,voilier
+174217,NAVALU,FARE 42,2000,26,Occasion,Frossay,France,12.9,4.3,4,,,70000.0,TTC,5426.0,https://www.bandofboats.com/en/boats-for-sale/174217,2026-12-17,voilier
+202118,ALBIN MARINE,ALBIN BALLAD,1971,55,Occasion,Roche-Bernard,France,9.1,3.0,5,,,11000.0,TTC,1209.0,https://www.bandofboats.com/en/boats-for-sale/202118,2026-12-17,voilier
+197741,ELAN,ELAN IMPRESSION 45,2015,11,Occasion,Masnou,Espagne,13.4,4.18,,,,116000.0,TTC,8657.0,https://www.bandofboats.com/en/boats-for-sale/197741,2026-12-17,voilier
+196292,CUSTOM,MATTEI GENTILI NEDO CUSTOM 41,1991,35,Occasion,Imperia,Italie,11.98,3.7,4,,,22000.0,TTC,1836.0,https://www.bandofboats.com/en/boats-for-sale/196292,2026-12-17,voilier
+200607,CUSTOM,NG YACHTS 66,2017,9,Occasion,Athens,Grèce,20.0,9.0,10,,,985000.0,TTC,49250.0,https://www.bandofboats.com/en/boats-for-sale/200607,2026-12-17,voilier
+175094,SUNREEF YACHTS,SUNREEF 60,2024,2,Occasion,Φετίγιε,Turquie,18.43,10.2,12,,,3980000.0,HT,215952.0,https://www.bandofboats.com/en/boats-for-sale/175094,2026-12-17,voilier
+160169,JEANNEAU,JEANNEAU SUN ODYSSEY 51,1992,34,Occasion,Le Marin,Martinique,15.35,4.85,,,,79000.0,TTC,5147.0,https://www.bandofboats.com/en/boats-for-sale/160169,2026-12-17,voilier
+199656,JEANNEAU,FOLIE DOUCE,1972,54,Occasion,Agde,France,9.0,3.0,3,,,5900.0,TTC,656.0,https://www.bandofboats.com/en/boats-for-sale/199656,2026-12-17,voilier
+199321,JPK,JPK 960,2003,23,Occasion,Saint Martin,Saint-Martin,9.6,3.48,8,,,65000.0,TTC,6771.0,https://www.bandofboats.com/en/boats-for-sale/199321,2026-12-17,voilier
+189658,COMAR,COMAR COMET 111,1982,44,Occasion,Comacchio,Italie,11.02,3.6,8,,,27000.0,TTC,2450.0,https://www.bandofboats.com/en/boats-for-sale/189658,2026-12-17,voilier
+178070,BENETEAU,BENETEAU OCEANIS 430,1989,37,Occasion,East Attica,Grèce,12.96,4.22,6,,,54000.0,HT,4167.0,https://www.bandofboats.com/en/boats-for-sale/178070,2026-12-17,voilier
+114625,CUSTOM,CRAGLIETTO CHANCE 29,1978,48,Occasion,Fiumicino,Italie,9.15,2.74,,,,,,,https://www.bandofboats.com/en/boats-for-sale/114625,2026-12-17,voilier
+202277,FOUNTAINE PAJOT,LAVEZZI 40,2004,22,Occasion,,Guadeloupe,11.9,6.5,8,,,159000.0,HT,13361.0,https://www.bandofboats.com/en/boats-for-sale/202277,2026-12-17,voilier
+199948,COMAR,COMAR COMET 303,1989,37,Occasion,Chiavari,Italie,9.5,3.1,,,,26000.0,TTC,2737.0,https://www.bandofboats.com/en/boats-for-sale/199948,2026-12-17,voilier
+199507,META,META 33 OUTREMER,2005,21,Occasion,,Indonésie,10.1,3.4,,,,56208.0,TTC,5565.0,https://www.bandofboats.com/en/boats-for-sale/199507,2026-12-17,voilier
+197321,LE GUEN HEMIDY,LEVRIER DES MERS,1991,35,Occasion,Kos,Grèce,16.15,4.5,8,,,159000.0,TTC,9845.0,https://www.bandofboats.com/en/boats-for-sale/197321,2026-12-17,voilier
+199424,BOWMAN YACHTS,BOWMAN 26,1969,57,Occasion,Povoa de Varzim,Portugal,7.92,2.44,4,,,7900.0,TTC,997.0,https://www.bandofboats.com/en/boats-for-sale/199424,2026-12-17,voilier
+193371,LAGOON,LAGOON 43,2026,0,Neuf,Barcelona,Espagne,13.85,7.69,3,,,590000.0,HT,42599.0,https://www.bandofboats.com/en/boats-for-sale/193371,2026-12-17,voilier
+193226,JEANNEAU,MELODY,1979,47,Occasion,Douarnenez,France,10.25,3.38,8,,,18000.0,TTC,1756.0,https://www.bandofboats.com/en/boats-for-sale/193226,2026-12-17,voilier
+193137,PETRONIO,GERMAN FRERS 42,1977,49,Occasion,Fiumicino,Italie,12.7,3.82,,,,23000.0,TTC,1811.0,https://www.bandofboats.com/en/boats-for-sale/193137,2026-12-17,voilier
+185025,ALPA,ALPA 950,1976,50,Occasion,Ravenna,Italie,10.0,2.97,,,,12000.0,TTC,1200.0,https://www.bandofboats.com/en/boats-for-sale/185025,2026-12-17,voilier
+199436,LE GUEN HEMIDY,LEVRIER DES MERS,1991,35,Occasion,Kos,Grèce,15.15,4.5,8,,,125000.0,TTC,8251.0,https://www.bandofboats.com/en/boats-for-sale/199436,2026-12-17,voilier
+199535,BENETEAU,BENETEAU FIRST 29,1984,42,Occasion,Agde,France,9.0,3.02,,,,17300.0,TTC,1922.0,https://www.bandofboats.com/en/boats-for-sale/199535,2026-12-17,voilier
+198217,CUSTOM,APHRODITE 101,1990,36,Occasion,Bourg,France,9.95,2.4,6,,,15000.0,TTC,1508.0,https://www.bandofboats.com/en/boats-for-sale/198217,2026-12-17,voilier
+198573,SIGMA YACHTS,SIGMA 38,1990,36,Occasion,Gruissan,France,11.58,3.7,,,,33000.0,TTC,2850.0,https://www.bandofboats.com/en/boats-for-sale/198573,2026-12-17,voilier
+196493,JEANNEAU,JEANNEAU SUN ODYSSEY 42.2,1998,28,Occasion,Vigo,Espagne,12.83,4.1,6,,,55000.0,TTC,4287.0,https://www.bandofboats.com/en/boats-for-sale/196493,2026-12-17,voilier
+192240,DUFOUR,DUFOUR 425 GRAND LARGE,2008,18,Occasion,La Rochelle,France,12.9,4.16,,,,90000.0,TTC,6977.0,https://www.bandofboats.com/en/boats-for-sale/192240,2026-12-17,voilier
+184180,DUFOUR,DUFOUR 43 CLASSIC,1999,27,Occasion,Valencia,Espagne,13.4,4.3,4,,,58000.0,TTC,4328.0,https://www.bandofboats.com/en/boats-for-sale/184180,2026-12-17,voilier
+140363,CUSTOM,V BOTTOM 33,2020,6,Occasion,Fiumicino,Italie,10.41,3.48,,,,28000.0,TTC,2690.0,https://www.bandofboats.com/en/boats-for-sale/140363,2026-12-17,voilier
+202925,JEANNEAU,JEANNEAU SUN ODYSSEY 35,2004,22,Occasion,La Rochelle,France,10.75,3.47,4,,,58900.0,TTC,5479.0,https://www.bandofboats.com/en/boats-for-sale/202925,2026-12-17,voilier
+202883,FOUNTAINE PAJOT,MAHÉ 36 EVOLUTION,2010,16,Occasion,Le Marin,Martinique,11.0,5.9,,,,149000.0,TTC,13545.0,https://www.bandofboats.com/en/boats-for-sale/202883,2026-12-17,voilier
+202824,DUFOUR,DUFOUR 460,2019,7,Occasion,Port-Saint-Louis-du-Rhône,France,14.15,4.5,12,,,150000.0,HT,10601.0,https://www.bandofboats.com/en/boats-for-sale/202824,2026-12-17,voilier
+202107,BENETEAU,BENETEAU OCEANIS 34,2008,18,Occasion,Athens,Grèce,9.99,3.65,6,,,38000.0,TTC,3804.0,https://www.bandofboats.com/en/boats-for-sale/202107,2026-12-17,voilier
+202130,ALUBAT,ALUBAT OVNI 36,1998,28,Occasion,Saint-Malo,France,11.55,3.75,,,,115000.0,TTC,9957.0,https://www.bandofboats.com/en/boats-for-sale/202130,2026-12-17,voilier
+201597,BENETEAU,BENETEAU OCEANIS 350,1987,39,Occasion,Paimpol,France,10.3,3.43,6,,,34000.0,TTC,3301.0,https://www.bandofboats.com/en/boats-for-sale/201597,2026-12-17,voilier
+199498,DUFOUR,DUFOUR 48,1996,30,Occasion,Carentan les Marais,France,14.63,4.4,8,,,99000.0,TTC,6767.0,https://www.bandofboats.com/en/boats-for-sale/199498,2026-12-17,voilier
+199057,CUSTOM,RAVELL REGENT,1972,54,Occasion,Masnou,Espagne,11.0,3.13,7,,,29000.0,TTC,2636.0,https://www.bandofboats.com/en/boats-for-sale/199057,2026-12-17,voilier
+197391,CNB,CNB 76,1993,33,Occasion,Pisa,Italie,23.16,6.04,,,,690000.0,TTC,29793.0,https://www.bandofboats.com/en/boats-for-sale/197391,2026-12-17,voilier
+197214,TAYANA,TAYANA 37 CUTTER,1979,47,Occasion,Porto,Portugal,11.18,3.5,6,,,34500.0,TTC,3086.0,https://www.bandofboats.com/en/boats-for-sale/197214,2026-12-17,voilier
+197038,ALUBAT,ALUBAT OVNI 435 DI,2001,25,Occasion,La Rochelle,France,13.37,4.22,,,,220000.0,TTC,16455.0,https://www.bandofboats.com/en/boats-for-sale/197038,2026-12-17,voilier
+196378,CUSTOM,TURBO 950,2000,26,Occasion,Saint-Malo,France,10.35,3.7,6,,,45000.0,TTC,4348.0,https://www.bandofboats.com/en/boats-for-sale/196378,2026-12-17,voilier
+191076,NAUTICAT,NAUTICAT 33,1986,40,Occasion,Póvoa de Varzim,Portugal,10.1,3.31,6,,,94500.0,TTC,9356.0,https://www.bandofboats.com/en/boats-for-sale/191076,2026-12-17,voilier
+190519,AACAP,GRAND CAP,1977,49,Occasion,Cherbourg-en-Cotentin,France,7.22,2.49,4,,,4000.0,TTC,554.0,https://www.bandofboats.com/en/boats-for-sale/190519,2026-12-17,voilier
+138223,BIANCA YACHTS,BIANCA NUBA II,1985,41,Occasion,Barcelona,Espagne,13.29,4.1,8,,,39500.0,TTC,2972.0,https://www.bandofboats.com/en/boats-for-sale/138223,2026-12-17,voilier
+174073,OHLSON,OHLSON 35,1982,44,Occasion,Frossay,France,10.52,3.2,3,,,35000.0,TTC,3327.0,https://www.bandofboats.com/en/boats-for-sale/174073,2026-12-17,voilier
+202184,BAVARIA,BAVARIA 41,2002,24,Occasion,La Rochelle,France,12.55,3.99,,,,49000.0,TTC,3904.0,https://www.bandofboats.com/en/boats-for-sale/202184,2026-12-17,voilier
+195922,MAREE HAUTE,DJANGO 7.70,2010,16,Occasion,Saint-Malo,France,7.85,3.0,,,,59000.0,TTC,7516.0,https://www.bandofboats.com/en/boats-for-sale/195922,2026-12-17,voilier
+191964,JAVELIN,JAVELIN 30,1973,53,Occasion,Masnou,Espagne,9.5,2.79,2,,,18000.0,TTC,1895.0,https://www.bandofboats.com/en/boats-for-sale/191964,2026-12-17,voilier
+186905,DUFOUR,DUFOUR 31,1977,49,Occasion,Royan,France,9.45,3.2,6,,,20947.0,TTC,2217.0,https://www.bandofboats.com/en/boats-for-sale/186905,2026-12-17,voilier
+185374,BENETEAU,BENETEAU FIRST 36.7,2005,21,Occasion,Cherbourg-en-Cotentin,France,10.98,3.45,6,,,52000.0,TTC,4736.0,https://www.bandofboats.com/en/boats-for-sale/185374,2026-12-17,voilier
+176149,DUFOUR,DUFOUR GIB SEA 372 MASTER,1988,38,Occasion,Fiumicino,Italie,10.81,3.65,,,,36000.0,TTC,3330.0,https://www.bandofboats.com/en/boats-for-sale/176149,2026-12-17,voilier
+160784,LAGOON,LAGOON 400,2011,15,Occasion,Pomer,Croatie,11.97,7.25,,,,208000.0,HT,17377.0,https://www.bandofboats.com/en/boats-for-sale/160784,2026-12-17,voilier
+158138,OLYMPIC,OLYMPIC QUEEN 41,1985,41,Occasion,Athens,Grèce,12.2,3.4,8,,,36000.0,TTC,2951.0,https://www.bandofboats.com/en/boats-for-sale/158138,2026-12-17,voilier
+202829,BENETEAU,BENETEAU OCEANIS 43,2010,16,Occasion,Marseille,France,13.1,4.12,8,,,135000.0,TTC,10305.0,https://www.bandofboats.com/en/boats-for-sale/202829,2026-12-17,voilier
+202538,POGO,POGO 30,2014,12,Occasion,Lorient,France,9.14,3.7,6,,,95000.0,TTC,10394.0,https://www.bandofboats.com/en/boats-for-sale/202538,2026-12-17,voilier
+200894,LAGOON,LAGOON 420,2008,18,Occasion,Papeete,Polynésie française,12.61,7.5,6,,,209000.0,TTC,16574.0,https://www.bandofboats.com/en/boats-for-sale/200894,2026-12-17,voilier
+200092,DUFOUR,DUFOUR 405 GRAND LARGE,2009,17,Occasion,Nice,France,11.98,3.96,6,,,135000.0,TTC,11269.0,https://www.bandofboats.com/en/boats-for-sale/200092,2026-12-17,voilier
+200265,BAVARIA,BAVARIA CRUISER 41 S,2017,9,Occasion,Vodice,Croatie,12.35,3.96,8,,,77000.0,HT,6235.0,https://www.bandofboats.com/en/boats-for-sale/200265,2026-12-17,voilier
+199942,RM YACHTS,RM 1050,2005,21,Occasion,La Rochelle,France,10.5,3.95,,,,95000.0,TTC,9048.0,https://www.bandofboats.com/en/boats-for-sale/199942,2026-12-17,voilier
+199580,JEANNEAU,JEANNEAU SUN ODYSSEY 47 CC,1998,28,Occasion,Le Marin,Martinique,14.0,4.45,6,,,105000.0,HT,7500.0,https://www.bandofboats.com/en/boats-for-sale/199580,2026-12-17,voilier
+199316,JEANNEAU,JEANNEAU SUN 2000,2001,25,Occasion,Trébeurden,France,6.2,2.55,4,,,8500.0,TTC,1371.0,https://www.bandofboats.com/en/boats-for-sale/199316,2026-12-17,voilier
+198995,WRIGHTON,WRIGHTON BILOUP 109,2016,10,Occasion,Saint-Mandrier-sur-Mer,France,10.7,3.8,,,,95000.0,TTC,8879.0,https://www.bandofboats.com/en/boats-for-sale/198995,2026-12-17,voilier
+198872,BENETEAU,BENETEAU FIRST 35S5,1990,36,Occasion,Trieste,Italie,10.8,3.6,4,,,33000.0,TTC,3056.0,https://www.bandofboats.com/en/boats-for-sale/198872,2026-12-17,voilier
+197856,MAXUS YACHTS,MAXUS 24 EVO,2021,5,Occasion,Mandelieu-la-Napoule,France,7.35,2.55,,,,48500.0,TTC,6599.0,https://www.bandofboats.com/en/boats-for-sale/197856,2026-12-17,voilier
+197679,ERYD,ERYD 30,2007,19,Occasion,Ravenna,Italie,9.0,2.35,1,,,27000.0,TTC,3000.0,https://www.bandofboats.com/en/boats-for-sale/197679,2026-12-17,voilier
+197723,QUERE,SUPER ARLEQUIN,1973,53,Occasion,Trébeurden,France,9.2,2.87,,,,8000.0,TTC,870.0,https://www.bandofboats.com/en/boats-for-sale/197723,2026-12-17,voilier
+196886,BENETEAU,BENETEAU OCEANIS 50,2010,16,Occasion,Palmas de Gran Canarias,Espagne,15.11,4.45,7,,,145000.0,TTC,9596.0,https://www.bandofboats.com/en/boats-for-sale/196886,2026-12-17,voilier
+194500,CATANA,CATANA 46,1989,37,Occasion,Saint-Tropez,France,14.1,7.0,3,,,195000.0,TTC,13830.0,https://www.bandofboats.com/en/boats-for-sale/194500,2026-12-17,voilier
+193530,BAVARIA,BAVARIA 40,2001,25,Occasion,La Rochelle,France,12.7,3.99,6,,,61500.0,TTC,4843.0,https://www.bandofboats.com/en/boats-for-sale/193530,2026-12-17,voilier
+193325,NAUTICAT,NAUTICAT 33,1983,43,Occasion,Sète,France,10.99,3.26,,,,49900.0,TTC,4540.0,https://www.bandofboats.com/en/boats-for-sale/193325,2026-12-17,voilier
+191725,BENETEAU,BENETEAU OCEANIS 38.1,2019,7,Occasion,Kos,Grèce,11.8,3.99,8,,,95000.0,HT,8051.0,https://www.bandofboats.com/en/boats-for-sale/191725,2026-12-17,voilier
+191218,JEANNEAU,JEANNEAU SUN FAST 32,1997,29,Occasion,Saint-Malo,France,9.5,3.3,6,,,28500.0,TTC,3000.0,https://www.bandofboats.com/en/boats-for-sale/191218,2026-12-17,voilier
+190458,NAUTOR SWAN,SWAN 60,1996,30,Occasion,Olbia,Italie,18.85,5.34,,,,445000.0,TTC,23607.0,https://www.bandofboats.com/en/boats-for-sale/190458,2026-12-17,voilier
+167631,SOTO,SOTO 62,2006,20,Occasion,Barcelona,Espagne,19.0,5.05,4,,,380000.0,TTC,20000.0,https://www.bandofboats.com/en/boats-for-sale/167631,2026-12-17,voilier
+188444,ETAP YACHTING,ETAP 23 IL,1997,29,Occasion,Audierne,France,7.76,2.49,,,,9500.0,TTC,1224.0,https://www.bandofboats.com/en/boats-for-sale/188444,2026-12-17,voilier
+187694,HANSE YACHTS,HANSE 320,2010,16,Occasion,La Rochelle,France,9.63,3.3,,,,45000.0,TTC,4673.0,https://www.bandofboats.com/en/boats-for-sale/187694,2026-12-17,voilier
+184827,KIRIE,KIRIE FEELING 416,1991,35,Occasion,La Rochelle,France,12.22,4.2,,,,65000.0,TTC,5319.0,https://www.bandofboats.com/en/boats-for-sale/184827,2026-12-17,voilier
+181717,JEANNEAU,JEANNEAU SUN SHINE 36,1983,43,Occasion,Vendres,France,11.8,3.9,,,,26000.0,TTC,2203.0,https://www.bandofboats.com/en/boats-for-sale/181717,2026-12-17,voilier
+181593,ALUBAT,ALUBAT CIGALE 18,2008,18,Occasion,Carrara,Italie,18.22,5.24,,,,420000.0,HT,23052.0,https://www.bandofboats.com/en/boats-for-sale/181593,2026-12-17,voilier
+177737,BAVARIA,BAVARIA 40 CRUISER S,2012,14,Occasion,Pula,Croatie,12.35,3.96,8,,,77000.0,TTC,6235.0,https://www.bandofboats.com/en/boats-for-sale/177737,2026-12-17,voilier
+177157,PUMA,PUMA 32,1979,47,Occasion,Dénia,Espagne,8.67,3.1,4,,,17000.0,TTC,1961.0,https://www.bandofboats.com/en/boats-for-sale/177157,2026-12-17,voilier
+172040,FELTZ,FELTZ SKORPION II,1984,42,Occasion,Castelldefels,Espagne,11.74,3.68,4,,,45000.0,TTC,3833.0,https://www.bandofboats.com/en/boats-for-sale/172040,2026-12-17,voilier
+166520,ELAN,ELAN 37 PERFORMANCE,2007,19,Occasion,Castellón de la Plana,Espagne,11.33,3.65,,,,69000.0,TTC,6090.0,https://www.bandofboats.com/en/boats-for-sale/166520,2026-12-17,voilier
+161172,CUSTOM,KETCH STEEL 59,1952,74,Occasion,Roma,Italie,17.94,4.95,9,,,50000.0,TTC,2787.0,https://www.bandofboats.com/en/boats-for-sale/161172,2026-12-17,voilier
+141063,CUSTOM,BUG EYE SCHOONER,1986,40,Occasion,Fiumicino,Italie,18.0,4.3,9,,,150000.0,TTC,8333.0,https://www.bandofboats.com/en/boats-for-sale/141063,2026-12-17,voilier
+120960,ALPA,ALPA 15,1967,59,Occasion,La Spezia,Italie,14.7,3.6,6,,,65000.0,TTC,4422.0,https://www.bandofboats.com/en/boats-for-sale/120960,2026-12-17,voilier
+202926,RM YACHTS,RM 1060,2011,15,Occasion,Sitges,Espagne,10.57,3.99,4,,,169000.0,TTC,15989.0,https://www.bandofboats.com/en/boats-for-sale/202926,2026-12-17,voilier
+202784,BENETEAU,BENETEAU 57,2008,18,Occasion,,Malte,17.8,4.93,,,,375000.0,TTC,21067.0,https://www.bandofboats.com/en/boats-for-sale/202784,2026-12-17,voilier
+202821,JEANNEAU,JEANNEAU SUN ODYSSEY 469,2015,11,Occasion,Port-Saint-Louis-du-Rhône,France,14.05,4.49,10,,,120000.0,HT,8541.0,https://www.bandofboats.com/en/boats-for-sale/202821,2026-12-17,voilier
+202702,SHAMROCK,SHAMROCK 950,1992,34,Occasion,Saint-Vaast-la-Hougue,France,9.51,2.49,6,,,19500.0,TTC,2050.0,https://www.bandofboats.com/en/boats-for-sale/202702,2026-12-17,voilier
+201509,DEHLER,DEHLER 31 TOP,1990,36,Occasion,Civitavecchia,Italie,9.4,3.05,6,,,32900.0,TTC,3500.0,https://www.bandofboats.com/en/boats-for-sale/201509,2026-12-17,voilier
+201559,WAUQUIEZ,WAUQUIEZ 48 PILOT SALOON,2017,9,Occasion,Le Grau-du-Roi,France,14.77,4.61,,,,525000.0,TTC,35545.0,https://www.bandofboats.com/en/boats-for-sale/201559,2026-12-17,voilier
+200276,JONGERT,JONGERT 2200,2006,20,Occasion,Torrevieja,Espagne,22.6,6.25,8,,,1400000.0,TTC,61947.0,https://www.bandofboats.com/en/boats-for-sale/200276,2026-12-17,voilier
+199147,DUFOUR,DUFOUR GIB SEA 77,1981,45,Occasion,Agde,France,7.92,2.77,5,,,9400.0,TTC,1187.0,https://www.bandofboats.com/en/boats-for-sale/199147,2026-12-17,voilier
+199144,NEPTUNE,NEPTUNE 22,1973,53,Occasion,Bracciano,Italie,7.0,2.5,4,,,4900.0,TTC,700.0,https://www.bandofboats.com/en/boats-for-sale/199144,2026-12-17,voilier
+199451,FOUNTAINE PAJOT,LUCIA 40,2019,7,Occasion,Calvi,France,11.73,6.63,,,,280000.0,TTC,23870.0,https://www.bandofboats.com/en/boats-for-sale/199451,2026-12-17,voilier
+199244,WAUQUIEZ,CHANCE 37,1972,54,Occasion,Arzon,France,11.25,3.2,4,,,60000.0,TTC,5333.0,https://www.bandofboats.com/en/boats-for-sale/199244,2026-12-17,voilier
+198444,CUSTOM,DERIVEUR BOIS VERNI,1960,66,Occasion,,France,,,,,,5000.0,TTC,,https://www.bandofboats.com/en/boats-for-sale/198444,2026-12-17,voilier
+198934,FISHER YACHTS,FISHER 30,1975,51,Occasion,Binic-Étables-sur-Mer,France,9.15,2.85,3,,,24900.0,TTC,2721.0,https://www.bandofboats.com/en/boats-for-sale/198934,2026-12-17,voilier
+192645,JEANNEAU,JEANNEAU SUN ODYSSEY 52.2,2000,26,Occasion,Leucate,France,15.39,4.85,,,,120000.0,TTC,7797.0,https://www.bandofboats.com/en/boats-for-sale/192645,2026-12-17,voilier
+198298,WATERLINE,WATERLINE 300 DAY DREAM,2002,24,Occasion,Flotte,France,9.2,2.54,4,,,28500.0,TTC,3098.0,https://www.bandofboats.com/en/boats-for-sale/198298,2026-12-17,voilier
+198170,S.E.C.,BEAUFORT 16,1973,53,Occasion,Martigues,France,15.85,4.32,5,,,98000.0,TTC,6183.0,https://www.bandofboats.com/en/boats-for-sale/198170,2026-12-17,voilier
+198158,BAVARIA,BAVARIA CRUISER 46,2020,6,Occasion,Pula,Croatie,14.27,4.35,9,,,125000.0,HT,8760.0,https://www.bandofboats.com/en/boats-for-sale/198158,2026-12-17,voilier
+197859,BENETEAU,BENETEAU OCEANIS 473 CLIPPER,2002,24,Occasion,Llucmajor,Espagne,14.3,4.31,,,,159000.0,TTC,11119.0,https://www.bandofboats.com/en/boats-for-sale/197859,2026-12-17,voilier
+197468,WAUQUIEZ,WAUQUIEZ 43,1977,49,Occasion,Lisboa,Portugal,13.03,4.17,,,,75000.0,TTC,5756.0,https://www.bandofboats.com/en/boats-for-sale/197468,2026-12-17,voilier
+196944,BENETEAU,BENETEAU FIRST 35 GTE,1980,46,Occasion,Trébeurden,France,10.36,3.14,,,,19898.0,TTC,1921.0,https://www.bandofboats.com/en/boats-for-sale/196944,2026-12-17,voilier
+195661,INTERYACHT,VAGABOND 33 KETCH,1977,49,Occasion,Porto Tolle,Italie,9.97,3.2,2,,,25000.0,TTC,2508.0,https://www.bandofboats.com/en/boats-for-sale/195661,2026-12-17,voilier
+192707,CUSTOM,VIA 42,1984,42,Occasion,Frossay,France,12.6,4.04,,,,115500.0,TTC,9167.0,https://www.bandofboats.com/en/boats-for-sale/192707,2026-12-17,voilier
+191223,BENETEAU,BENETEAU OCEANIS 50,2009,17,Occasion,,Grèce,15.48,4.48,11,,,109000.0,HT,7041.0,https://www.bandofboats.com/en/boats-for-sale/191223,2026-12-17,voilier
+191600,BENETEAU,BENETEAU FIRST 26 LIFTING KEEL,1985,41,Occasion,Gruissan,France,7.75,2.8,4,,,12700.0,TTC,1639.0,https://www.bandofboats.com/en/boats-for-sale/191600,2026-12-17,voilier
+187982,BENETEAU,BENETEAU OCEANIS 311 CLIPPER DL,2004,22,Occasion,La Forêt-Fouesnant,France,9.85,3.23,7,,,42000.0,TTC,4264.0,https://www.bandofboats.com/en/boats-for-sale/187982,2026-12-17,voilier
+184909,CUSTOM,SOLENT ARTHUR ROBB 54,1970,56,Occasion,,Italie,16.28,3.96,6,,,75000.0,TTC,4607.0,https://www.bandofboats.com/en/boats-for-sale/184909,2026-12-17,voilier
+184555,BENETEAU,BENETEAU OCEANIS 523 CLIPPER,2005,21,Occasion,Le Marin,Martinique,16.2,4.88,,,,150000.0,HT,9259.0,https://www.bandofboats.com/en/boats-for-sale/184555,2026-12-17,voilier
+168284,CORONADO YACHTS,CORONADO 35 KETCH,1976,50,Occasion,Trébeurden,France,10.7,3.07,6,,,25000.0,TTC,2336.0,https://www.bandofboats.com/en/boats-for-sale/168284,2026-12-17,voilier
+180835,ELAN,ELAN 320,2014,12,Occasion,Olbia,Italie,9.55,3.22,4,,,97000.0,TTC,10157.0,https://www.bandofboats.com/en/boats-for-sale/180835,2026-12-17,voilier
+176614,CUSTOM,FORMOSA 50,1986,40,Occasion,San Javier,Espagne,14.85,4.25,6,,,55000.0,TTC,3704.0,https://www.bandofboats.com/en/boats-for-sale/176614,2026-12-17,voilier
+173523,CORNISH CRABBER,CORNISH CRABBER 22,2011,15,Occasion,Crozon,France,8.2,2.5,4,,,39900.0,HT,4866.0,https://www.bandofboats.com/en/boats-for-sale/173523,2026-12-17,voilier
+160545,BAVARIA,BAVARIA 37 CRUISER,2006,20,Occasion,Saint-Quay-Portrieux,France,11.35,3.8,8,,,55000.0,TTC,4846.0,https://www.bandofboats.com/en/boats-for-sale/160545,2026-12-17,voilier
+130280,BENETEAU,BENETEAU OCEANIS 473 CLIPPER,2001,25,Occasion,Porto Lagos,Grèce,14.3,4.31,,,,80000.0,TTC,5594.0,https://www.bandofboats.com/en/boats-for-sale/130280,2026-12-17,voilier
+142372,DUFOUR,DUFOUR 350 GRAND LARGE,2015,11,Occasion,Port-Saint-Louis-du-Rhône,France,10.28,3.54,,,,79000.0,HT,7685.0,https://www.bandofboats.com/en/boats-for-sale/142372,2026-12-17,voilier
+190454,JEANNEAU,JEANNEAU SUN ODYSSEY 54 DS,2004,22,Occasion,,Grenade,16.38,4.89,3,,,139000.0,TTC,8486.0,https://www.bandofboats.com/en/boats-for-sale/190454,2026-12-17,voilier
+202830,BENETEAU,BENETEAU FIRST 27,1979,47,Occasion,Gruissan,France,8.4,3.0,,,,9500.0,TTC,1131.0,https://www.bandofboats.com/en/boats-for-sale/202830,2026-12-17,voilier
+185100,BAVARIA,BAVARIA 42 CRUISER,2006,20,Occasion,Kos,Grèce,12.99,3.99,6,,,70000.0,HT,5389.0,https://www.bandofboats.com/en/boats-for-sale/185100,2026-12-17,voilier
+202710,RM YACHTS,RM 970,2018,8,Occasion,La Rochelle,France,10.57,3.7,,,,173000.0,TTC,16367.0,https://www.bandofboats.com/en/boats-for-sale/202710,2026-12-17,voilier
+196822,JEANNEAU,JEANNEAU SUN LIGHT 30,1989,37,Occasion,Valencia,Espagne,9.15,3.23,,,,24900.0,TTC,2721.0,https://www.bandofboats.com/en/boats-for-sale/196822,2026-12-17,voilier
+202443,BENETEAU,BENETEAU OCEANIS 41,2012,14,Occasion,Dunkerque,France,11.97,4.2,,,,129000.0,TTC,10777.0,https://www.bandofboats.com/en/boats-for-sale/202443,2026-12-17,voilier
+202336,JEANNEAU,JEANNEAU SUN ODYSSEY 45.2,1999,27,Occasion,,Polynésie française,14.15,4.48,8,,,110000.0,TTC,7774.0,https://www.bandofboats.com/en/boats-for-sale/202336,2026-12-17,voilier
+194870,CLASSIS,CLASSIS 39 SIR ARTHUR,1981,45,Occasion,Licata,Italie,11.7,3.9,6,,,45000.0,TTC,3846.0,https://www.bandofboats.com/en/boats-for-sale/194870,2026-12-17,voilier
+201088,BENETEAU,BENETEAU OCEANIS 323 CLIPPER,2004,22,Occasion,Pornic,France,10.01,3.27,6,,,48000.0,TTC,4795.0,https://www.bandofboats.com/en/boats-for-sale/201088,2026-12-17,voilier
+200763,BENETEAU,BENETEAU OCEANIS 350,1989,37,Occasion,Masnou,Espagne,10.3,3.43,6,,,29900.0,TTC,2903.0,https://www.bandofboats.com/en/boats-for-sale/200763,2026-12-17,voilier
+200609,NAUTICART,NAUTICART 6 ARMONIA,1998,28,Occasion,Beaulieu-sur-Mer,France,6.0,2.32,,,,8500.0,TTC,1417.0,https://www.bandofboats.com/en/boats-for-sale/200609,2026-12-17,voilier
+200086,BENETEAU,BENETEAU IDYLLE 10.50,1986,40,Occasion,Brest,France,10.5,3.34,6,,,27000.0,TTC,2571.0,https://www.bandofboats.com/en/boats-for-sale/200086,2026-12-17,voilier
+200379,BENETEAU,BENETEAU FIRST 25.7 LIFTING KEEL,2008,18,Occasion,Sables-d'Olonne,France,7.9,2.76,5,,,32300.0,TTC,4089.0,https://www.bandofboats.com/en/boats-for-sale/200379,2026-12-17,voilier
+200271,MOODY,MOODY 45 DS,2011,15,Occasion,Menton,France,13.72,4.57,6,,,395000.0,TTC,28790.0,https://www.bandofboats.com/en/boats-for-sale/200271,2026-12-17,voilier
+200272,DUFOUR,DUFOUR GIB SEA 96,1984,42,Occasion,Gruissan,France,10.4,3.32,,,,21000.0,TTC,2019.0,https://www.bandofboats.com/en/boats-for-sale/200272,2026-12-17,voilier
+199677,GRAND SOLEIL,GRAND SOLEIL 37,1998,28,Occasion,Masnou,Espagne,11.6,3.78,6,,,69000.0,TTC,5948.0,https://www.bandofboats.com/en/boats-for-sale/199677,2026-12-17,voilier
+199423,JEANNEAU,JEANNEAU SUN ODYSSEY 33I,2014,12,Occasion,La Rochelle,France,9.96,3.42,,,,68900.0,TTC,6918.0,https://www.bandofboats.com/en/boats-for-sale/199423,2026-12-17,voilier
+199146,BENETEAU,BENETEAU CYCLADES 43.3,2005,21,Occasion,Saint-Malo,France,13.26,4.43,,,,95000.0,TTC,7164.0,https://www.bandofboats.com/en/boats-for-sale/199146,2026-12-17,voilier
+199056,BENETEAU,BENETEAU CYCLADES 39.3,2005,21,Occasion,Gruissan,France,11.97,3.95,,,,75000.0,TTC,6266.0,https://www.bandofboats.com/en/boats-for-sale/199056,2026-12-17,voilier
+198937,BAVARIA,BAVARIA 36 CRUISER,2003,23,Occasion,Masnou,Espagne,10.96,3.59,6,,,49900.0,TTC,4553.0,https://www.bandofboats.com/en/boats-for-sale/198937,2026-12-17,voilier
+198310,CUSTOM,FA GROUP CRUISER 78,2026,0,Occasion,La Spezia,Italie,23.98,6.75,10,,,1900000.0,TTC,79233.0,https://www.bandofboats.com/en/boats-for-sale/198310,2026-12-17,voilier
+198564,DROMOR YACHTS,DROMOR 12 APOLLO PLUS,1990,36,Occasion,Πειραιάς,Grèce,12.0,3.48,8,,,25000.0,TTC,2083.0,https://www.bandofboats.com/en/boats-for-sale/198564,2026-12-17,voilier
+198738,NAUTICAT,NAUTICAT 33,1991,35,Occasion,La Rochelle,France,11.8,3.26,,,,72000.0,TTC,6102.0,https://www.bandofboats.com/en/boats-for-sale/198738,2026-12-17,voilier
+198718,KIRIE,KIRIE FEELING 32 DI,2001,25,Occasion,Granville,France,9.68,3.42,6,,,66000.0,TTC,6818.0,https://www.bandofboats.com/en/boats-for-sale/198718,2026-12-17,voilier
+198724,MOODY,MOODY 31 S,1994,32,Occasion,Barneville-Carteret,France,9.68,3.3,,,,38000.0,TTC,3926.0,https://www.bandofboats.com/en/boats-for-sale/198724,2026-12-17,voilier
+198155,COMAR,COMAR COMET 38,2001,25,Occasion,Chioggia,Italie,11.48,3.74,6,,,60000.0,TTC,5226.0,https://www.bandofboats.com/en/boats-for-sale/198155,2026-12-17,voilier
+198090,RM YACHTS,RM 1060,2013,13,Occasion,La Rochelle,France,11.1,3.99,,,,128000.0,TTC,11532.0,https://www.bandofboats.com/en/boats-for-sale/198090,2026-12-17,voilier
+197476,WRIGHTON,WRIGHTON BILOUP 78,2017,9,Occasion,Valras-Plage,France,7.8,2.55,,,,35000.0,TTC,4487.0,https://www.bandofboats.com/en/boats-for-sale/197476,2026-12-17,voilier
+197396,GRAND SOLEIL,GRAND SOLEIL 46.3,1998,28,Occasion,Fiumicino,Italie,14.42,4.4,,,,119000.0,TTC,8252.0,https://www.bandofboats.com/en/boats-for-sale/197396,2026-12-17,voilier
+197301,J BOATS,J SEVEN (J 7),2025,1,Occasion,La Forêt-Fouesnant,France,7.04,2.47,2,,,49000.0,TTC,6960.0,https://www.bandofboats.com/en/boats-for-sale/197301,2026-12-17,voilier
+197390,DUFOUR,DUFOUR 27,1973,53,Occasion,Masnou,Espagne,8.3,2.79,2,,,8950.0,TTC,1078.0,https://www.bandofboats.com/en/boats-for-sale/197390,2026-12-17,voilier
+196881,JEANNEAU,JEANNEAU YACHTS 54,2017,9,Occasion,Borik,Croatie,16.16,4.92,3,,,315000.0,TTC,19493.0,https://www.bandofboats.com/en/boats-for-sale/196881,2026-12-17,voilier
+196475,LAGOON,LAGOON 440,2008,18,Occasion,Roma,Italie,13.7,7.66,8,,,209000.0,HT,15255.0,https://www.bandofboats.com/en/boats-for-sale/196475,2026-12-17,voilier
+196009,WAUQUIEZ,WAUQUIEZ 41 PILOT SALOON,2007,19,Occasion,La Rochelle,France,12.95,4.04,6,,,129000.0,TTC,9961.0,https://www.bandofboats.com/en/boats-for-sale/196009,2026-12-17,voilier
+195927,BALI CATAMARANS,BALI CATSPACE,2020,6,Occasion,Agde,France,11.88,6.55,10,,,309000.0,TTC,26010.0,https://www.bandofboats.com/en/boats-for-sale/195927,2026-12-17,voilier
+195660,COMAR,COMAR COMET 375 ST,1988,38,Occasion,Fiumicino,Italie,11.5,3.7,8,,,36500.0,TTC,3174.0,https://www.bandofboats.com/en/boats-for-sale/195660,2026-12-17,voilier
+193467,DUFOUR,DUFOUR 385 GRAND LARGE,2005,21,Occasion,Lavagna,Italie,12.0,3.7,,,,75000.0,TTC,6250.0,https://www.bandofboats.com/en/boats-for-sale/193467,2026-12-17,voilier
+192089,JEANNEAU,JEANNEAU SUN ODYSSEY 34.2,2001,25,Occasion,Borriana/Burriana,Espagne,10.3,3.29,,,,43500.0,TTC,4223.0,https://www.bandofboats.com/en/boats-for-sale/192089,2026-12-17,voilier
+191955,JEANNEAU,JEANNEAU SUN ODYSSEY 349,2021,5,Occasion,Lavagna,Italie,9.98,3.44,4,,,120000.0,TTC,12024.0,https://www.bandofboats.com/en/boats-for-sale/191955,2026-12-17,voilier
+190858,BENETEAU,BENETEAU FIRST 38,1983,43,Occasion,Torhout,Belgique,12.25,3.9,,,,32500.0,TTC,2653.0,https://www.bandofboats.com/en/boats-for-sale/190858,2026-12-17,voilier
+190376,DUFOUR,DUFOUR 455 GRAND LARGE,2007,19,Occasion,Cherbourg-en-Cotentin,France,13.76,4.3,6,,,129000.0,TTC,9375.0,https://www.bandofboats.com/en/boats-for-sale/190376,2026-12-17,voilier
+181443,KELT,KELT 9M,1982,44,Occasion,Port-Saint-Louis-du-Rhône,France,9.02,3.1,,,,28000.0,TTC,3104.0,https://www.bandofboats.com/en/boats-for-sale/181443,2026-12-17,voilier
+189953,BENETEAU,BENETEAU OCEANIS 373 CLIPPER,2005,21,Occasion,Salerno,Italie,11.25,3.75,6,,,64000.0,TTC,5689.0,https://www.bandofboats.com/en/boats-for-sale/189953,2026-12-17,voilier
+189517,SOLARIS,SOLARIS 40,2021,5,Occasion,La Spezia,Italie,13.0,4.1,,,,399000.0,TTC,30692.0,https://www.bandofboats.com/en/boats-for-sale/189517,2026-12-17,voilier
+188949,LAGOON,LAGOON 42,2018,8,Occasion,Saint-Raphaël,France,12.8,7.7,,,,299000.0,TTC,23359.0,https://www.bandofboats.com/en/boats-for-sale/188949,2026-12-17,voilier
+187593,LAGOON,LAGOON 42,2021,5,Occasion,Papeete,Polynésie française,12.8,7.68,8,,,430000.0,TTC,33594.0,https://www.bandofboats.com/en/boats-for-sale/187593,2026-12-17,voilier
+186864,ALUBAT,ALUBAT OVNI 43,1997,29,Occasion,Le Marin,Martinique,13.0,4.3,,,,130000.0,HT,10000.0,https://www.bandofboats.com/en/boats-for-sale/186864,2026-12-17,voilier
+187223,JEANNEAU,SUN FIZZ,1981,45,Occasion,Roses,Espagne,12.3,3.85,8,,,33000.0,TTC,2683.0,https://www.bandofboats.com/en/boats-for-sale/187223,2026-12-17,voilier
+186416,GRAND SOLEIL,GRAND SOLEIL 52 LC,2020,6,Occasion,Genoa,Italie,16.98,4.9,,,,770000.0,TTC,45347.0,https://www.bandofboats.com/en/boats-for-sale/186416,2026-12-17,voilier
+174125,LEISURE,LEISURE 23 SL,1983,43,Occasion,San Javier,Espagne,6.8,2.5,3,,,6000.0,TTC,882.0,https://www.bandofboats.com/en/boats-for-sale/174125,2026-12-17,voilier
+157531,DUFOUR,DUFOUR 44 PERFORMANCE,2004,22,Occasion,Imperia,Italie,13.67,4.25,8,,,100000.0,TTC,7315.0,https://www.bandofboats.com/en/boats-for-sale/157531,2026-12-17,voilier
+156610,VISSER TE NUMANSDORP,RAIDER 35,1969,57,Occasion,Fiumicino,Italie,10.65,3.2,6,,,16500.0,TTC,1549.0,https://www.bandofboats.com/en/boats-for-sale/156610,2026-12-17,voilier
+156527,LAGOON,LAGOON 40,2019,7,Occasion,Olbia,Italie,11.74,6.76,8,,,220000.0,HT,18739.0,https://www.bandofboats.com/en/boats-for-sale/156527,2026-12-17,voilier
+156528,LAGOON,LAGOON 380 S3,2019,7,Occasion,Salerno,Italie,11.55,6.53,8,,,170000.0,HT,14719.0,https://www.bandofboats.com/en/boats-for-sale/156528,2026-12-17,voilier
+135351,EXCESS,EXCESS 11,2023,3,Occasion,,Croatie,11.42,6.59,10,,,269000.0,HT,23555.0,https://www.bandofboats.com/en/boats-for-sale/135351,2026-12-17,voilier
+127794,MOODY,MOODY 38 CC,1993,33,Occasion,Cicladi,Grèce,11.4,3.85,7,,,60000.0,TTC,5263.0,https://www.bandofboats.com/en/boats-for-sale/127794,2026-12-17,voilier
+202930,LM,LM 32,1982,44,Occasion,Masnou,Espagne,9.75,3.25,2,,,29500.0,TTC,3026.0,https://www.bandofboats.com/en/boats-for-sale/202930,2026-12-17,voilier
+202942,BENNASAR,LLAUT,1967,59,Occasion,Cadaqués,Espagne,6.9,2.25,4,,,30000.0,TTC,4348.0,https://www.bandofboats.com/en/boats-for-sale/202942,2026-12-17,voilier
+202815,BENETEAU,BENETEAU FIRST 40.7,2000,26,Occasion,San Benedetto del Tronto,Italie,11.99,3.75,6,,,72000.0,TTC,6005.0,https://www.bandofboats.com/en/boats-for-sale/202815,2026-12-17,voilier
+202827,JEANNEAU,JEANNEAU SUN ODYSSEY 479,2017,9,Occasion,Port-Saint-Louis-du-Rhône,France,14.43,4.49,10,,,140000.0,HT,9702.0,https://www.bandofboats.com/en/boats-for-sale/202827,2026-12-17,voilier
+202514,BROADBLUE,RAPIER 400,2016,10,Occasion,Tahiti,Polynésie française,11.99,6.7,5,,,165000.0,HT,13761.0,https://www.bandofboats.com/en/boats-for-sale/202514,2026-12-17,voilier
+202500,DUFOUR,DUFOUR 460,2018,8,Occasion,Port-Saint-Louis-du-Rhône,France,14.15,4.5,10,,,140000.0,HT,9894.0,https://www.bandofboats.com/en/boats-for-sale/202500,2026-12-17,voilier
+202394,HANSE YACHTS,HANSE 400 E,2006,20,Occasion,La Spezia,Italie,12.1,4.04,8,,,85000.0,TTC,7025.0,https://www.bandofboats.com/en/boats-for-sale/202394,2026-12-17,voilier
+202270,COMAR,COMAR COMET 460,1986,40,Occasion,Falconara Marittima,Italie,13.7,3.78,6,,,62000.0,TTC,4526.0,https://www.bandofboats.com/en/boats-for-sale/202270,2026-12-17,voilier
+202108,LEROUGE,VIK 135,2020,6,Occasion,Arzal,France,13.7,7.6,4,,,390000.0,TTC,28467.0,https://www.bandofboats.com/en/boats-for-sale/202108,2026-12-17,voilier
+200094,SUNREEF YACHTS,SUNREEF 60,2024,2,Occasion,Marmaris,Turquie,18.43,10.2,10,,,3850000.0,HT,208899.0,https://www.bandofboats.com/en/boats-for-sale/200094,2026-12-17,voilier
+200375,DUFOUR,DUFOUR 41,2027,0,Neuf,Athens,Grèce,12.75,4.3,6,,,180795.0,HT,14180.0,https://www.bandofboats.com/en/boats-for-sale/200375,2026-12-17,voilier
+201097,ELAN,ELAN IMPRESSION 45,2018,8,Occasion,Split,Croatie,13.85,4.18,10,,,119000.0,HT,8592.0,https://www.bandofboats.com/en/boats-for-sale/201097,2026-12-17,voilier
+201092,NAUTOR SWAN,SWAN 68,1992,34,Occasion,Gaeta,Italie,21.13,5.42,,,,515000.0,TTC,24373.0,https://www.bandofboats.com/en/boats-for-sale/201092,2026-12-17,voilier
+200883,FOUNTAINE PAJOT,TOBAGO 35,1998,28,Occasion,La Rochelle,France,10.67,5.95,,,,116500.0,TTC,10918.0,https://www.bandofboats.com/en/boats-for-sale/200883,2026-12-17,voilier
+200882,JEANNEAU,ATTALIA 32,1986,40,Occasion,Gruissan,France,9.7,3.16,,,,22000.0,TTC,2268.0,https://www.bandofboats.com/en/boats-for-sale/200882,2026-12-17,voilier
+200881,BENETEAU,BENETEAU OCEANIS 350,1987,39,Occasion,San Javier,Espagne,10.3,3.43,,,,25000.0,TTC,2427.0,https://www.bandofboats.com/en/boats-for-sale/200881,2026-12-17,voilier
+200767,BENETEAU,BENETEAU OCEANIS 37,2008,18,Occasion,Dunkerque,France,11.48,3.92,4,,,70000.0,TTC,6098.0,https://www.bandofboats.com/en/boats-for-sale/200767,2026-12-17,voilier
+200711,JEANNEAU,FANTASIA 27,1983,43,Occasion,Frossay,France,8.3,2.88,,,,13000.0,TTC,1566.0,https://www.bandofboats.com/en/boats-for-sale/200711,2026-12-17,voilier
+200494,ELAN,ELAN 210,2012,14,Occasion,Ancona,Italie,6.34,2.5,1,,,20000.0,TTC,3155.0,https://www.bandofboats.com/en/boats-for-sale/200494,2026-12-17,voilier
+200438,HALLBERG RASSY,HALLBERG RASSY 57,2023,3,Occasion,Bruinisse,Pays-Bas,18.44,5.15,,,,2375000.0,HT,128796.0,https://www.bandofboats.com/en/boats-for-sale/200438,2026-12-17,voilier
+200391,DUFOUR,DUFOUR 455 GRAND LARGE,2007,19,Occasion,Oropesa del Mar/Orpesa,Espagne,13.76,4.3,,,,145000.0,TTC,10538.0,https://www.bandofboats.com/en/boats-for-sale/200391,2026-12-17,voilier
+200383,BENETEAU,BENETEAU OCEANIS 51.1,2018,8,Occasion,Olbia,Italie,15.94,4.8,12,,,228000.0,HT,14304.0,https://www.bandofboats.com/en/boats-for-sale/200383,2026-12-17,voilier
+200324,LAGOON,LAGOON 620,2020,6,Occasion,Alimos,Grèce,18.9,10.0,,,,1680000.0,HT,88889.0,https://www.bandofboats.com/en/boats-for-sale/200324,2026-12-17,voilier
+199186,STARKEL,MATCH 33,1999,27,Occasion,Pisa,Italie,9.99,3.4,,,,35900.0,TTC,3594.0,https://www.bandofboats.com/en/boats-for-sale/199186,2026-12-17,voilier
+192310,DUFOUR,DUFOUR 310 GRAND LARGE,2022,4,Occasion,Grimaud,France,9.67,3.31,,,,105000.0,TTC,10858.0,https://www.bandofboats.com/en/boats-for-sale/192310,2026-12-17,voilier
+199561,CUSTOM,L'ESPRIT D'EQUIPE,1981,45,Occasion,Frossay,France,17.6,4.85,10,,,210000.0,TTC,11932.0,https://www.bandofboats.com/en/boats-for-sale/199561,2026-12-17,voilier
+199203,JEANNEAU,JEANNEAU SUN ODYSSEY 26,2000,26,Occasion,Barcelona,Espagne,7.59,2.95,,,,26400.0,TTC,3478.0,https://www.bandofboats.com/en/boats-for-sale/199203,2026-12-17,voilier
+199518,BENETEAU,BENETEAU OCEANIS 323 CLIPPER,2004,22,Occasion,Sète,France,10.0,3.26,4,,,46900.0,TTC,4690.0,https://www.bandofboats.com/en/boats-for-sale/199518,2026-12-17,voilier
+199513,KIRIE,KIRIE FEELING 1090,1988,38,Occasion,Le Marin,Martinique,11.1,3.6,,,,44000.0,TTC,3964.0,https://www.bandofboats.com/en/boats-for-sale/199513,2026-12-17,voilier
+199475,CONTEST YACHTS,CONTEST 31 HTAC,1979,47,Occasion,,Pays-Bas,9.3,3.15,,,,6000.0,TTC,645.0,https://www.bandofboats.com/en/boats-for-sale/199475,2026-12-17,voilier
+199309,DUFOUR,DUFOUR 360 GRAND LARGE,2019,7,Occasion,Pomer,Croatie,10.3,3.54,4,,,99000.0,HT,9612.0,https://www.bandofboats.com/en/boats-for-sale/199309,2026-12-17,voilier
+199140,WAUQUIEZ,WAUQUIEZ CENTURION 42,1990,36,Occasion,Cherbourg-en-Cotentin,France,12.86,4.06,8,,,60000.0,TTC,4666.0,https://www.bandofboats.com/en/boats-for-sale/199140,2026-12-17,voilier
+199126,BENETEAU,BENETEAU OCEANIS 37,2009,17,Occasion,Alimos,Grèce,11.48,3.92,1,,,75000.0,HT,6533.0,https://www.bandofboats.com/en/boats-for-sale/199126,2026-12-17,voilier
+199049,BENETEAU,BENETEAU OCEANIS 311 CLIPPER,2000,26,Occasion,La Rochelle,France,9.5,3.23,,,,38000.0,TTC,4000.0,https://www.bandofboats.com/en/boats-for-sale/199049,2026-12-17,voilier
+198374,POGO,POGO 10.50,2009,17,Occasion,Arzal,France,10.5,3.9,3,,,164900.0,TTC,15705.0,https://www.bandofboats.com/en/boats-for-sale/198374,2026-12-17,voilier
+198373,JEANNEAU,JEANNEAU SUN FAST 40 PERFORMANCE,2000,26,Occasion,La Spezia,Italie,12.2,3.95,8,,,60000.0,TTC,4918.0,https://www.bandofboats.com/en/boats-for-sale/198373,2026-12-17,voilier
+198229,BENETEAU,BENETEAU OCEANIS 311 CLIPPER,2003,23,Occasion,Anzio,Italie,9.85,3.23,,,,45000.0,TTC,4569.0,https://www.bandofboats.com/en/boats-for-sale/198229,2026-12-17,voilier
+198164,DUFOUR,DUFOUR 382 GRAND LARGE,2017,9,Occasion,Trogir,Croatie,11.25,3.85,8,,,80000.0,HT,7111.0,https://www.bandofboats.com/en/boats-for-sale/198164,2026-12-17,voilier
+198096,RPD,NELSON 46,1989,37,Occasion,Trieste,Italie,13.85,3.85,6,,,39000.0,TTC,2816.0,https://www.bandofboats.com/en/boats-for-sale/198096,2026-12-17,voilier
+197918,NEPTUNE,NEPTUNE 94,1980,46,Occasion,Gruissan,France,9.4,3.3,6,,,22000.0,TTC,2340.0,https://www.bandofboats.com/en/boats-for-sale/197918,2026-12-17,voilier
+198010,JEANNEAU,JEANNEAU SUN ODYSSEY 32,2008,18,Occasion,Lorient,France,9.6,3.3,6,,,49900.0,TTC,5198.0,https://www.bandofboats.com/en/boats-for-sale/198010,2026-12-17,voilier
+197608,DUFOUR,DUFOUR 385 GRAND LARGE,2005,21,Occasion,Vigo,Espagne,11.37,3.93,6,,,78000.0,HT,6860.0,https://www.bandofboats.com/en/boats-for-sale/197608,2026-12-17,voilier
+192155,DUJARDIN,FLORÉAL 38,1986,40,Occasion,Minihic-sur-Rance,France,12.3,4.04,,,,74000.0,TTC,6016.0,https://www.bandofboats.com/en/boats-for-sale/192155,2026-12-17,voilier
+197157,ZUANELLI,ZUANELLI 40,1989,37,Occasion,Crac'h,France,12.3,3.99,,,,69000.0,TTC,5610.0,https://www.bandofboats.com/en/boats-for-sale/197157,2026-12-17,voilier
+197062,LAGOON,LAGOON 380 SÉRIE 2,2008,18,Occasion,Western Greece,Grèce,12.1,6.6,8,,,170000.0,HT,14050.0,https://www.bandofboats.com/en/boats-for-sale/197062,2026-12-17,voilier
+196922,VAN DE STADT,VAN DE STADT 34,1963,63,Occasion,,Pays-Bas,10.2,2.95,,,,5000.0,TTC,490.0,https://www.bandofboats.com/en/boats-for-sale/196922,2026-12-17,voilier
+196703,BENETEAU,BENETEAU OCEANIS 323 CLIPPER,2005,21,Occasion,Loctudy,France,10.01,3.27,6,,,53500.0,TTC,5345.0,https://www.bandofboats.com/en/boats-for-sale/196703,2026-12-17,voilier
+196695,LAGOON,LAGOON 42,2021,5,Occasion,HKI,Finlande,12.8,7.7,,,,520000.0,HT,40625.0,https://www.bandofboats.com/en/boats-for-sale/196695,2026-12-17,voilier
+196608,LAGOON,LAGOON 39,2017,9,Occasion,Pisticci,Italie,11.74,6.79,,,,215000.0,HT,18313.0,https://www.bandofboats.com/en/boats-for-sale/196608,2026-12-17,voilier
+196484,BALI CATAMARANS,BALI 4.0,2017,9,Occasion,Cogolin,France,12.0,6.7,10,,,312500.0,HT,26042.0,https://www.bandofboats.com/en/boats-for-sale/196484,2026-12-17,voilier
+196288,TRINTELLA,TRINTELLA IV,1974,52,Occasion,Sanxenxo,Espagne,12.2,3.5,6,,,85000.0,TTC,6967.0,https://www.bandofboats.com/en/boats-for-sale/196288,2026-12-17,voilier
+196380,ALUBAT,ALUBAT OVNI 435,2002,24,Occasion,Saint-Malo,France,13.37,4.22,,,,190000.0,TTC,14211.0,https://www.bandofboats.com/en/boats-for-sale/196380,2026-12-17,voilier
+195917,JEANNEAU,JEANNEAU SUN ODYSSEY 39I,2009,17,Occasion,Western Greece,Grèce,11.86,3.88,,,,77000.0,HT,6492.0,https://www.bandofboats.com/en/boats-for-sale/195917,2026-12-17,voilier
+195322,CUSTOM,WOODEN BOAT GULET,2023,3,Occasion,Göcek,Turquie,22.0,6.5,6,,,1100000.0,HT,50000.0,https://www.bandofboats.com/en/boats-for-sale/195322,2026-12-17,voilier
+194989,JEANNEAU,JEANNEAU SUN ODYSSEY 349 LIFTING KEEL,2017,9,Occasion,La Rochelle,France,9.97,3.44,6,,,120000.0,TTC,12036.0,https://www.bandofboats.com/en/boats-for-sale/194989,2026-12-17,voilier
+192837,JEANNEAU,JEANNEAU JOD 24,1995,31,Occasion,Vigo,Espagne,7.5,2.47,,,,15000.0,TTC,2000.0,https://www.bandofboats.com/en/boats-for-sale/192837,2026-12-17,voilier
+194649,BENETEAU,BENETEAU OCEANIS 343 CLIPPER,2006,20,Occasion,Dubrovnik,Croatie,10.82,3.48,6,,,54900.0,TTC,5074.0,https://www.bandofboats.com/en/boats-for-sale/194649,2026-12-17,voilier
+194422,JEANNEAU,JEANNEAU SUN ODYSSEY 39 DS,2007,19,Occasion,South Aegean,Grèce,11.81,3.84,4,,,99000.0,TTC,8383.0,https://www.bandofboats.com/en/boats-for-sale/194422,2026-12-17,voilier
+194349,BENETEAU,BENETEAU 50,2003,23,Occasion,Vigo,Espagne,15.48,4.48,6,,,135000.0,TTC,8721.0,https://www.bandofboats.com/en/boats-for-sale/194349,2026-12-17,voilier
+194317,INTERYACHT,VAGABOND 41,1977,49,Occasion,,Grèce,12.67,4.34,8,,,34000.0,TTC,2684.0,https://www.bandofboats.com/en/boats-for-sale/194317,2026-12-17,voilier
+193967,BENETEAU,BENETEAU OCEANIS 40,2010,16,Occasion,Athens,Grèce,12.17,3.96,6,,,92000.0,HT,7560.0,https://www.bandofboats.com/en/boats-for-sale/193967,2026-12-17,voilier
+193623,BENETEAU,BENETEAU OCEANIS 50,2007,19,Occasion,Gruissan,France,15.11,4.45,,,,155000.0,TTC,10258.0,https://www.bandofboats.com/en/boats-for-sale/193623,2026-12-17,voilier
+193519,RM YACHTS,RM 1070,2018,8,Occasion,Port-Saint-Louis-du-Rhône,France,10.7,4.0,6,,,220000.0,TTC,20561.0,https://www.bandofboats.com/en/boats-for-sale/193519,2026-12-17,voilier
+193416,COMAR,COMAR COMET 50,2000,26,Occasion,Catania,Italie,14.35,4.35,6,,,99000.0,TTC,6899.0,https://www.bandofboats.com/en/boats-for-sale/193416,2026-12-17,voilier
+193048,CATATHAI,CATATHAI 44,2013,13,Occasion,Phuket,Thaïlande,11.98,7.0,6,,,260000.0,HT,21703.0,https://www.bandofboats.com/en/boats-for-sale/193048,2026-12-17,voilier
+193228,WAUQUIEZ,PRETORIEN,1981,45,Occasion,Saint-Malo,France,11.5,3.67,,,,39900.0,TTC,3470.0,https://www.bandofboats.com/en/boats-for-sale/193228,2026-12-17,voilier
+192708,JEANNEAU,JEANNEAU SUN ODYSSEY 47 CC,1995,31,Occasion,Gruissan,France,14.4,4.45,,,,95000.0,TTC,6597.0,https://www.bandofboats.com/en/boats-for-sale/192708,2026-12-17,voilier
+192322,JEANNEAU,JEANNEAU SUN ODYSSEY 449,2018,8,Occasion,Náoussa,Grèce,13.76,4.24,,,,135000.0,TTC,9811.0,https://www.bandofboats.com/en/boats-for-sale/192322,2026-12-17,voilier
+192030,ALUBAT,ALUBAT OVNI 385 DI,1998,28,Occasion,La Rochelle,France,12.4,3.85,6,,,139000.0,TTC,11210.0,https://www.bandofboats.com/en/boats-for-sale/192030,2026-12-17,voilier
+191981,FOUNTAINE PAJOT,ALEGRIA 67,2019,7,Occasion,Alimos,Grèce,20.43,9.75,8,,,2350000.0,HT,115027.0,https://www.bandofboats.com/en/boats-for-sale/191981,2026-12-17,voilier
+191595,NEEL,NEEL 51,2018,8,Occasion,Rhodes,Grèce,15.5,8.9,10,,,450000.0,HT,29032.0,https://www.bandofboats.com/en/boats-for-sale/191595,2026-12-17,voilier
+191472,LAURINKOSTER,LAURINKOSTER 28,1967,59,Occasion,Oropesa del Mar/Orpesa,Espagne,8.34,2.5,,,,10500.0,TTC,1259.0,https://www.bandofboats.com/en/boats-for-sale/191472,2026-12-17,voilier
+191225,BENETEAU,BENETEAU OCEANIS 50,2010,16,Occasion,Nydri,Grèce,15.48,4.48,9,,,119000.0,HT,7687.0,https://www.bandofboats.com/en/boats-for-sale/191225,2026-12-17,voilier
+191301,BAVARIA,BAVARIA 33 CRUISER,2013,13,Occasion,Biograd na Moru,Croatie,10.06,3.42,,,,47000.0,HT,4672.0,https://www.bandofboats.com/en/boats-for-sale/191301,2026-12-17,voilier
+190596,KIRIE,KIRIE FEELING 39,2003,23,Occasion,Palma  de Mallorca,Espagne,11.7,4.02,3,,,79000.0,TTC,6752.0,https://www.bandofboats.com/en/boats-for-sale/190596,2026-12-17,voilier
+190506,JEANNEAU,JEANNEAU JOD 35,1992,34,Occasion,Gijón,Espagne,10.6,3.5,6,,,29900.0,TTC,2821.0,https://www.bandofboats.com/en/boats-for-sale/190506,2026-12-17,voilier
+190155,KIRIE,KIRIE FIFTY 33,1976,50,Occasion,Gruissan,France,10.0,3.4,4,,,33000.0,TTC,3300.0,https://www.bandofboats.com/en/boats-for-sale/190155,2026-12-17,voilier
+183634,BENETEAU,BENETEAU FIRST 50,2007,19,Occasion,Cartagena,Espagne,14.99,4.37,5,,,235000.0,TTC,15677.0,https://www.bandofboats.com/en/boats-for-sale/183634,2026-12-17,voilier
+177934,X-YACHTS,X-119,1991,35,Occasion,Canary Islands,Espagne,11.98,3.28,,,,55000.0,TTC,4591.0,https://www.bandofboats.com/en/boats-for-sale/177934,2026-12-17,voilier
+184682,SUNBEAM YACHTS,SUNBEAM 32.1,2022,4,Occasion,P,Allemagne,9.98,2.98,4,,,268500.0,TTC,26904.0,https://www.bandofboats.com/en/boats-for-sale/184682,2026-12-17,voilier
+181737,MASCOT BOATS,MASCOT 33,1988,38,Occasion,Barcelona,Espagne,8.96,2.96,,,,47000.0,TTC,5246.0,https://www.bandofboats.com/en/boats-for-sale/181737,2026-12-17,voilier
+187485,HALLBERG RASSY,HALLBERG RASSY 312 MK I,1984,42,Occasion,Camaret-sur-Mer,France,9.42,3.08,4,,,39900.0,TTC,4236.0,https://www.bandofboats.com/en/boats-for-sale/187485,2026-12-17,voilier
+187402,DUFOUR,DUFOUR 425,2008,18,Occasion,Marseille,France,12.6,4.16,8,,,109000.0,TTC,8651.0,https://www.bandofboats.com/en/boats-for-sale/187402,2026-12-17,voilier
+186533,NAUTICART,NAUTICART RUOCCO GOZZO LIGURE,2000,26,Occasion,Taggia,Italie,4.65,1.9,,,,6490.0,TTC,1396.0,https://www.bandofboats.com/en/boats-for-sale/186533,2026-12-17,voilier
+186333,HANSE YACHTS,HANSE 455,2018,8,Occasion,Murter,Croatie,13.95,4.38,10,,,133000.0,HT,9534.0,https://www.bandofboats.com/en/boats-for-sale/186333,2026-12-17,voilier
+185926,BAVARIA,BAVARIA 50 CRUISER,2006,20,Occasion,La Línea de la Concepción,Espagne,14.98,4.49,,,,110000.0,TTC,7343.0,https://www.bandofboats.com/en/boats-for-sale/185926,2026-12-17,voilier
+185355,BENETEAU,BENETEAU FIRST 45F5,1991,35,Occasion,Attica,Grèce,14.2,4.25,,,,45000.0,HT,3169.0,https://www.bandofboats.com/en/boats-for-sale/185355,2026-12-17,voilier
+181884,JEANNEAU,JEANNEAU VOYAGE 12.50,1989,37,Occasion,Le Marin,Martinique,12.5,4.05,,,,45000.0,TTC,3600.0,https://www.bandofboats.com/en/boats-for-sale/181884,2026-12-17,voilier
+183711,DUFOUR,DUFOUR 2800,1980,46,Occasion,Mesquer,France,8.25,2.93,4,,,7100.0,TTC,861.0,https://www.bandofboats.com/en/boats-for-sale/183711,2026-12-17,voilier
+183569,DUFOUR,DUFOUR GIB SEA 126 MASTER,1986,40,Occasion,Comacchio,Italie,13.04,4.1,8,,,59000.0,TTC,4525.0,https://www.bandofboats.com/en/boats-for-sale/183569,2026-12-17,voilier
+183383,KIRIE,KIRIE FIFTY 33,1982,44,Occasion,Bandol,France,9.8,3.27,3,,,29000.0,TTC,2959.0,https://www.bandofboats.com/en/boats-for-sale/183383,2026-12-17,voilier
+182951,HANSE YACHTS,HANSE 415,2012,14,Occasion,Gruissan,France,12.4,4.17,,,,109500.0,TTC,8831.0,https://www.bandofboats.com/en/boats-for-sale/182951,2026-12-17,voilier
+180637,CHEOY LEE,CHEOY LEE 42 KETCH,1976,50,Occasion,Borriana/Burriana,Espagne,12.85,3.65,4,,,78000.0,TTC,6070.0,https://www.bandofboats.com/en/boats-for-sale/180637,2026-12-17,voilier
+180300,JEANNEAU,JEANNEAU SUN ODYSSEY 440,2023,3,Occasion,Split,Croatie,13.0,4.29,8,,,199500.0,HT,15346.0,https://www.bandofboats.com/en/boats-for-sale/180300,2026-12-17,voilier
+180020,BENETEAU,BENETEAU OCEANIS 473 CLIPPER,2002,24,Occasion,Ravenna,Italie,14.3,4.31,,,,100000.0,TTC,6993.0,https://www.bandofboats.com/en/boats-for-sale/180020,2026-12-17,voilier
+177243,SOUTHERN OCEAN SHIPYARD,CONTENTION 33,1976,50,Occasion,La Spezia,Italie,9.98,3.16,,,,13000.0,TTC,1303.0,https://www.bandofboats.com/en/boats-for-sale/177243,2026-12-17,voilier
+173834,JEANNEAU,JEANNEAU SUN ODYSSEY 50 DS,2011,15,Occasion,Civitavecchia,Italie,14.72,4.51,,,,179000.0,TTC,12160.0,https://www.bandofboats.com/en/boats-for-sale/173834,2026-12-17,voilier
+173053,JEANNEAU,ATTALIA 32,1988,38,Occasion,Fiumicino,Italie,9.7,3.18,,,,21000.0,TTC,2165.0,https://www.bandofboats.com/en/boats-for-sale/173053,2026-12-17,voilier
+172876,BALI CATAMARANS,BALI 4.2,2024,2,Occasion,Marseille,France,12.45,7.07,3,,,500000.0,HT,40161.0,https://www.bandofboats.com/en/boats-for-sale/172876,2026-12-17,voilier
+169556,JEANNEAU,JEANNEAU SUN ODYSSEY 43,2003,23,Occasion,Naples,Italie,13.21,4.19,,,,78000.0,TTC,5905.0,https://www.bandofboats.com/en/boats-for-sale/169556,2026-12-17,voilier
+169548,CUSTOM,VAGABOND 53,1984,42,Occasion,Naples,Italie,16.21,4.9,9,,,80000.0,TTC,4935.0,https://www.bandofboats.com/en/boats-for-sale/169548,2026-12-17,voilier
+169406,KUFNER,KUFNER 50,2020,6,Occasion,Seget Donji,Croatie,15.08,4.74,10,,,180000.0,HT,11936.0,https://www.bandofboats.com/en/boats-for-sale/169406,2026-12-17,voilier
+168333,RM YACHTS,RM 970,2017,9,Occasion,Monte Argentario,Italie,10.5,3.7,,,,165000.0,TTC,15714.0,https://www.bandofboats.com/en/boats-for-sale/168333,2026-12-17,voilier
+166862,JEANNEAU,SUN LEGENDE 41,1987,39,Occasion,Peloponnese,Grèce,12.35,3.94,6,,,48000.0,TTC,3887.0,https://www.bandofboats.com/en/boats-for-sale/166862,2026-12-17,voilier
+162916,NAUDAR,NAUDAR 40,1988,38,Occasion,Porto,Portugal,11.04,3.81,,,,62500.0,TTC,5661.0,https://www.bandofboats.com/en/boats-for-sale/162916,2026-12-17,voilier
+161638,ALPA,ALPA 42 KETCH,1976,50,Occasion,La Spezia,Italie,12.4,3.5,8,,,38000.0,TTC,3065.0,https://www.bandofboats.com/en/boats-for-sale/161638,2026-12-17,voilier
+159376,COSTRUZIONI NAVALI ROMANE,ORCA 43,1980,46,Occasion,Fiumicino,Italie,13.3,3.95,,,,49000.0,TTC,3684.0,https://www.bandofboats.com/en/boats-for-sale/159376,2026-12-17,voilier
+156604,BENETEAU,BENETEAU OCEANIS 51.1,2019,7,Occasion,Salerno,Italie,15.94,4.8,,,,290000.0,HT,18193.0,https://www.bandofboats.com/en/boats-for-sale/156604,2026-12-17,voilier
+155841,SHINE,SHINE 30,2024,2,Neuf,Meaux,France,9.5,3.05,8,,,54500.0,HT,5737.0,https://www.bandofboats.com/en/boats-for-sale/155841,2026-12-17,voilier
+149257,BENETEAU,BENETEAU OCEANIS 373 CLIPPER,2005,21,Occasion,Castelldefels,Espagne,11.0,3.72,,,,75000.0,TTC,6818.0,https://www.bandofboats.com/en/boats-for-sale/149257,2026-12-17,voilier
+144578,BENETEAU,BENETEAU OCEANIS 40.1,2021,5,Occasion,Split,Croatie,11.98,4.2,6,,,175000.0,HT,14608.0,https://www.bandofboats.com/en/boats-for-sale/144578,2026-12-17,voilier
+140169,CUSTOM,SLOOP CN MAG GILLES VATON,1985,41,Occasion,Fiumicino,Italie,20.3,5.58,,,,260000.0,TTC,12808.0,https://www.bandofboats.com/en/boats-for-sale/140169,2026-12-17,voilier
+138167,BENETEAU,BENETEAU FIRST 38,1984,42,Occasion,Le Marin,Martinique,12.25,3.9,,,,29900.0,TTC,2441.0,https://www.bandofboats.com/en/boats-for-sale/138167,2026-12-17,voilier
+203032,BAVARIA,BAVARIA 50 CRUISER,2013,13,Occasion,Murter,Croatie,15.57,4.67,11,,,129000.0,HT,8285.0,https://www.bandofboats.com/en/boats-for-sale/203032,2026-12-17,voilier
+202946,JEANNEAU,JEANNEAU SUN ODYSSEY 519,2018,8,Occasion,Port-Saint-Louis-du-Rhône,France,15.75,4.69,12,,,160000.0,HT,10159.0,https://www.bandofboats.com/en/boats-for-sale/202946,2026-12-17,voilier
+202934,LATITUDE 46,TOFINOU 9.7,2022,4,Occasion,La Rochelle,France,9.82,2.99,4,,,312103.0,TTC,31782.0,https://www.bandofboats.com/en/boats-for-sale/202934,2026-12-17,voilier
+202937,BAVARIA,BAVARIA 36 CRUISER,2004,22,Occasion,Valencia,Espagne,11.4,3.6,6,,,60000.0,TTC,5263.0,https://www.bandofboats.com/en/boats-for-sale/202937,2026-12-17,voilier
+202943,NAUTITECH,NAUTITECH 40 OPEN,2020,6,Occasion,Le Marin,Martinique,11.98,6.91,6,,,330000.0,HT,27546.0,https://www.bandofboats.com/en/boats-for-sale/202943,2026-12-17,voilier
+200841,GRAND SOLEIL,GRAND SOLEIL 37,2002,24,Occasion,Hyères,France,11.6,3.78,,,,110000.0,TTC,9483.0,https://www.bandofboats.com/en/boats-for-sale/200841,2026-12-17,voilier
+202822,DUFOUR,DUFOUR 520,2019,7,Occasion,Port-Saint-Louis-du-Rhône,France,14.75,4.18,12,,,180000.0,HT,12203.0,https://www.bandofboats.com/en/boats-for-sale/202822,2026-12-17,voilier
+202785,NAUTITECH,NAUTITECH 40,2022,4,Occasion,Vibo Valentia,Italie,11.98,6.91,,,,399000.0,HT,33306.0,https://www.bandofboats.com/en/boats-for-sale/202785,2026-12-17,voilier
+202743,JEANNEAU,SUN DANCE 36,1990,36,Occasion,Nieuport,Belgique,11.0,3.81,7,,,49000.0,TTC,4455.0,https://www.bandofboats.com/en/boats-for-sale/202743,2026-12-17,voilier
+202709,MOODY,MOODY 33 ECLIPSE MK II,1992,34,Occasion,La Coruña,Espagne,9.91,3.4,2,,,45000.0,TTC,4541.0,https://www.bandofboats.com/en/boats-for-sale/202709,2026-12-17,voilier
+201230,HANSE YACHTS,HANSE 455,2017,9,Occasion,Marseille,France,13.95,4.38,,,,179000.0,TTC,12832.0,https://www.bandofboats.com/en/boats-for-sale/201230,2026-12-17,voilier
+202701,LAGOON,LAGOON 42,2023,3,Occasion,Athens,Grèce,13.22,7.7,,,,450000.0,HT,34039.0,https://www.bandofboats.com/en/boats-for-sale/202701,2026-12-17,voilier
+202566,LAGOON,LAGOON 42,2017,9,Occasion,Le Grau-du-Roi,France,13.34,7.7,,,,399000.0,TTC,29910.0,https://www.bandofboats.com/en/boats-for-sale/202566,2026-12-17,voilier
+202502,DUFOUR,DUFOUR GIB SEA 51,2003,23,Occasion,Marsala,Italie,15.8,4.68,10,,,159000.0,TTC,10063.0,https://www.bandofboats.com/en/boats-for-sale/202502,2026-12-17,voilier
+202573,BENETEAU,BENETEAU OCEANIS 37,2008,18,Occasion,Brest,France,11.48,3.92,8,,,97500.0,TTC,8493.0,https://www.bandofboats.com/en/boats-for-sale/202573,2026-12-17,voilier
+202568,JEANNEAU,SUN LEGENDE 41,1987,39,Occasion,Le Marin,Martinique,12.5,3.94,,,,59000.0,TTC,4720.0,https://www.bandofboats.com/en/boats-for-sale/202568,2026-12-17,voilier
+202503,HUNTER,HUNTER 42 PASSAGE,1990,36,Occasion,Le Marin,Martinique,12.95,4.27,,,,55000.0,HT,4247.0,https://www.bandofboats.com/en/boats-for-sale/202503,2026-12-17,voilier
+202495,FOUNTAINE PAJOT,ATHENA 38,2006,20,Occasion,Grau de Castelló,Espagne,11.6,6.3,,,,149000.0,TTC,12845.0,https://www.bandofboats.com/en/boats-for-sale/202495,2026-12-17,voilier
+202241,JEANNEAU,SELECTION 37,1988,38,Occasion,Martigues,France,10.9,3.29,7,,,19000.0,TTC,1743.0,https://www.bandofboats.com/en/boats-for-sale/202241,2026-12-17,voilier
+202132,BAVARIA,BAVARIA 32,2003,23,Occasion,La Rochelle,France,10.3,3.35,,,,40000.0,TTC,3883.0,https://www.bandofboats.com/en/boats-for-sale/202132,2026-12-17,voilier
+202131,BENETEAU,BENETEAU OCEANIS 38,2016,10,Occasion,Trogir,Croatie,11.5,3.99,8,,,79000.0,HT,6870.0,https://www.bandofboats.com/en/boats-for-sale/202131,2026-12-17,voilier
+202126,LATITUDE 46,TOFINOU 7,1989,37,Occasion,Cherbourg-en-Cotentin,France,7.0,2.25,,,,25500.0,TTC,3643.0,https://www.bandofboats.com/en/boats-for-sale/202126,2026-12-17,voilier
+201687,HUSTLER,HUSTLER 32,1999,27,Occasion,Lymington,Royaume-Uni,9.85,3.43,5,,,8966.0,TTC,910.0,https://www.bandofboats.com/en/boats-for-sale/201687,2026-12-17,voilier
+201503,BAVARIA,BAVARIA VISION 44,2007,19,Occasion,Tallinn,Estonie,13.7,4.39,6,,,139900.0,TTC,10212.0,https://www.bandofboats.com/en/boats-for-sale/201503,2026-12-17,voilier
+201248,PONCIN YACHTS,DIVA 38,2003,23,Occasion,Masnou,Espagne,11.6,3.58,4,,,66000.0,TTC,5690.0,https://www.bandofboats.com/en/boats-for-sale/201248,2026-12-17,voilier
+201093,BENETEAU,BENETEAU FIRST 50,2011,15,Occasion,Valencia,Espagne,14.99,4.41,,,,190000.0,HT,12675.0,https://www.bandofboats.com/en/boats-for-sale/201093,2026-12-17,voilier
+201189,ARCHAMBAULT,SURPRISE,1992,34,Occasion,Messery,France,7.0,2.48,2,,,17000.0,TTC,2429.0,https://www.bandofboats.com/en/boats-for-sale/201189,2026-12-17,voilier
+196276,AMEL,SUPER MARAMU 2000,2002,24,Occasion,Marseille,France,16.0,4.6,7,,,199000.0,TTC,12438.0,https://www.bandofboats.com/en/boats-for-sale/196276,2026-12-17,voilier
+201171,LATITUDE 46,TOFINOU 7.9,2024,2,Neuf,Le Grau-du-Roi,France,7.95,2.27,1,,,135000.0,TTC,16981.0,https://www.bandofboats.com/en/boats-for-sale/201171,2026-12-17,voilier
+200741,BENETEAU,BENETEAU OCEANIS 343 CLIPPER,2005,21,Occasion,La Rochelle,France,10.66,3.48,6,,,56500.0,TTC,5300.0,https://www.bandofboats.com/en/boats-for-sale/200741,2026-12-17,voilier
+200690,ARCHAMBAULT,ARCHAMBAULT A 31,2011,15,Occasion,Larmor-Plage,France,9.55,3.23,6,,,70000.0,TTC,7330.0,https://www.bandofboats.com/en/boats-for-sale/200690,2026-12-17,voilier
+200559,BENETEAU,BENETEAU OCEANIS 40,2007,19,Occasion,Quiberon,France,12.15,3.96,6,,,99000.0,TTC,8148.0,https://www.bandofboats.com/en/boats-for-sale/200559,2026-12-17,voilier
+200555,BENETEAU,BENETEAU OCEANIS 311 CLIPPER,2002,24,Occasion,Alicante,Espagne,9.85,3.23,4,,,50000.0,TTC,5076.0,https://www.bandofboats.com/en/boats-for-sale/200555,2026-12-17,voilier
+200527,NAUTITECH,NAUTITECH 395,2000,26,Occasion,Arzal,France,11.89,6.4,10,,,198000.0,TTC,16653.0,https://www.bandofboats.com/en/boats-for-sale/200527,2026-12-17,voilier
+200442,JEANNEAU,JEANNEAU SUN ODYSSEY 45,2006,20,Occasion,Masnou,Espagne,13.72,4.37,6,,,149000.0,TTC,10860.0,https://www.bandofboats.com/en/boats-for-sale/200442,2026-12-17,voilier
+200428,DUFOUR,DUFOUR GIB SEA 312,1989,37,Occasion,Roche-Bernard,France,9.5,3.3,,,,23000.0,TTC,2421.0,https://www.bandofboats.com/en/boats-for-sale/200428,2026-12-17,voilier
+200037,FOUNTAINE PAJOT,LUCIA 40,2019,7,Occasion,Le marin,Martinique,11.73,6.63,8,,,216000.0,HT,18414.0,https://www.bandofboats.com/en/boats-for-sale/200037,2026-12-17,voilier
+199992,DUFOUR,DUFOUR GIB SEA 352,1990,36,Occasion,Trébeurden,France,10.05,3.48,,,,30000.0,TTC,2985.0,https://www.bandofboats.com/en/boats-for-sale/199992,2026-12-17,voilier
+199684,BENETEAU,BENETEAU OCEANIS 51.1,2022,4,Occasion,Kos,Grèce,15.94,4.8,8,,,399999.0,HT,25094.0,https://www.bandofboats.com/en/boats-for-sale/199684,2026-12-17,voilier
+199932,BALI CATAMARANS,BALI 4.6,2021,5,Occasion,Marseille,France,14.33,7.66,8,,,660000.0,TTC,46057.0,https://www.bandofboats.com/en/boats-for-sale/199932,2026-12-17,voilier
+199578,BREEHORN WOUDSEND,BREEHORN 44,2014,12,Occasion,Bruinisse,Pays-Bas,13.2,3.96,,,,395000.0,TTC,29924.0,https://www.bandofboats.com/en/boats-for-sale/199578,2026-12-17,voilier
+199499,DUFOUR,DUFOUR 3800,1983,43,Occasion,Cherbourg-en-Cotentin,France,9.35,3.25,4,,,29000.0,TTC,3102.0,https://www.bandofboats.com/en/boats-for-sale/199499,2026-12-17,voilier
+199471,DUFOUR,DUFOUR 385 GRAND LARGE,2006,20,Occasion,Roma,Italie,11.72,3.93,6,,,62000.0,HT,5290.0,https://www.bandofboats.com/en/boats-for-sale/199471,2026-12-17,voilier
+199036,DUFOUR,DUFOUR 382 GRAND LARGE,2016,10,Occasion,Syracuse,Italie,11.23,3.85,,,,125000.0,TTC,11131.0,https://www.bandofboats.com/en/boats-for-sale/199036,2026-12-17,voilier
+198871,X-YACHTS,X-50,2005,21,Occasion,Llucmajor,Espagne,15.24,4.28,,,,225000.0,TTC,14764.0,https://www.bandofboats.com/en/boats-for-sale/198871,2026-12-17,voilier
+198857,BENETEAU,BENETEAU OCEANIS 350,1988,38,Occasion,Trébeurden,France,10.5,3.45,,,,35000.0,TTC,3333.0,https://www.bandofboats.com/en/boats-for-sale/198857,2026-12-17,voilier
+198569,JEANNEAU,JEANNEAU SUN ODYSSEY 379,2012,14,Occasion,Saint-Malo,France,11.34,3.76,,,,108000.0,TTC,9524.0,https://www.bandofboats.com/en/boats-for-sale/198569,2026-12-17,voilier
+191597,PRESTIGE,PRESTIGE 36,2002,24,Occasion,Cogolin,France,11.6,3.84,4,370.0,Inboard,84500.0,TTC,7284.0,https://www.bandofboats.com/en/boats-for-sale/191597,2026-12-17,bateau a moteur
+202334,CRANCHI,CRANCHI MEDITERRANEE 47 HT,2007,19,Occasion,Ameglia,Italie,14.45,4.1,4,575.0,Inboard,145000.0,TTC,10035.0,https://www.bandofboats.com/en/boats-for-sale/202334,2026-12-17,bateau a moteur
+192020,QUICKSILVER,QUICKSILVER 700 WEEKEND,2008,18,Occasion,Ouistreham,France,7.65,2.74,4,150.0,Inboard,32900.0,TTC,4301.0,https://www.bandofboats.com/en/boats-for-sale/192020,2026-12-17,bateau a moteur
+202645,JEANNEAU,JEANNEAU CAP CAMARAT 6.5 WA SÉRIE 3,2025,1,Neuf,Agde,France,6.31,2.48,,,,66000.0,TTC,10460.0,https://www.bandofboats.com/en/boats-for-sale/202645,2026-12-17,bateau a moteur
+196372,PACIFIC CRAFT,PACIFIC CRAFT 550 OPEN,2006,20,Occasion,Saint-Quay-Portrieux,France,5.55,2.47,,,Outboard,10500.0,TTC,1892.0,https://www.bandofboats.com/en/boats-for-sale/196372,2026-12-17,bateau a moteur
+199993,SEALINE,SEALINE F34,2007,19,Occasion,Malaga,Espagne,11.29,3.31,,260.0,Inboard,115000.0,TTC,10186.0,https://www.bandofboats.com/en/boats-for-sale/199993,2026-12-17,bateau a moteur
+171872,JEANNEAU,JEANNEAU CAP CAMARAT 6.5 WA SÉRIE 3,2024,2,Occasion,Sète,France,6.86,2.48,,,,,,,https://www.bandofboats.com/en/boats-for-sale/171872,2026-12-17,bateau a moteur
+196596,SBPEM,SBPEM 600 EUROFISH,1998,28,Occasion,,France,6.04,2.4,,50.0,,5900.0,TTC,977.0,https://www.bandofboats.com/en/boats-for-sale/196596,2026-12-17,bateau a moteur
+199295,RIO,RIO 750 DAY CRUISER,2005,21,Occasion,Saint-Raphaël,France,7.46,2.55,,160.0,,25000.0,TTC,3351.0,https://www.bandofboats.com/en/boats-for-sale/199295,2026-12-17,bateau a moteur
+200530,CUSTOM,SHATAM 42,1981,45,Occasion,Castelló d'Empúries (Empuriabrava),Espagne,15.5,4.58,4,450.0,Inboard,36000.0,TTC,2323.0,https://www.bandofboats.com/en/boats-for-sale/200530,2026-12-17,bateau a moteur
+193587,JEANNEAU,JEANNEAU MERRY FISHER 695,2017,9,Occasion,Saint-Raphaël,France,6.95,2.55,4,150.0,Outboard,59400.0,TTC,8547.0,https://www.bandofboats.com/en/boats-for-sale/193587,2026-12-17,bateau a moteur
+202494,ZODIAC,ZODIAC ZODIAC NZO 760,2014,12,Occasion,Grimaud,France,7.6,3.04,,150.0,Outboard,37900.0,TTC,4987.0,https://www.bandofboats.com/en/boats-for-sale/202494,2026-12-17,bateau a moteur
+200620,JEANNEAU,JEANNEAU CAP CAMARAT 6.5 WA,2018,8,Occasion,La Forêt-Fouesnant,France,6.59,2.48,,,,36500.0,TTC,5539.0,https://www.bandofboats.com/en/boats-for-sale/200620,2026-12-17,bateau a moteur
+197012,SALPA,SALPA 30 SOLEIL,2023,3,Occasion,Aigues-Mortes,France,9.1,3.25,,,Outboard,134000.0,TTC,14725.0,https://www.bandofboats.com/en/boats-for-sale/197012,2026-12-17,bateau a moteur
+196817,LOMAC,LOMAC 660 IN,2005,21,Occasion,Saint-Raphaël,France,6.6,2.59,,,Outboard,16900.0,TTC,2561.0,https://www.bandofboats.com/en/boats-for-sale/196817,2026-12-17,bateau a moteur
+186407,JEANNEAU,JEANNEAU CAP CAMARAT 6.5 CC SÉRIE 3,2026,0,Neuf,Ouistreham,France,6.86,2.46,,,Outboard,63250.0,TTC,9220.0,https://www.bandofboats.com/en/boats-for-sale/186407,2026-12-17,bateau a moteur
+202857,MAR.CO,MAR.CO 32 EMOTION,2008,18,Occasion,Saint-Raphaël,France,9.6,3.3,,,,59000.0,TTC,6146.0,https://www.bandofboats.com/en/boats-for-sale/202857,2026-12-17,bateau a moteur
+201132,BENETEAU,BENETEAU GRAN TURISMO 34,2013,13,Occasion,Saint-Cyprien,France,10.0,3.38,4,200.0,Inboard,109000.0,TTC,10900.0,https://www.bandofboats.com/en/boats-for-sale/201132,2026-12-17,bateau a moteur
+200896,JEANNEAU,JEANNEAU MERRY FISHER 895 OFFSHORE,2020,6,Occasion,Antibes,France,8.9,2.99,6,200.0,,119000.0,TTC,13371.0,https://www.bandofboats.com/en/boats-for-sale/200896,2026-12-17,bateau a moteur
+200989,BENETEAU,BENETEAU ANTARES 9,2018,8,Occasion,Le Grau-du-Roi,France,9.12,2.99,6,175.0,Outboard,109900.0,TTC,12050.0,https://www.bandofboats.com/en/boats-for-sale/200989,2026-12-17,bateau a moteur
+199264,QUICKSILVER,QUICKSILVER ACTIV 555 OPEN,2013,13,Occasion,Leucate,France,5.55,2.24,,,,14900.0,TTC,2685.0,https://www.bandofboats.com/en/boats-for-sale/199264,2026-12-17,bateau a moteur
+196578,JEANNEAU,JEANNEAU CAP CAMARAT 6.5 WA SÉRIE 3,2023,3,Neuf,Arzon,France,6.31,2.48,,,,65900.0,TTC,10444.0,https://www.bandofboats.com/en/boats-for-sale/196578,2026-12-17,bateau a moteur
+191063,BENETEAU,BENETEAU ANTARES 7 OB,2022,4,Occasion,Saint-Raphaël,France,6.46,2.51,,,,72000.0,TTC,11146.0,https://www.bandofboats.com/en/boats-for-sale/191063,2026-12-17,bateau a moteur
+198379,JEANNEAU,JEANNEAU CAP CAMARAT 6.5 WA SÉRIE 3,2023,3,Neuf,Arzon,France,6.31,2.48,,,,54917.0,HT,8703.0,https://www.bandofboats.com/en/boats-for-sale/198379,2026-12-17,bateau a moteur
+194558,JEANNEAU,JEANNEAU CAP CAMARAT 6.5 WA SÉRIE 3,2022,4,Occasion,Arzon,France,6.31,2.51,,,,52000.0,TTC,8241.0,https://www.bandofboats.com/en/boats-for-sale/194558,2026-12-17,bateau a moteur
+171955,ARVOR,ARVOR 20 FISHERMAN,1997,29,Occasion,Trébeurden,France,6.1,2.4,,50.0,Inboard,4000.0,TTC,656.0,https://www.bandofboats.com/en/boats-for-sale/171955,2026-12-17,bateau a moteur
+183371,ARVOR,ARVOR 215,2007,19,Occasion,Pornichet,France,6.85,2.54,2,100.0,Inboard,14000.0,TTC,2044.0,https://www.bandofboats.com/en/boats-for-sale/183371,2026-12-17,bateau a moteur
+202639,RANIERI,RANIERI 17 VOYAGER,2021,5,Occasion,Dénia,Espagne,5.1,2.1,,,Outboard,19000.0,TTC,3725.0,https://www.bandofboats.com/en/boats-for-sale/202639,2026-12-17,bateau a moteur
+190375,EOLO,EOLO 590 CABIN,2010,16,Occasion,Nettuno,Italie,5.9,2.5,2,115.0,Outboard,16000.0,HT,2712.0,https://www.bandofboats.com/en/boats-for-sale/190375,2026-12-17,bateau a moteur
+202931,GALEON,GALEON 305 HTS,2015,11,Occasion,Le Grau-du-Roi,France,9.6,2.94,4,370.0,Inboard,98000.0,TTC,10208.0,https://www.bandofboats.com/en/boats-for-sale/202931,2026-12-17,bateau a moteur
+198745,BENETEAU,BENETEAU FLYER 750 SUNDECK,2007,19,Occasion,Arcachon,France,6.98,2.51,,,Outboard,26500.0,TTC,3797.0,https://www.bandofboats.com/en/boats-for-sale/198745,2026-12-17,bateau a moteur
+192657,FOUNTAINE PAJOT,MY 37,2020,6,Occasion,Sukošan,Croatie,11.0,5.1,9,220.0,Inboard,298000.0,HT,27091.0,https://www.bandofboats.com/en/boats-for-sale/192657,2026-12-17,bateau a moteur
+187140,BENETEAU,BENETEAU ANTARES 7 OB V2,2023,3,Occasion,Deauville,France,7.48,2.53,3,200.0,Outboard,79000.0,TTC,10561.0,https://www.bandofboats.com/en/boats-for-sale/187140,2026-12-17,bateau a moteur
+152759,OCQUETEAU,OCQUETEAU 625,2000,26,Occasion,Trébeurden,France,6.25,2.45,,50.0,Inboard,11500.0,TTC,1840.0,https://www.bandofboats.com/en/boats-for-sale/152759,2026-12-17,bateau a moteur
+202397,JEANNEAU,JEANNEAU MERRY FISHER 795 SÉRIE 2,2024,2,Occasion,Piombino,Italie,7.43,2.81,4,250.0,Outboard,85000.0,TTC,11440.0,https://www.bandofboats.com/en/boats-for-sale/202397,2026-12-17,bateau a moteur
+198782,JEANNEAU,JEANNEAU CAP CAMARAT 7.5 WA,2012,14,Occasion,La Rochelle,France,7.42,2.55,,,,34000.0,TTC,4582.0,https://www.bandofboats.com/en/boats-for-sale/198782,2026-12-17,bateau a moteur
+180725,QUICKSILVER,QUICKSILVER ACTIV 555 OPEN,2019,7,Occasion,Pouliguen,France,5.33,2.4,,,,11500.0,TTC,2158.0,https://www.bandofboats.com/en/boats-for-sale/180725,2026-12-17,bateau a moteur
+178140,BENETEAU,BENETEAU SWIFT TRAWLER 37 SEDAN,2025,1,Neuf,Genoa,Italie,11.29,3.94,6,400.0,Inboard,,,,https://www.bandofboats.com/en/boats-for-sale/178140,2026-12-17,bateau a moteur
+202166,NORAY,NORAY 30 S,1976,50,Occasion,Marseille,France,8.56,3.1,,102.0,,8000.0,TTC,935.0,https://www.bandofboats.com/en/boats-for-sale/202166,2026-12-17,bateau a moteur
+202095,RIO YACHTS,DAYTONA 50,2023,3,Occasion,Saint-Raphaël,France,15.0,4.2,,550.0,,600000.0,TTC,40000.0,https://www.bandofboats.com/en/boats-for-sale/202095,2026-12-17,bateau a moteur
+199646,JEANNEAU,JEANNEAU CAP CAMARAT 7.5 WA,2011,15,Occasion,Lège-Cap-Ferret,France,7.5,,,250.0,,43000.0,TTC,5733.0,https://www.bandofboats.com/en/boats-for-sale/199646,2026-12-17,bateau a moteur
+199257,GOBBI,GOBBI 27,1994,32,Occasion,Roma,Italie,8.6,3.0,3,225.0,Outboard,49000.0,TTC,5698.0,https://www.bandofboats.com/en/boats-for-sale/199257,2026-12-17,bateau a moteur
+199089,JEANNEAU,JEANNEAU CAP CAMARAT 7.5 WA,2012,14,Occasion,Agde,France,7.42,2.55,,,,37800.0,TTC,5094.0,https://www.bandofboats.com/en/boats-for-sale/199089,2026-12-17,bateau a moteur
+198318,BENETEAU,BENETEAU ANTARES 9,2020,6,Occasion,Loctudy,France,9.12,2.99,6,200.0,,113000.0,TTC,12390.0,https://www.bandofboats.com/en/boats-for-sale/198318,2026-12-17,bateau a moteur
+196598,JEANNEAU,JEANNEAU CAP CAMARAT 7.5 WA SÉRIE 2,2019,7,Occasion,,France,6.96,2.5,,,,53900.0,TTC,7744.0,https://www.bandofboats.com/en/boats-for-sale/196598,2026-12-17,bateau a moteur
+195383,JEANNEAU,JEANNEAU MERRY FISHER 750,2026,0,Neuf,,France,12.56,3.8,,300.0,,599000.0,TTC,47691.0,https://www.bandofboats.com/en/boats-for-sale/195383,2026-12-17,bateau a moteur
+192968,JEANNEAU,JEANNEAU LEADER 9,2014,12,Occasion,,France,9.77,3.3,4,200.0,Inboard,109000.0,TTC,11157.0,https://www.bandofboats.com/en/boats-for-sale/192968,2026-12-17,bateau a moteur
+186539,SESSA MARINE,RAPALA 19,1996,30,Occasion,Binic-Étables-sur-Mer,France,5.6,2.49,,,,12900.0,TTC,2304.0,https://www.bandofboats.com/en/boats-for-sale/186539,2026-12-17,bateau a moteur
+190169,QUICKSILVER,QUICKSILVER 635 WA COMMANDER,2006,20,Occasion,Sète,France,6.25,2.47,2,150.0,,15900.0,TTC,2544.0,https://www.bandofboats.com/en/boats-for-sale/190169,2026-12-17,bateau a moteur
+189437,JEANNEAU,JEANNEAU LEADER 805,2009,17,Occasion,Aix-en-Provence,France,,,4,,,25000.0,TTC,,https://www.bandofboats.com/en/boats-for-sale/189437,2026-12-17,bateau a moteur
+188989,BENETEAU,BENETEAU FLYER 6.6 SUNDECK,2015,11,Occasion,Mandelieu-la-Napoule,France,6.8,2.52,,,,31000.0,TTC,4559.0,https://www.bandofboats.com/en/boats-for-sale/188989,2026-12-17,bateau a moteur
+182229,MONTE FINO,MONTE FINO 75,1995,31,Occasion,Castelló d'Empúries (Empuriabrava),Espagne,22.4,5.2,,1200.0,,250000.0,TTC,11161.0,https://www.bandofboats.com/en/boats-for-sale/182229,2026-12-17,bateau a moteur
+178533,JEANNEAU,JEANNEAU LEADER 805,2004,22,Occasion,Saint-Raphaël,France,7.49,2.95,,320.0,,36000.0,TTC,4806.0,https://www.bandofboats.com/en/boats-for-sale/178533,2026-12-17,bateau a moteur
+175458,SESSA MARINE,SESSA MARINE ISLAMORADA 23,2006,20,Occasion,La Rochelle,France,6.83,2.5,,,,18000.0,TTC,2635.0,https://www.bandofboats.com/en/boats-for-sale/175458,2026-12-17,bateau a moteur
+173740,JEANNEAU,JEANNEAU MERRY FISHER 1295 COUPE,2026,0,Neuf,Mainz,Allemagne,12.41,3.8,,,,553350.0,TTC,44589.0,https://www.bandofboats.com/en/boats-for-sale/173740,2026-12-17,bateau a moteur
+161765,JEANNEAU,JEANNEAU MERRY FISHER 1295 COUPE,2025,1,Neuf,Bönningstedt,Allemagne,12.41,3.8,6,300.0,Outboard,559900.0,TTC,45117.0,https://www.bandofboats.com/en/boats-for-sale/161765,2026-12-17,bateau a moteur
+154228,JEANNEAU,JEANNEAU MERRY FISHER 1295 COUPE,2027,0,Neuf,Schwebheim,Allemagne,12.41,3.8,,,Outboard,599900.0,TTC,48340.0,https://www.bandofboats.com/en/boats-for-sale/154228,2026-12-17,bateau a moteur
+202539,BENETEAU,BENETEAU ANTARES 7 OB,2021,5,Occasion,Saint-Tropez,France,7.48,2.53,,,,72500.0,TTC,9693.0,https://www.bandofboats.com/en/boats-for-sale/202539,2026-12-17,bateau a moteur
+199604,WELLCRAFT,WELLCRAFT 38 EXPLORER,2023,3,Occasion,SAINT CYPRIEN,France,11.85,3.3,4,300.0,,310000.0,TTC,26160.0,https://www.bandofboats.com/en/boats-for-sale/199604,2026-12-17,bateau a moteur
+197756,ARVOR,ARVOR 215,2004,22,Occasion,Binic-Étables-sur-Mer,France,6.88,2.54,,85.0,,12900.0,TTC,1875.0,https://www.bandofboats.com/en/boats-for-sale/197756,2026-12-17,bateau a moteur
+194907,CRANCHI,CRANCHI ZAFFIRO 37,1999,27,Occasion,Rosolina,Italie,10.35,3.5,4,230.0,Inboard,65000.0,TTC,6280.0,https://www.bandofboats.com/en/boats-for-sale/194907,2026-12-17,bateau a moteur
+194464,BENETEAU,BENETEAU ANTARES 7 OB,2023,3,Neuf,Lorient,France,7.48,2.53,2,200.0,Inboard,79000.0,TTC,10561.0,https://www.bandofboats.com/en/boats-for-sale/194464,2026-12-17,bateau a moteur
+193969,BOMBARD,BOMBARD 500 RIBSTER,2010,16,Occasion,Saint-Vaast-la-Hougue,France,4.98,2.08,,,Outboard,7900.0,TTC,1586.0,https://www.bandofboats.com/en/boats-for-sale/193969,2026-12-17,bateau a moteur
+188180,FRAMBOAT,FRAM 25,1975,51,Occasion,Rønnede,Danemark,7.63,2.55,,,Inboard,6554.0,TTC,859.0,https://www.bandofboats.com/en/boats-for-sale/188180,2026-12-17,bateau a moteur
+188181,BONANZA,BONANZA 28,1986,40,Occasion,Rønnede,Danemark,8.55,3.15,,,Inboard,6674.0,TTC,781.0,https://www.bandofboats.com/en/boats-for-sale/188181,2026-12-17,bateau a moteur
+187751,CRANCHI,CRANCHI ZAFFIRO 34,2002,24,Occasion,Amposta,Espagne,10.35,3.49,3,227.0,Inboard,59900.0,TTC,5787.0,https://www.bandofboats.com/en/boats-for-sale/187751,2026-12-17,bateau a moteur
+161993,JEANNEAU,JEANNEAU LEADER 805,2003,23,Occasion,La Grande-Motte,France,7.49,2.95,,230.0,,39000.0,TTC,5207.0,https://www.bandofboats.com/en/boats-for-sale/161993,2026-12-17,bateau a moteur
+167983,BENETEAU,BENETEAU ANTARES 7 OB,2023,3,Occasion,La Forêt-Fouesnant,France,7.48,2.53,4,200.0,,79000.0,TTC,10561.0,https://www.bandofboats.com/en/boats-for-sale/167983,2026-12-17,bateau a moteur
+159218,JEANNEAU,JEANNEAU CAP CAMARAT 6.5 WA,2026,0,Neuf,Bönningstedt,Allemagne,6.31,2.52,,,Outboard,59900.0,TTC,9493.0,https://www.bandofboats.com/en/boats-for-sale/159218,2026-12-17,bateau a moteur
+131178,BENETEAU,BENETEAU ANTARES 7 FISHING,2023,3,Neuf,,France,6.98,2.77,2,150.0,,69900.0,TTC,10014.0,https://www.bandofboats.com/en/boats-for-sale/131178,2026-12-17,bateau a moteur
+118142,BENETEAU,BENETEAU ANTARES 7 OB V2,2023,3,Occasion,Pornichet,France,7.48,2.53,4,200.0,,79000.0,TTC,10561.0,https://www.bandofboats.com/en/boats-for-sale/118142,2026-12-17,bateau a moteur
+200088,BENETEAU,BENETEAU ANTARES 780,2015,11,Occasion,Jerez de la Frontera,Espagne,7.23,2.78,4,150.0,Outboard,35000.0,TTC,4841.0,https://www.bandofboats.com/en/boats-for-sale/200088,2026-12-17,bateau a moteur
+115032,PERSHING,PERSHING 8X,2022,4,Occasion,Barcelona,Espagne,25.55,5.86,2,2638.0,,4750000.0,TTC,185910.0,https://www.bandofboats.com/en/boats-for-sale/115032,2026-12-17,bateau a moteur
+185985,JEANNEAU,JEANNEAU MERRY FISHER 805,2005,21,Occasion,Rochefort,France,8.25,2.94,4,200.0,Inboard,29900.0,TTC,3624.0,https://www.bandofboats.com/en/boats-for-sale/185985,2026-12-17,bateau a moteur
+200430,ASTONDOA,ASTONDOA 43 GLX,2001,25,Occasion,,Gibraltar,13.11,3.96,6,370.0,Inboard,101625.0,TTC,7752.0,https://www.bandofboats.com/en/boats-for-sale/200430,2026-12-17,bateau a moteur
+202708,PRINCESS,PRINCESS 415,1988,38,Occasion,Castelló d'Empúries (Empuriabrava),Espagne,12.0,4.24,6,306.0,Inboard,45000.0,TTC,3750.0,https://www.bandofboats.com/en/boats-for-sale/202708,2026-12-17,bateau a moteur
+172741,CUSTOM,VEDETTE DE PASSAGER,1995,31,Occasion,Cabourg,France,9.84,3.26,,219.99,Inboard,4500.0,TTC,457.0,https://www.bandofboats.com/en/boats-for-sale/172741,2026-12-17,bateau a moteur
+200529,TROJAN,TROJAN F-32,1977,49,Occasion,Castelló d'Empúries (Empuriabrava),Espagne,9.75,2.9,4,250.0,Inboard,15900.0,TTC,1631.0,https://www.bandofboats.com/en/boats-for-sale/200529,2026-12-17,bateau a moteur
+168389,BENETEAU,BENETEAU ANTARES 8.60,1983,43,Occasion,Camaret-sur-Mer,France,8.6,3.0,1,255.0,Inboard,13900.0,TTC,1616.0,https://www.bandofboats.com/en/boats-for-sale/168389,2026-12-17,bateau a moteur
+168041,MONTE FINO,MONTE FINO 75,1995,31,Occasion,Malaga,Espagne,22.7,5.4,8,1200.0,,250000.0,TTC,11013.0,https://www.bandofboats.com/en/boats-for-sale/168041,2026-12-17,bateau a moteur
+202187,BENETEAU,BENETEAU ANTARES SERIE 6,1996,30,Occasion,Trébeurden,France,6.15,2.49,2,50.0,Inboard,5900.0,TTC,959.0,https://www.bandofboats.com/en/boats-for-sale/202187,2026-12-17,bateau a moteur
+192619,POWLES,POWLES 46,1977,49,Occasion,Alcúdia,Espagne,14.2,4.57,3,399.77,Inboard,10000.0,TTC,704.0,https://www.bandofboats.com/en/boats-for-sale/192619,2026-12-17,bateau a moteur
+190456,JEANNEAU,JEANNEAU MERRY FISHER 925,2009,17,Occasion,Port-des-Barques,France,9.76,3.16,4,320.0,Inboard,48000.0,TTC,4918.0,https://www.bandofboats.com/en/boats-for-sale/190456,2026-12-17,bateau a moteur
+193908,B2 MARINE,B2 MARINE CAP FERRET 552 CC,2006,20,Occasion,Cherbourg-en-Cotentin,France,5.45,2.15,,60.0,Outboard,6900.0,TTC,1266.0,https://www.bandofboats.com/en/boats-for-sale/193908,2026-12-17,bateau a moteur
+168279,JEANNEAU,JEANNEAU SKANES 575,1979,47,Occasion,La Seyne-sur-Mer,France,5.75,2.3,,,Inboard,3000.0,TTC,522.0,https://www.bandofboats.com/en/boats-for-sale/168279,2026-12-17,bateau a moteur
+199404,B2,B2 MARINE CAP FERRET 720 TC,2010,16,Occasion,Talmont-Saint-Hilaire,France,6.95,2.48,2,150.0,Outboard,21000.0,TTC,3022.0,https://www.bandofboats.com/en/boats-for-sale/199404,2026-12-17,bateau a moteur
+187568,ASTONDOA,ASTONDOA 102 GLX,2005,21,Occasion,Alicante,Espagne,31.45,7.03,1,2285.0,,2000000.0,TTC,63593.0,https://www.bandofboats.com/en/boats-for-sale/187568,2026-12-17,bateau a moteur
+185397,ASTONDOA,ASTONDOA 72 GLX,2001,25,Occasion,Valencia,Espagne,22.2,5.5,8,1200.0,Inboard,550000.0,TTC,24775.0,https://www.bandofboats.com/en/boats-for-sale/185397,2026-12-17,bateau a moteur
+182616,HERITAGE BOAT BUILDERS,BURGUNDY 1200,1997,29,Occasion,Auxerre,France,12.0,3.25,4,,,29000.0,TTC,2417.0,https://www.bandofboats.com/en/boats-for-sale/182616,2026-12-17,bateau a moteur
+202317,FOUNTAINE PAJOT,POWER 67,2022,4,Occasion,Valencia,Espagne,19.49,9.84,11,480.0,Inboard,3570000.0,TTC,183171.0,https://www.bandofboats.com/en/boats-for-sale/202317,2026-12-17,bateau a moteur
+198088,BENETEAU,BENETEAU ANTARES 7.50,2010,16,Occasion,Talmont-Saint-Hilaire,France,8.0,2.85,2,150.0,Outboard,29000.0,TTC,3625.0,https://www.bandofboats.com/en/boats-for-sale/198088,2026-12-17,bateau a moteur
+183686,JEANNEAU,JEANNEAU MERRY FISHER 705,2008,18,Occasion,Pornichet,France,6.92,2.77,2,150.0,Inboard,30500.0,TTC,4408.0,https://www.bandofboats.com/en/boats-for-sale/183686,2026-12-17,bateau a moteur
+163750,SAN LORENZO,SAN LORENZO 94,2013,13,Occasion,Marseille,France,28.6,6.75,14,2184.0,,3600000.0,TTC,125874.0,https://www.bandofboats.com/en/boats-for-sale/163750,2026-12-17,bateau a moteur
+197398,BENETEAU,BENETEAU SWIFT TRAWLER 44,2015,11,Occasion,East Attica,Grèce,13.88,4.25,7,600.0,Inboard,310000.0,TTC,22334.0,https://www.bandofboats.com/en/boats-for-sale/197398,2026-12-17,bateau a moteur
+194354,BENETEAU,BENETEAU ANTARES 600 HB,1999,27,Occasion,Trébeurden,France,6.3,2.4,2,60.0,Outboard,11000.0,TTC,1746.0,https://www.bandofboats.com/en/boats-for-sale/194354,2026-12-17,bateau a moteur
+187950,SPX RIB,SPX RIB 24 DINETTE,2020,6,Occasion,Saint-Florent,France,8.0,2.8,,,Outboard,70000.0,TTC,8750.0,https://www.bandofboats.com/en/boats-for-sale/187950,2026-12-17,bateau a moteur
+187421,ARCOA,ARCOA 1075,1989,37,Occasion,Hyères,France,10.75,3.65,4,600.0,Inboard,31000.0,TTC,2884.0,https://www.bandofboats.com/en/boats-for-sale/187421,2026-12-17,bateau a moteur
+182241,EUROCLASSIC,EUROCLASSIC 139,2004,22,Occasion,Auxerre,France,13.72,4.12,6,62.0,,85000.0,TTC,6195.0,https://www.bandofboats.com/en/boats-for-sale/182241,2026-12-17,bateau a moteur
+200605,CUSTOM,YACHT 21,2014,12,Occasion,,Belgique,21.0,5.0,6,,,132000.0,TTC,6286.0,https://www.bandofboats.com/en/boats-for-sale/200605,2026-12-17,bateau a moteur
+200611,JEANNEAU,JEANNEAU MERRY FISHER 655 MARLIN,2010,16,Occasion,Dunkerque,France,6.66,2.64,,110.0,Inboard,23000.0,TTC,3453.0,https://www.bandofboats.com/en/boats-for-sale/200611,2026-12-17,bateau a moteur
+199999,JEANNEAU,JEANNEAU CAP CAMARAT 7.5 WA,2011,15,Occasion,Saint-Malo,France,7.19,2.52,,,Outboard,30000.0,TTC,4172.0,https://www.bandofboats.com/en/boats-for-sale/199999,2026-12-17,bateau a moteur
+191779,PARKER,PARKER 790 EXPLORER,2020,6,Occasion,Villeneuve-Loubet,France,8.44,2.87,4,250.0,Outboard,79000.0,TTC,9360.0,https://www.bandofboats.com/en/boats-for-sale/191779,2026-12-17,bateau a moteur
+196763,MOCHI,MOCHI 42 DOMINATOR,1981,45,Occasion,Chioggia,Italie,12.5,3.85,6,370.0,Inboard,30000.0,TTC,2400.0,https://www.bandofboats.com/en/boats-for-sale/196763,2026-12-17,bateau a moteur
+192237,JEANNEAU,VALINCO 830,1983,43,Occasion,Trébeurden,France,7.7,2.89,4,200.0,Inboard,12000.0,TTC,1558.0,https://www.bandofboats.com/en/boats-for-sale/192237,2026-12-17,bateau a moteur
+191528,TECNOMARINE,TECNOMARINE 50,1989,37,Occasion,La Spezia,Italie,16.17,4.22,4,,,99000.0,TTC,6122.0,https://www.bandofboats.com/en/boats-for-sale/191528,2026-12-17,bateau a moteur
+178072,BAVARIA,BAVARIA S33,2021,5,Occasion,Roma,Italie,9.86,3.3,5,250.0,Inboard,85000.0,TTC,8621.0,https://www.bandofboats.com/en/boats-for-sale/178072,2026-12-17,bateau a moteur
+202315,BENETEAU,BENETEAU ANTARES 780,2013,13,Occasion,Brest,France,6.97,2.84,4,150.0,Outboard,34900.0,TTC,5007.0,https://www.bandofboats.com/en/boats-for-sale/202315,2026-12-17,bateau a moteur
+199583,BENETEAU,BENETEAU ANTARES 6.80,2012,14,Occasion,Agde,France,6.48,2.5,3,115.0,Outboard,29900.0,TTC,4614.0,https://www.bandofboats.com/en/boats-for-sale/199583,2026-12-17,bateau a moteur
+199119,MERY NAUTIC,MERY 540 TEYCHAN WA,2002,24,Occasion,Saint-Jean-de-Luz,France,5.4,2.48,,,Outboard,11800.0,TTC,2185.0,https://www.bandofboats.com/en/boats-for-sale/199119,2026-12-17,bateau a moteur
+198863,HIGHFIELD,HIGHFIELD 520 SPORT,2020,6,Occasion,,Andorre,5.2,2.46,,,Outboard,13500.0,TTC,2596.0,https://www.bandofboats.com/en/boats-for-sale/198863,2026-12-17,bateau a moteur
+198866,GOBBI,GOBBI 35,1986,40,Occasion,Fiumicino,Italie,9.87,3.45,6,200.0,Inboard,34000.0,TTC,3445.0,https://www.bandofboats.com/en/boats-for-sale/198866,2026-12-17,bateau a moteur
+198748,PRESTIGE,PRESTIGE 400 FLY,2012,14,Occasion,Royan,France,12.15,3.9,4,380.0,Inboard,162000.0,TTC,13333.0,https://www.bandofboats.com/en/boats-for-sale/198748,2026-12-17,bateau a moteur
+194010,JEANNEAU,JEANNEAU LEADER 805,2003,23,Occasion,Sète,France,7.8,2.95,4,320.0,Inboard,24900.0,TTC,3192.0,https://www.bandofboats.com/en/boats-for-sale/194010,2026-12-17,bateau a moteur
+190587,PURSUIT,PURSUIT 285 OS OFFSHORE,2010,16,Occasion,Ametlla de Mar,Espagne,9.1,2.9,1,250.0,Outboard,69000.0,TTC,7582.0,https://www.bandofboats.com/en/boats-for-sale/190587,2026-12-17,bateau a moteur
+190100,JEANNEAU,JEANNEAU MERRY FISHER 795 SPORT,2022,4,Occasion,Hendaye,France,,,,,,70000.0,TTC,,https://www.bandofboats.com/en/boats-for-sale/190100,2026-12-17,bateau a moteur
+188936,CANTIERE AZZURRO,AZZURRO 20,2000,26,Occasion,Venice,Italie,20.0,5.08,8,420.0,,290000.0,TTC,14500.0,https://www.bandofboats.com/en/boats-for-sale/188936,2026-12-17,bateau a moteur
+185241,BENETEAU,BENETEAU ANTARES 8.00,1989,37,Occasion,Deauville,France,8.0,2.86,4,190.0,Inboard,18500.0,TTC,2312.0,https://www.bandofboats.com/en/boats-for-sale/185241,2026-12-17,bateau a moteur
+183875,VALIANT,VALIANT 620 DR,2007,19,Occasion,Guérande,France,6.2,2.5,,,Outboard,18900.0,TTC,3048.0,https://www.bandofboats.com/en/boats-for-sale/183875,2026-12-17,bateau a moteur
+178086,JEANNEAU,JEANNEAU CAP CAMARAT 9.0 WA,2021,5,Occasion,Cogolin,France,8.6,2.98,,,Outboard,109500.0,TTC,12733.0,https://www.bandofboats.com/en/boats-for-sale/178086,2026-12-17,bateau a moteur
+173136,ZODIAC,ZODIAC NZO 700,2019,7,Occasion,Naples,Italie,6.99,3.2,,,Outboard,74998.0,TTC,10729.0,https://www.bandofboats.com/en/boats-for-sale/173136,2026-12-17,bateau a moteur
+171997,JEANNEAU,JEANNEAU CAP CAMARAT 6.5 WA SÉRIE 3,2023,3,Occasion,Grimaud,France,6.31,2.51,,,Outboard,54900.0,TTC,8700.0,https://www.bandofboats.com/en/boats-for-sale/171997,2026-12-17,bateau a moteur
+161366,CHANTIER NAVAL DE MARSEILLE,MARAM,1989,37,Occasion,Borriana/Burriana,Espagne,29.85,5.25,10,750.0,,450000.0,TTC,15075.0,https://www.bandofboats.com/en/boats-for-sale/161366,2026-12-17,bateau a moteur
+202744,BENETEAU,BENETEAU FLYER 8 SUNDECK,2020,6,Occasion,Vigo,Espagne,,,,,Outboard,,,,https://www.bandofboats.com/en/boats-for-sale/202744,2026-12-17,bateau a moteur
+202731,JEANNEAU,JEANNEAU MERRY FISHER 795 SÉRIE 2,2027,0,Neuf,Saint-Quay-Portrieux,France,7.74,2.8,4,200.0,Outboard,109900.0,TTC,14199.0,https://www.bandofboats.com/en/boats-for-sale/202731,2026-12-17,bateau a moteur
+202576,JEANNEAU,JEANNEAU LEADER 705,2001,25,Occasion,Flotte,France,7.15,2.59,,,Outboard,12900.0,TTC,1804.0,https://www.bandofboats.com/en/boats-for-sale/202576,2026-12-17,bateau a moteur
+202567,JEANNEAU,JEANNEAU CAP CAMARAT 6.5 CC SÉRIE 3,2022,4,Occasion,Noirmoutier,France,6.86,2.48,,,Outboard,48900.0,TTC,7128.0,https://www.bandofboats.com/en/boats-for-sale/202567,2026-12-17,bateau a moteur
+201245,ENTERPRISE MARINE,EM 600,2014,12,Occasion,Messina,Italie,19.3,5.2,6,1800.0,Inboard,429000.0,TTC,22228.0,https://www.bandofboats.com/en/boats-for-sale/201245,2026-12-17,bateau a moteur
+200318,GUY COUACH,GUY COUACH 1201,1990,36,Occasion,Masnou,Espagne,11.8,3.8,1,375.0,Inboard,45000.0,TTC,3814.0,https://www.bandofboats.com/en/boats-for-sale/200318,2026-12-17,bateau a moteur
+199997,TULLIO ABBATE,TULLIO ABBATE 25 ELITE,1991,35,Occasion,LAGO MAGGIORE,Italie,7.5,2.34,,,Inboard,23000.0,TTC,3067.0,https://www.bandofboats.com/en/boats-for-sale/199997,2026-12-17,bateau a moteur
+199502,ARVOR,ARVOR 23,2002,24,Occasion,Flamanville,France,7.3,2.7,,110.0,Inboard,11900.0,TTC,1630.0,https://www.bandofboats.com/en/boats-for-sale/199502,2026-12-17,bateau a moteur
+199401,JEANNEAU,JEANNEAU MERRY FISHER 695,2016,10,Occasion,Talmont-Saint-Hilaire,France,6.45,2.54,2,150.0,Outboard,44600.0,TTC,6915.0,https://www.bandofboats.com/en/boats-for-sale/199401,2026-12-17,bateau a moteur
+198634,JEANNEAU,JEANNEAU CAP CAMARAT 545 STYLE,2008,18,Occasion,Île-d'Yeu,France,5.43,2.35,,,Outboard,11800.0,TTC,2173.0,https://www.bandofboats.com/en/boats-for-sale/198634,2026-12-17,bateau a moteur
+198301,TECNOMARINE,T 62,1992,34,Occasion,La Spezia,Italie,18.9,5.25,7,1000.0,,260000.0,TTC,13757.0,https://www.bandofboats.com/en/boats-for-sale/198301,2026-12-17,bateau a moteur
+198174,JEANNEAU,JEANNEAU CAP CAMARAT 5.5 BR SÉRIE 2,2017,9,Occasion,Nice,France,5.21,2.36,,,Outboard,22000.0,TTC,4223.0,https://www.bandofboats.com/en/boats-for-sale/198174,2026-12-17,bateau a moteur
+197749,SEA WATER,SEA WATER 300 PHANTOM,2024,2,Occasion,Arzachena,Italie,9.99,3.6,,350.0,Outboard,199000.0,TTC,19920.0,https://www.bandofboats.com/en/boats-for-sale/197749,2026-12-17,bateau a moteur
+197052,BENETEAU,BENETEAU ANTARES SERIE 8,1996,30,Occasion,Noirmoutier,France,7.98,2.95,1,200.0,Inboard,46000.0,TTC,5764.0,https://www.bandofboats.com/en/boats-for-sale/197052,2026-12-17,bateau a moteur
+196874,GALEON,GALEON 360 FLY,2022,4,Occasion,Saltsjöbaden,Suède,11.37,3.48,6,250.0,Inboard,333794.0,TTC,29357.0,https://www.bandofboats.com/en/boats-for-sale/196874,2026-12-17,bateau a moteur
+196342,BENETEAU,BENETEAU ANTARES 8 IB,2008,18,Occasion,Saint-Malo,France,8.36,2.95,4,200.0,Inboard,49000.0,TTC,5861.0,https://www.bandofboats.com/en/boats-for-sale/196342,2026-12-17,bateau a moteur
+196179,STARFISHER,STARFISHER 840,2009,17,Occasion,Vigo,Espagne,8.4,3.1,4,260.0,Inboard,49000.0,TTC,5833.0,https://www.bandofboats.com/en/boats-for-sale/196179,2026-12-17,bateau a moteur
+184608,ACM,ACM HERITAGE 26,1999,27,Occasion,Pornichet,France,7.99,2.6,4,150.0,Inboard,39990.0,TTC,5005.0,https://www.bandofboats.com/en/boats-for-sale/184608,2026-12-17,bateau a moteur
+193796,CONAM,CONAM 40 SYNTHESI,1992,34,Occasion,Naples,Italie,11.98,3.5,2,231.0,Inboard,35000.0,TTC,2922.0,https://www.bandofboats.com/en/boats-for-sale/193796,2026-12-17,bateau a moteur
+193428,RIVA,RIVA 76 PERSEO,2018,8,Occasion,Olbia,Italie,23.35,5.75,6,1800.0,,2550000.0,TTC,109208.0,https://www.bandofboats.com/en/boats-for-sale/193428,2026-12-17,bateau a moteur
+193275,CRUISERS YACHTS,CRUISERS 3672 EXPRESS,2000,26,Occasion,Vallauris,France,12.3,4.0,5,700.0,Inboard,75000.0,TTC,6098.0,https://www.bandofboats.com/en/boats-for-sale/193275,2026-12-17,bateau a moteur
+192320,FERRETTI,FERRETTI 39,1990,36,Occasion,Fiumicino,Italie,12.0,3.94,3,380.0,Inboard,65000.0,TTC,5417.0,https://www.bandofboats.com/en/boats-for-sale/192320,2026-12-17,bateau a moteur
+191459,CUSTOM,WAALSHOKKER,1930,96,Occasion,Joinville-le-Pont,France,14.84,4.6,1,,,153000.0,TTC,10310.0,https://www.bandofboats.com/en/boats-for-sale/191459,2026-12-17,bateau a moteur
+188553,JEANNEAU,JEANNEAU CAP CAMARAT 7.5 WA,2012,14,Occasion,Matignon,France,7.42,2.55,,,Outboard,36400.0,TTC,4906.0,https://www.bandofboats.com/en/boats-for-sale/188553,2026-12-17,bateau a moteur
+186519,BENETEAU,BENETEAU ANTARES 30,2013,13,Occasion,Pornic,France,10.22,3.35,6,370.0,Inboard,78000.0,TTC,7632.0,https://www.bandofboats.com/en/boats-for-sale/186519,2026-12-17,bateau a moteur
+185989,JEANNEAU,JEANNEAU CAP CAMARAT 635 CC,2007,19,Occasion,Cherbourg-en-Cotentin,France,6.23,2.48,,,Outboard,22000.0,TTC,3531.0,https://www.bandofboats.com/en/boats-for-sale/185989,2026-12-17,bateau a moteur
+179403,RIVA,RIVA 102 CORSARO SUPER,2022,4,Occasion,Pisa,Italie,30.24,6.7,10,2638.0,,9800000.0,HT,324074.0,https://www.bandofboats.com/en/boats-for-sale/179403,2026-12-17,bateau a moteur
+183019,BENETEAU,BENETEAU BARRACUDA 7,2018,8,Occasion,Pornichet,France,7.39,2.5,2,200.0,Outboard,49990.0,TTC,6765.0,https://www.bandofboats.com/en/boats-for-sale/183019,2026-12-17,bateau a moteur
+158854,BENETEAU,BENETEAU SWIFT TRAWLER 30,2019,7,Occasion,Naples,Italie,9.99,3.53,2,370.0,Inboard,158000.0,TTC,15816.0,https://www.bandofboats.com/en/boats-for-sale/158854,2026-12-17,bateau a moteur
+156175,PARITETBOAT,LOOKER 350,2015,11,Occasion,Lagoa,Portugal,10.5,4.14,,370.0,Inboard,179000.0,HT,17048.0,https://www.bandofboats.com/en/boats-for-sale/156175,2026-12-17,bateau a moteur
+202948,WIMBI BOATS,WIMBI BOATS W7I,2019,7,Occasion,Alicante,Espagne,7.99,2.75,,,Inboard,45000.0,TTC,5632.0,https://www.bandofboats.com/en/boats-for-sale/202948,2026-12-17,bateau a moteur
+202887,JEANNEAU,JEANNEAU MERRY FISHER 855,2013,13,Occasion,Saint-Raphaël,France,7.95,2.92,4,300.0,Outboard,65000.0,TTC,8176.0,https://www.bandofboats.com/en/boats-for-sale/202887,2026-12-17,bateau a moteur
+202783,BAVARIA,BAVARIA SPORT 38,2006,20,Occasion,Nice,France,11.35,3.84,1,310.0,Inboard,66000.0,TTC,5815.0,https://www.bandofboats.com/en/boats-for-sale/202783,2026-12-17,bateau a moteur
+202707,JEANNEAU,JEANNEAU MERRY FISHER 755 MARLIN,2014,12,Occasion,La Trinité-sur-Mer,France,7.74,2.81,2,200.0,Outboard,39500.0,TTC,5103.0,https://www.bandofboats.com/en/boats-for-sale/202707,2026-12-17,bateau a moteur
+202381,BENETEAU,BENETEAU ANTARES SERIE 9,1999,27,Occasion,La Rochelle,France,9.18,3.13,4,230.0,Inboard,39500.0,TTC,4303.0,https://www.bandofboats.com/en/boats-for-sale/202381,2026-12-17,bateau a moteur
+202125,JEANNEAU,EAU CLAIRE 930,1985,41,Occasion,Seurre,France,9.3,3.6,5,34.0,,26000.0,TTC,2796.0,https://www.bandofboats.com/en/boats-for-sale/202125,2026-12-17,bateau a moteur
+202129,BENETEAU,BENETEAU ANTARES 780,2014,12,Occasion,Masnou,Espagne,7.23,2.78,2,150.0,Outboard,47000.0,TTC,6501.0,https://www.bandofboats.com/en/boats-for-sale/202129,2026-12-17,bateau a moteur
+201251,MENORQUIN YACHTS,MENORQUIN 31,1991,35,Occasion,Masnou,Espagne,6.01,2.26,2,30.0,Inboard,15000.0,TTC,2496.0,https://www.bandofboats.com/en/boats-for-sale/201251,2026-12-17,bateau a moteur
+201259,COMAR,COMAR CLANSHIP 52 FLY,1992,34,Occasion,Ancona,Italie,18.0,4.81,10,535.0,Inboard,129000.0,TTC,7167.0,https://www.bandofboats.com/en/boats-for-sale/201259,2026-12-17,bateau a moteur
+201182,RHEA MARINE,RHEA 23,2025,1,Neuf,La Rochelle,France,6.9,2.5,,,Outboard,92496.0,TTC,13405.0,https://www.bandofboats.com/en/boats-for-sale/201182,2026-12-17,bateau a moteur
+201117,FOUR SEAS,FOUR SEAS FS 7,2027,0,Occasion,Castelló d'Empúries (Empuriabrava),Espagne,7.0,2.6,,,,29068.0,TTC,4153.0,https://www.bandofboats.com/en/boats-for-sale/201117,2026-12-17,bateau a moteur
+201095,FAETON,FAETON 620 CC,1994,32,Occasion,Masnou,Espagne,6.15,2.27,2,175.0,Inboard,4900.0,TTC,797.0,https://www.bandofboats.com/en/boats-for-sale/201095,2026-12-17,bateau a moteur
+199055,HATTERAS,HATTERAS 72,1985,41,Occasion,Cambrils,Espagne,22.15,5.69,10,870.0,Inboard,145000.0,TTC,6546.0,https://www.bandofboats.com/en/boats-for-sale/199055,2026-12-17,bateau a moteur
+201089,CRANCHI,CRANCHI MEDITERRANEE 50 OPEN,2004,22,Occasion,Leghorn,Italie,16.0,4.2,6,715.0,Inboard,169000.0,TTC,10562.0,https://www.bandofboats.com/en/boats-for-sale/201089,2026-12-17,bateau a moteur
+200835,CUSTOM,BARGE ALU,1991,35,Occasion,Matignon,France,5.5,2.09,,,Outboard,7900.0,TTC,1436.0,https://www.bandofboats.com/en/boats-for-sale/200835,2026-12-17,bateau a moteur
+199950,JEANNEAU,JEANNEAU MERRY FISHER 650,1996,30,Occasion,Bandol,France,6.7,2.48,,90.0,Inboard,17900.0,TTC,2672.0,https://www.bandofboats.com/en/boats-for-sale/199950,2026-12-17,bateau a moteur
+199530,JEANNEAU,JEANNEAU MERRY FISHER 805,2003,23,Occasion,La Grande-Motte,France,8.25,2.94,4,200.0,Inboard,29000.0,TTC,3515.0,https://www.bandofboats.com/en/boats-for-sale/199530,2026-12-17,bateau a moteur
+199510,3D TENDER,3D TENDER XPRO 535,2026,0,Neuf,Saint-Vaast-la-Hougue,France,5.35,2.08,,50.0,Outboard,18500.0,TTC,3458.0,https://www.bandofboats.com/en/boats-for-sale/199510,2026-12-17,bateau a moteur
+199258,TUCCOLI,TUCCOLI T 25,1994,32,Occasion,Sanremo,Italie,7.06,2.47,4,130.0,Inboard,37800.0,TTC,5354.0,https://www.bandofboats.com/en/boats-for-sale/199258,2026-12-17,bateau a moteur
+199050,JEANNEAU,JEANNEAU CAP CAMARAT 7.5 WA SÉRIE 2,2021,5,Occasion,Pornichet,France,7.19,2.51,,,Outboard,57000.0,TTC,7928.0,https://www.bandofboats.com/en/boats-for-sale/199050,2026-12-17,bateau a moteur
+171496,AUSTAL,SERENITY,2010,16,Occasion,Istanbul,Turquie,40.18,7.91,13,,,8500000.0,HT,211548.0,https://www.bandofboats.com/en/boats-for-sale/171496,2026-12-17,bateau a moteur
+198716,JEANNEAU,JEANNEAU MERRY FISHER 755 MARLIN,2015,11,Occasion,Oostende,Belgique,7.74,2.81,,,Outboard,49998.0,TTC,6460.0,https://www.bandofboats.com/en/boats-for-sale/198716,2026-12-17,bateau a moteur
+198371,ZODIAC,ZODIAC MEDLINE 9 NEO,2023,3,Occasion,Saint-Pierre-d'Oléron,France,8.9,3.06,,,Outboard,124900.0,TTC,14034.0,https://www.bandofboats.com/en/boats-for-sale/198371,2026-12-17,bateau a moteur
+198074,PRESTIGE,PRESTIGE PRESTIGE 520,2018,8,Occasion,Saint-Laurent-du-Var,France,14.5,4.49,,440.0,Inboard,695000.0,TTC,47931.0,https://www.bandofboats.com/en/boats-for-sale/198074,2026-12-17,bateau a moteur
+196942,JEANNEAU,JEANNEAU CAP CAMARAT 7.5 CC SÉRIE 3,2023,3,Occasion,Pornichet,France,6.96,2.5,,,Outboard,79000.0,TTC,11351.0,https://www.bandofboats.com/en/boats-for-sale/196942,2026-12-17,bateau a moteur
+197734,TECHNO YACHT,TECHNO 12 PUMA,1996,30,Occasion,Riva Trigoso,Italie,,,,,,29000.0,TTC,,https://www.bandofboats.com/en/boats-for-sale/197734,2026-12-17,bateau a moteur
+197671,SESSA MARINE,SESSA MARINE DORADO 32,2003,23,Occasion,Jesolo,Italie,9.96,3.49,5,245.0,Inboard,114000.0,TTC,11446.0,https://www.bandofboats.com/en/boats-for-sale/197671,2026-12-17,bateau a moteur
+197313,JEANNEAU,JEANNEAU CAP CAMARAT 6.5 CC SÉRIE 3,2021,5,Occasion,Capbreton,France,6.11,2.48,,,Outboard,44900.0,TTC,7349.0,https://www.bandofboats.com/en/boats-for-sale/197313,2026-12-17,bateau a moteur
+197229,ULTRAMAR,ULTRAMAR 450 CABINE,1993,33,Occasion,Barcarès,France,4.5,1.4,,,Outboard,4100.0,TTC,911.0,https://www.bandofboats.com/en/boats-for-sale/197229,2026-12-17,bateau a moteur
+197158,NICOLS YACHT,NICOLS YACHT CONFORT 900 DP,1999,27,Occasion,Saint-Jean-de-Losne,France,8.85,3.4,7,36.71,,49000.0,TTC,5537.0,https://www.bandofboats.com/en/boats-for-sale/197158,2026-12-17,bateau a moteur
+196943,OBE AND CARMEN,PESCADOR 485,2022,4,Occasion,Trébeurden,France,4.82,2.1,,,Outboard,12990.0,TTC,2695.0,https://www.bandofboats.com/en/boats-for-sale/196943,2026-12-17,bateau a moteur
+196884,JEANNEAU,JEANNEAU LEADER 8,2010,16,Occasion,Biscarrosse,France,8.95,2.99,4,320.0,Inboard,49000.0,TTC,5475.0,https://www.bandofboats.com/en/boats-for-sale/196884,2026-12-17,bateau a moteur
+196603,JEANNEAU,JEANNEAU CAP CAMARAT 7.5 CC SÉRIE 3,2022,4,Occasion,Hendaye,France,7.74,2.55,,,Outboard,69900.0,TTC,9031.0,https://www.bandofboats.com/en/boats-for-sale/196603,2026-12-17,bateau a moteur
+196105,CAPELLI,CAP 32 WA,2007,19,Occasion,La Spezia,Italie,9.0,3.0,,,Inboard,68000.0,TTC,7556.0,https://www.bandofboats.com/en/boats-for-sale/196105,2026-12-17,bateau a moteur
+195952,MAGNUM,MAGNUM 45,1987,39,Occasion,Leghorn,Italie,16.13,4.8,,,Inboard,330000.0,TTC,20459.0,https://www.bandofboats.com/en/boats-for-sale/195952,2026-12-17,bateau a moteur
+195863,CUSTOM,DIESEL DUCK 44 TRAWLER MOTORSAILER,2003,23,Occasion,Attica,Grèce,14.07,4.35,4,150.0,Inboard,240000.0,TTC,17058.0,https://www.bandofboats.com/en/boats-for-sale/195863,2026-12-17,bateau a moteur
+195856,ARVOR,ARVOR 230 AS,2008,18,Occasion,Dunkerque,France,7.3,2.78,2,150.0,Inboard,25000.0,TTC,3425.0,https://www.bandofboats.com/en/boats-for-sale/195856,2026-12-17,bateau a moteur
+195670,EIDER MARINE,EIDER 8500 SEA ROVER,1992,34,Occasion,Saint-Malo,France,8.5,2.98,4,140.0,Inboard,20000.0,TTC,2353.0,https://www.bandofboats.com/en/boats-for-sale/195670,2026-12-17,bateau a moteur
+195065,DELLA PASQUA,DC 10 S,2004,22,Occasion,Portoscuso,Italie,11.5,3.5,6,370.0,Inboard,88000.0,TTC,7652.0,https://www.bandofboats.com/en/boats-for-sale/195065,2026-12-17,bateau a moteur
+194840,BENETEAU,BENETEAU FLYER 6.6 SPACEDECK,2017,9,Occasion,Lecci,France,6.8,2.52,,,,26000.0,TTC,3824.0,https://www.bandofboats.com/en/boats-for-sale/194840,2026-12-17,bateau a moteur
+194299,GRONINGER,GRONINGER TJALK,1922,104,Occasion,Moissac,France,19.6,4.05,6,105.0,,85000.0,TTC,4337.0,https://www.bandofboats.com/en/boats-for-sale/194299,2026-12-17,bateau a moteur
+192927,RAFFAELLI,RAFFAELLI 50 COMPASS ROSE,2001,25,Occasion,Ischia,Italie,14.99,4.34,7,456.0,Inboard,175000.0,TTC,11674.0,https://www.bandofboats.com/en/boats-for-sale/192927,2026-12-17,bateau a moteur
+192713,BENETEAU,BENETEAU BARRACUDA 7,2012,14,Occasion,Matignon,France,7.39,2.66,,,Outboard,45000.0,TTC,6089.0,https://www.bandofboats.com/en/boats-for-sale/192713,2026-12-17,bateau a moteur
+192316,SCIALLINO,SCIALLINO 33,1995,31,Occasion,Cogoleto,Italie,10.0,3.27,6,220.0,Inboard,85000.0,TTC,8500.0,https://www.bandofboats.com/en/boats-for-sale/192316,2026-12-17,bateau a moteur
+192134,SAVER,SAVER 650 CABINE,2025,1,Neuf,Roma,Italie,6.5,2.55,,,Inboard,31229.0,HT,4804.0,https://www.bandofboats.com/en/boats-for-sale/192134,2026-12-17,bateau a moteur
+192058,GRAND BANKS,GRAND BANKS 42 CLASSIC,1975,51,Occasion,Vallauris,France,11.3,4.13,2,130.0,Inboard,99000.0,TTC,8761.0,https://www.bandofboats.com/en/boats-for-sale/192058,2026-12-17,bateau a moteur
+191475,BENETEAU,BENETEAU ANTARES 10.20,1989,37,Occasion,La Rochelle,France,10.2,3.4,,192.0,Inboard,23000.0,TTC,2255.0,https://www.bandofboats.com/en/boats-for-sale/191475,2026-12-17,bateau a moteur
+190153,NUOVA JOLLY,NUOVA JOLLY 35 CC PRINCE,2015,11,Occasion,Saint-Raphaël,France,9.92,3.77,,,Outboard,88997.0,TTC,8971.0,https://www.bandofboats.com/en/boats-for-sale/190153,2026-12-17,bateau a moteur
+189875,REGAL,REGAL 2760 COMMODORE,1998,28,Occasion,Arenzano,Italie,8.76,3.02,1,270.0,Inboard,39000.0,TTC,4452.0,https://www.bandofboats.com/en/boats-for-sale/189875,2026-12-17,bateau a moteur
+189709,BERTRAM,BERTRAM 31,1987,39,Occasion,Olbia,Italie,9.15,3.34,,,Inboard,130000.0,TTC,14208.0,https://www.bandofboats.com/en/boats-for-sale/189709,2026-12-17,bateau a moteur
+189673,OCQUETEAU,OCQUETEAU OLYMPIO 630,2002,24,Occasion,Pornichet,France,6.28,2.45,,,Outboard,9500.0,TTC,1513.0,https://www.bandofboats.com/en/boats-for-sale/189673,2026-12-17,bateau a moteur
+189089,ARS MARE,ARS 24 RS,1991,35,Occasion,lampedusa,Italie,8.5,2.6,1,90.0,Inboard,20000.0,TTC,2353.0,https://www.bandofboats.com/en/boats-for-sale/189089,2026-12-17,bateau a moteur
+187077,PRESTIGE,PRESTIGE 32,2003,23,Occasion,Agde,France,9.9,3.6,4,285.0,Inboard,74900.0,TTC,7566.0,https://www.bandofboats.com/en/boats-for-sale/187077,2026-12-17,bateau a moteur
+187018,SESSA MARINE,SESSA MARINE KEY LARGO 34,2017,9,Occasion,Sant Andreu de Llavaneres,Espagne,11.1,3.3,2,448.0,Inboard,138000.0,TTC,12432.0,https://www.bandofboats.com/en/boats-for-sale/187018,2026-12-17,bateau a moteur
+186951,AZIMUT,AZIMUT S6,2019,7,Occasion,,Italie,18.0,4.75,6,550.0,,1250000.0,HT,69444.0,https://www.bandofboats.com/en/boats-for-sale/186951,2026-12-17,bateau a moteur
+185231,JEANNEAU,JEANNEAU CAP CAMARAT 9.0 WA,2022,4,Occasion,Pornic,France,8.6,2.98,,,Outboard,125000.0,TTC,14535.0,https://www.bandofboats.com/en/boats-for-sale/185231,2026-12-17,bateau a moteur
+185017,ISLAND GIPSY,ISLAND GIPSY 32 SEDAN,1995,31,Occasion,Sari-Solenzara,France,9.76,3.66,3,210.0,Inboard,43000.0,TTC,4406.0,https://www.bandofboats.com/en/boats-for-sale/185017,2026-12-17,bateau a moteur
+185010,AZIMUT,AZIMUT 68 PLUS,2002,24,Occasion,Masnou,Espagne,21.6,5.5,12,1050.0,Inboard,490000.0,TTC,22685.0,https://www.bandofboats.com/en/boats-for-sale/185010,2026-12-17,bateau a moteur
+184891,SESSA MARINE,SESSA MARINE KEY LARGO 20 DECK,2005,21,Occasion,Pornichet,France,6.3,2.27,,,Outboard,17500.0,TTC,2778.0,https://www.bandofboats.com/en/boats-for-sale/184891,2026-12-17,bateau a moteur
+184897,CARVER YACHTS,CARVER 33,1994,32,Occasion,Emilia-Romagna,Italie,11.87,4.04,6,200.0,Inboard,50000.0,TTC,4212.0,https://www.bandofboats.com/en/boats-for-sale/184897,2026-12-17,bateau a moteur
+183105,SUNSEEKER,SUNSEEKER TOMAHAWK 37,1989,37,Occasion,Hyères,France,11.2,3.16,2,435.0,Inboard,34996.0,TTC,3125.0,https://www.bandofboats.com/en/boats-for-sale/183105,2026-12-17,bateau a moteur
+181707,MERY NAUTIC,MERY 650 ARGUIN,1999,27,Occasion,Gruissan,France,6.58,2.52,2,75.0,Outboard,12500.0,TTC,1900.0,https://www.bandofboats.com/en/boats-for-sale/181707,2026-12-17,bateau a moteur
+181272,RHEA MARINE,RHEA 28 TIMONIER,2012,14,Occasion,Frossay,France,8.5,3.0,,260.0,Inboard,75000.0,TTC,8824.0,https://www.bandofboats.com/en/boats-for-sale/181272,2026-12-17,bateau a moteur
+180237,CAMPI,CAMPI 460,2023,3,Occasion,Agde,France,12.5,4.6,7,25.0,,106000.0,HT,8480.0,https://www.bandofboats.com/en/boats-for-sale/180237,2026-12-17,bateau a moteur
+178875,AZIMUT,AZIMUT 55 FLY,2003,23,Occasion,Castellón de la Plana,Espagne,16.7,4.75,4,660.0,Inboard,255000.0,HT,15269.0,https://www.bandofboats.com/en/boats-for-sale/178875,2026-12-17,bateau a moteur
+178417,JEANNEAU,JEANNEAU MERRY FISHER 610 HB,2000,26,Occasion,Pornic,France,6.06,2.48,2,80.0,Outboard,19900.0,TTC,3284.0,https://www.bandofboats.com/en/boats-for-sale/178417,2026-12-17,bateau a moteur
+176300,HATTERAS,HATTERAS 53,1974,52,Occasion,Olbia,Italie,17.05,4.98,6,650.0,Inboard,109000.0,TTC,6393.0,https://www.bandofboats.com/en/boats-for-sale/176300,2026-12-17,bateau a moteur
+176013,NICOLS YACHT,NICOLS YACHT ESTIVALE DUO,2010,16,Occasion,Aigues-Mortes,France,8.85,3.4,4,40.0,,47000.0,TTC,5311.0,https://www.bandofboats.com/en/boats-for-sale/176013,2026-12-17,bateau a moteur
+173063,JEANNEAU,JEANNEAU MERRY FISHER 895 MARLIN OFFSHORE,2019,7,Occasion,Altea,Espagne,7.98,2.94,5,200.0,Outboard,114950.0,TTC,14405.0,https://www.bandofboats.com/en/boats-for-sale/173063,2026-12-17,bateau a moteur
+168618,BENETEAU,BENETEAU FLYER 8 SUNDECK,2022,4,Occasion,Castelló d'Empúries (Empuriabrava),Espagne,8.17,2.5,,,Outboard,80000.0,TTC,9792.0,https://www.bandofboats.com/en/boats-for-sale/168618,2026-12-17,bateau a moteur
+168114,FAETON,FAETON MORAGA 840,2004,22,Occasion,Borriana/Burriana,Espagne,8.4,2.98,1,260.0,Inboard,39000.0,TTC,4643.0,https://www.bandofboats.com/en/boats-for-sale/168114,2026-12-17,bateau a moteur
+152122,GALEON,GALEON 280 FLYBRIDGE,2002,24,Occasion,Castelló d'Empúries (Empuriabrava),Espagne,8.83,3.0,4,260.0,Inboard,55000.0,TTC,6229.0,https://www.bandofboats.com/en/boats-for-sale/152122,2026-12-17,bateau a moteur
+151603,SAN LORENZO,SAN LORENZO 82,2013,13,Occasion,Genoa,Italie,25.0,6.17,12,3450.0,,2100000.0,TTC,84000.0,https://www.bandofboats.com/en/boats-for-sale/151603,2026-12-17,bateau a moteur
+151583,RIVA,RIVA 68 EGO SUPER,2006,20,Occasion,Roma,Italie,20.8,5.45,7,3100.0,,880000.0,TTC,42308.0,https://www.bandofboats.com/en/boats-for-sale/151583,2026-12-17,bateau a moteur
+202932,JEANNEAU,JEANNEAU LEADER 805,2001,25,Occasion,Noirmoutier,France,7.8,2.95,2,230.0,Inboard,15000.0,TTC,1923.0,https://www.bandofboats.com/en/boats-for-sale/202932,2026-12-17,bateau a moteur
+202893,SAGEMAR,SAGEMAR 35 SAGENE,1991,35,Occasion,Ancona,Italie,10.4,3.72,4,300.0,Inboard,60000.0,TTC,5769.0,https://www.bandofboats.com/en/boats-for-sale/202893,2026-12-17,bateau a moteur
+183707,JEANNEAU,JEANNEAU CAP CAMARAT 7.5 CC SÉRIE 3,2026,0,Neuf,Hendaye,France,7.74,2.55,,,Outboard,84900.0,TTC,10969.0,https://www.bandofboats.com/en/boats-for-sale/183707,2026-12-17,bateau a moteur
+202878,AQUILA,AQUILA 35 SPORT,2027,0,Neuf,Barcelona,Espagne,10.81,4.49,1,300.0,Outboard,430928.0,HT,39864.0,https://www.bandofboats.com/en/boats-for-sale/202878,2026-12-17,bateau a moteur
+202884,ZODIAC,ZODIAC MEDLINE 7.5 NEO,2027,0,Neuf,Saint Pierre d'Oléron,France,7.34,2.95,,250.0,Outboard,95900.0,TTC,13065.0,https://www.bandofboats.com/en/boats-for-sale/202884,2026-12-17,bateau a moteur
+202875,KARDIS,KARDIS K12,2010,16,Occasion,Olbia,Italie,13.0,3.95,,,Inboard,110000.0,TTC,8462.0,https://www.bandofboats.com/en/boats-for-sale/202875,2026-12-17,bateau a moteur
+202873,JEANNEAU,JEANNEAU CAP CAMARAT 515,2003,23,Occasion,Lézardrieux,France,5.15,2.12,,,Outboard,13900.0,TTC,2699.0,https://www.bandofboats.com/en/boats-for-sale/202873,2026-12-17,bateau a moteur
+202747,JEANNEAU,JEANNEAU CAP CAMARAT 755 WA,2002,24,Occasion,Arcachon,France,7.52,2.59,,,,27900.0,TTC,3710.0,https://www.bandofboats.com/en/boats-for-sale/202747,2026-12-17,bateau a moteur
+202740,B2 MARINE,B2 MARINE CAP FERRET 672 SUN DECK,2017,9,Occasion,La Seyne-sur-Mer,France,6.38,2.48,2,150.0,Outboard,32000.0,TTC,5016.0,https://www.bandofboats.com/en/boats-for-sale/202740,2026-12-17,bateau a moteur
+202703,JEANNEAU,JEANNEAU CAP CAMARAT 10.5 WA SÉRIE 2,2024,2,Occasion,Bandol,France,9.95,3.25,4,350.0,Outboard,270000.0,TTC,27136.0,https://www.bandofboats.com/en/boats-for-sale/202703,2026-12-17,bateau a moteur
+202695,SUNSEEKER,SUNSEEKER 82,2005,21,Occasion,Istanbul,Turquie,23.63,6.19,10,,Inboard,850000.0,HT,35971.0,https://www.bandofboats.com/en/boats-for-sale/202695,2026-12-17,bateau a moteur
+202617,ZODIAC,ZODIAC PRO OPEN 650 ULTIMATE,2018,8,Occasion,Île-d'Yeu,France,6.5,2.5,,,Outboard,22000.0,TTC,3385.0,https://www.bandofboats.com/en/boats-for-sale/202617,2026-12-17,bateau a moteur
+202621,RHEA MARINE,RHEA 850 TIMONIER,2011,15,Occasion,Le Grau-du-Roi,France,8.5,3.3,4,200.0,Inboard,122000.0,TTC,14353.0,https://www.bandofboats.com/en/boats-for-sale/202621,2026-12-17,bateau a moteur
+200923,DE ANTONIO,DE ANTONIO D32,2027,0,Neuf,Pornichet,France,9.9,3.2,4,200.0,Outboard,321600.0,TTC,32485.0,https://www.bandofboats.com/en/boats-for-sale/200923,2026-12-17,bateau a moteur
+202321,LAGOON,LAGOON SEVENTY 8,2020,6,Occasion,Marigot,Saint-Martin,23.8,11.0,12,580.0,Inboard,3800000.0,HT,159664.0,https://www.bandofboats.com/en/boats-for-sale/202321,2026-12-17,bateau a moteur
+202274,PACIFIC CRAFT,PACIFIC CRAFT 550 OPEN,2005,21,Occasion,Castelló d'Empúries (Empuriabrava),Espagne,5.57,2.48,,,Outboard,15000.0,TTC,2693.0,https://www.bandofboats.com/en/boats-for-sale/202274,2026-12-17,bateau a moteur
+202211,CUSTOM,MOTOVEDETTA,2000,26,Occasion,Liguria,Italie,15.0,4.1,4,672.0,,80000.0,TTC,5333.0,https://www.bandofboats.com/en/boats-for-sale/202211,2026-12-17,bateau a moteur
+202222,QUICKSILVER,QUICKSILVER 580 PILOTHOUSE,2008,18,Occasion,La Forêt-Fouesnant,France,5.72,2.54,,,,12900.0,TTC,2255.0,https://www.bandofboats.com/en/boats-for-sale/202222,2026-12-17,bateau a moteur
+202164,BAYLINER,BAYLINER AVANTI 8,2008,18,Occasion,La Seyne-sur-Mer,France,7.26,2.57,,260.0,,5000.0,TTC,689.0,https://www.bandofboats.com/en/boats-for-sale/202164,2026-12-17,bateau a moteur
+202133,GOYMAR,GOYMAR 740,1998,28,Occasion,Alicante,Espagne,7.4,2.6,2,170.0,Inboard,30000.0,TTC,4054.0,https://www.bandofboats.com/en/boats-for-sale/202133,2026-12-17,bateau a moteur
+201751,JEANNEAU,JEANNEAU CAP CAMARAT 6.5 CC STYLE,2013,13,Occasion,Pornic,France,6.23,2.48,,,Outboard,25000.0,TTC,4013.0,https://www.bandofboats.com/en/boats-for-sale/201751,2026-12-17,bateau a moteur
+201192,CUSTOM,CIENNEBI 960,2021,5,Occasion,Ancona,Italie,9.24,,,,Outboard,45000.0,TTC,4870.0,https://www.bandofboats.com/en/boats-for-sale/201192,2026-12-17,bateau a moteur
+200688,RHEA MARINE,RHEA 23,2022,4,Neuf,Le Grau-du-Roi,France,6.9,2.49,,,Outboard,79790.0,TTC,11564.0,https://www.bandofboats.com/en/boats-for-sale/200688,2026-12-17,bateau a moteur
+200691,RHEA MARINE,RHEA 27 OPEN,2023,3,Neuf,Le Grau-du-Roi,France,7.5,2.8,,,Outboard,105920.0,TTC,14123.0,https://www.bandofboats.com/en/boats-for-sale/200691,2026-12-17,bateau a moteur
+201174,BENETEAU,BENETEAU FLYER 8.8 SUNDECK,2020,6,Occasion,Genoa,Italie,8.5,2.94,4,250.0,Outboard,105000.0,TTC,12353.0,https://www.bandofboats.com/en/boats-for-sale/201174,2026-12-17,bateau a moteur
+201100,BENETEAU,BENETEAU ANTARES 7 OB,2017,9,Occasion,Lagoa,Portugal,6.48,2.5,3,175.0,Outboard,50000.0,TTC,7716.0,https://www.bandofboats.com/en/boats-for-sale/201100,2026-12-17,bateau a moteur
+200717,BAYLINER,BAYLINER TROPHY 2302,1996,30,Occasion,Leghorn,Italie,7.0,,,115.0,,18000.0,TTC,2571.0,https://www.bandofboats.com/en/boats-for-sale/200717,2026-12-17,bateau a moteur
+200628,BENETEAU,BENETEAU ANTARES 550 CALANQUE,1995,31,Occasion,Calvados,France,5.5,2.3,,50.0,,7000.0,TTC,1273.0,https://www.bandofboats.com/en/boats-for-sale/200628,2026-12-17,bateau a moteur
+200562,GRAND BANKS,GRAND BANKS 32,1995,31,Occasion,Punat,Croatie,9.79,3.53,4,90.0,Inboard,150000.0,TTC,15322.0,https://www.bandofboats.com/en/boats-for-sale/200562,2026-12-17,bateau a moteur
+200329,ORIGINAL MARINE,ORIGINAL 800,2024,2,Occasion,Terracina,Italie,8.4,2.92,,,Outboard,69500.0,TTC,8274.0,https://www.bandofboats.com/en/boats-for-sale/200329,2026-12-17,bateau a moteur
+200243,SACS,SACS 47 REBEL,2020,6,Occasion,Naples,Italie,14.06,4.03,,,Inboard,495000.0,TTC,35206.0,https://www.bandofboats.com/en/boats-for-sale/200243,2026-12-17,bateau a moteur
+200017,ULTRAMAR,ULTRAMAR 450 CABINE,1993,33,Occasion,Barcarès,France,4.5,1.4,,,Outboard,4170.0,TTC,927.0,https://www.bandofboats.com/en/boats-for-sale/200017,2026-12-17,bateau a moteur
+199514,3D TENDER,3D TENDER PATROL 550,2026,0,Neuf,Cherbourg-en-Cotentin,France,5.5,2.4,,,Outboard,26000.0,TTC,4727.0,https://www.bandofboats.com/en/boats-for-sale/199514,2026-12-17,bateau a moteur
+199508,SEALINE,SEALINE 37,1996,30,Occasion,Flamanville,France,11.3,3.7,4,220.0,Inboard,49000.0,TTC,4336.0,https://www.bandofboats.com/en/boats-for-sale/199508,2026-12-17,bateau a moteur
+199400,JEANNEAU,JEANNEAU CAP CAMARAT 9.0 WA,2018,8,Occasion,Oostende,Belgique,8.6,2.98,,,Outboard,90000.0,TTC,10465.0,https://www.bandofboats.com/en/boats-for-sale/199400,2026-12-17,bateau a moteur
+184655,ACM,ACM 1155,1995,31,Occasion,Vannes,France,11.55,3.4,6,230.0,Inboard,59900.0,TTC,5186.0,https://www.bandofboats.com/en/boats-for-sale/184655,2026-12-17,bateau a moteur
+199138,B2 MARINE,B2 MARINE CAP FERRET 550 SUN DECK,2005,21,Occasion,Cherbourg-en-Cotentin,France,5.35,2.15,,,Outboard,13900.0,TTC,2598.0,https://www.bandofboats.com/en/boats-for-sale/199138,2026-12-17,bateau a moteur
+199133,ACM,ACM 1155,1993,33,Occasion,Arzon,France,11.82,3.6,6,230.0,Inboard,39000.0,TTC,3299.0,https://www.bandofboats.com/en/boats-for-sale/199133,2026-12-17,bateau a moteur
+198626,FAIRLINE,FAIRLINE PHANTOM 46,2004,22,Occasion,Masnou,Espagne,14.59,4.32,6,480.0,Inboard,215000.0,TTC,14736.0,https://www.bandofboats.com/en/boats-for-sale/198626,2026-12-17,bateau a moteur
+198363,AVILA MARIN,CATHARSIS 930,2026,0,Neuf,Cannes,France,9.3,3.0,4,350.0,Outboard,165000.0,TTC,17742.0,https://www.bandofboats.com/en/boats-for-sale/198363,2026-12-17,bateau a moteur
+198828,B2 MARINE,B2 MARINE CAP FERRET 500 S2,2003,23,Occasion,Pornic,France,4.82,1.95,,,Outboard,9900.0,TTC,2054.0,https://www.bandofboats.com/en/boats-for-sale/198828,2026-12-17,bateau a moteur
+198731,ZODIAC,ZODIAC MEDLINE 6.8,2027,0,Neuf,Le Grau-du-Roi,France,6.99,2.55,,,Outboard,83000.0,TTC,11874.0,https://www.bandofboats.com/en/boats-for-sale/198731,2026-12-17,bateau a moteur
+198719,BENETEAU,BENETEAU ANTARES 750 HB,2011,15,Occasion,Arcachon,France,6.97,2.78,3,135.0,Outboard,42000.0,TTC,6026.0,https://www.bandofboats.com/en/boats-for-sale/198719,2026-12-17,bateau a moteur
+198642,GUY COUACH,GUY COUACH 950,1990,36,Occasion,Arcachon,France,9.8,3.26,4,400.0,Inboard,25800.0,TTC,2633.0,https://www.bandofboats.com/en/boats-for-sale/198642,2026-12-17,bateau a moteur
+198575,PRESTIGE,PRESTIGE PRESTIGE 420,2024,2,Occasion,Fréjus,France,11.36,4.1,4,380.0,Inboard,530000.0,HT,46655.0,https://www.bandofboats.com/en/boats-for-sale/198575,2026-12-17,bateau a moteur
+198447,JEANNEAU,JEANNEAU MERRY FISHER 1095,2020,6,Occasion,Torrevieja,Espagne,10.45,3.32,6,200.0,Outboard,165000.0,TTC,15789.0,https://www.bandofboats.com/en/boats-for-sale/198447,2026-12-17,bateau a moteur
+198291,GUY COUACH,GUY COUACH 660,1989,37,Occasion,Sanary-sur-Mer,France,6.54,2.45,2,80.0,Inboard,7500.0,TTC,1147.0,https://www.bandofboats.com/en/boats-for-sale/198291,2026-12-17,bateau a moteur
+198118,JEANNEAU,JEANNEAU CAP CAMARAT 7.5 WA,2022,4,Occasion,Pornic,France,7.42,2.55,,,Outboard,85000.0,TTC,11456.0,https://www.bandofboats.com/en/boats-for-sale/198118,2026-12-17,bateau a moteur
+197843,CUSTOM,CANTIERE NAUTICO MONOPOLI GOZZO,1966,60,Occasion,Bari,Italie,12.3,3.5,,,Inboard,30000.0,TTC,2439.0,https://www.bandofboats.com/en/boats-for-sale/197843,2026-12-17,bateau a moteur
+197209,VALIANT,VALIANT 750 VANGUARD CRUISER,2007,19,Occasion,Fréjus,France,7.49,2.85,,,Outboard,27000.0,TTC,3605.0,https://www.bandofboats.com/en/boats-for-sale/197209,2026-12-17,bateau a moteur
+197155,CUSTOM,BARCA PILOTINA ENTROBORDO,1987,39,Occasion,Alassio,Italie,8.0,2.7,2,220.0,Inboard,28000.0,TTC,3500.0,https://www.bandofboats.com/en/boats-for-sale/197155,2026-12-17,bateau a moteur
+196971,BENETEAU,BENETEAU ANTARES 6 OB,2008,18,Occasion,Saint-Malo,France,7.21,2.59,2,110.0,,22000.0,TTC,3051.0,https://www.bandofboats.com/en/boats-for-sale/196971,2026-12-17,bateau a moteur
+196895,AZIMUT,AZIMUT S7,2019,7,Occasion,San Roque,Espagne,21.68,5.15,10,800.0,,2150000.0,TTC,99170.0,https://www.bandofboats.com/en/boats-for-sale/196895,2026-12-17,bateau a moteur
+196892,BENETEAU,BENETEAU BARRACUDA 6,2020,6,Occasion,Pornichet,France,5.52,2.4,2,115.0,Outboard,33900.0,TTC,6141.0,https://www.bandofboats.com/en/boats-for-sale/196892,2026-12-17,bateau a moteur
+196698,OCQUETEAU,OCQUETEAU 600 OSTREA T TOP,2015,11,Occasion,Pornichet,France,5.99,2.45,,,Outboard,29900.0,TTC,4992.0,https://www.bandofboats.com/en/boats-for-sale/196698,2026-12-17,bateau a moteur
+196491,ZODIAC,ZODIAC OPEN 7 NEO,2018,8,Occasion,Pornic,France,6.95,2.54,,,Outboard,38000.0,TTC,5468.0,https://www.bandofboats.com/en/boats-for-sale/196491,2026-12-17,bateau a moteur
+195778,MYABCA,MYABCA 32,1985,41,Occasion,Masnou,Espagne,9.36,3.5,2,140.0,Inboard,49000.0,TTC,5235.0,https://www.bandofboats.com/en/boats-for-sale/195778,2026-12-17,bateau a moteur
+195732,BENETEAU,BENETEAU ANTARES SERIE 9.80 FLY,2006,20,Occasion,Le Verdon-sur-Mer,France,9.56,3.36,4,200.0,Inboard,79900.0,TTC,8358.0,https://www.bandofboats.com/en/boats-for-sale/195732,2026-12-17,bateau a moteur
+195354,CAPELLI,CAPELLI TEMPEST 900 WA,2019,7,Occasion,Alicante,Espagne,8.76,3.21,,300.0,Outboard,80000.0,TTC,9132.0,https://www.bandofboats.com/en/boats-for-sale/195354,2026-12-17,bateau a moteur
+195151,BAIA,BAIA 50 FORCE ONE,1990,36,Occasion,Terracina,Italie,14.8,4.26,6,725.0,Inboard,130000.0,TTC,8784.0,https://www.bandofboats.com/en/boats-for-sale/195151,2026-12-17,bateau a moteur
+195092,BENETEAU,BENETEAU FLYER 6.6 SPACEDECK,2015,11,Occasion,Arcachon,France,6.4,2.52,,,,29900.0,TTC,4672.0,https://www.bandofboats.com/en/boats-for-sale/195092,2026-12-17,bateau a moteur
+194829,BENETEAU,BENETEAU ANTARES 8 OB,2022,4,Occasion,Lagoa,Portugal,8.06,2.8,4,250.0,Outboard,90000.0,TTC,11166.0,https://www.bandofboats.com/en/boats-for-sale/194829,2026-12-17,bateau a moteur
+193896,CUSTOM,CUSTOM 90 FT,2026,0,Occasion,Dubai,Émirats arabes unis,27.43,6.0,8,,,,,,https://www.bandofboats.com/en/boats-for-sale/193896,2026-12-17,bateau a moteur
+193897,BAGLIETTO,BAGLIETTO CUSTOM 54M,2009,17,Occasion,Ancona,Italie,54.0,10.2,10,1939.0,,17500000.0,TTC,324074.0,https://www.bandofboats.com/en/boats-for-sale/193897,2026-12-17,bateau a moteur
+193234,CUSTOM,SIBE MARINE 730,1993,33,Occasion,Andora,Italie,7.3,2.8,1,182.0,Inboard,18000.0,TTC,2466.0,https://www.bandofboats.com/en/boats-for-sale/193234,2026-12-17,bateau a moteur
+193138,SEALINE,SEALINE S41,1999,27,Occasion,San Javier,Espagne,12.56,4.06,4,570.0,Inboard,105000.0,TTC,8360.0,https://www.bandofboats.com/en/boats-for-sale/193138,2026-12-17,bateau a moteur
+192284,CANALETTI,CANALETTI ONE-OFF 13.20,1982,44,Occasion,La Spezia,Italie,13.21,4.24,6,270.0,Inboard,95000.0,TTC,7192.0,https://www.bandofboats.com/en/boats-for-sale/192284,2026-12-17,bateau a moteur
+192470,BENETEAU,BENETEAU FLYER 8 SUNDECK V2,2022,4,Occasion,Saint-Pierre-d'Oléron,France,8.17,2.52,,,Outboard,72500.0,TTC,8874.0,https://www.bandofboats.com/en/boats-for-sale/192470,2026-12-17,bateau a moteur
+192275,GREENLINE,GREENLINE 33,2013,13,Occasion,Vendée,France,9.99,3.47,4,,,129500.0,TTC,12963.0,https://www.bandofboats.com/en/boats-for-sale/192275,2026-12-17,bateau a moteur
+192370,SAVER,SAVER 870 CABIN,2026,0,Neuf,Roma,Italie,8.7,2.99,,,Inboard,125000.0,HT,14368.0,https://www.bandofboats.com/en/boats-for-sale/192370,2026-12-17,bateau a moteur
+192426,BENETEAU,BENETEAU ANTARES 780,2012,14,Occasion,Jesolo,Italie,7.0,2.84,2,200.0,Outboard,55000.0,TTC,7857.0,https://www.bandofboats.com/en/boats-for-sale/192426,2026-12-17,bateau a moteur
+192368,PONCELET,PONCELET 4.65,1971,55,Occasion,Gent,Belgique,4.65,1.85,,,Outboard,17500.0,TTC,3763.0,https://www.bandofboats.com/en/boats-for-sale/192368,2026-12-17,bateau a moteur
+192149,MITCHELL,MITCHELL 31 MK II,1978,48,Occasion,Saint-Quay-Portrieux,France,9.45,3.35,2,320.0,Inboard,29990.0,TTC,3174.0,https://www.bandofboats.com/en/boats-for-sale/192149,2026-12-17,bateau a moteur
+191772,JEANNEAU,JEANNEAU MERRY FISHER 795 SÉRIE 2,2026,0,Occasion,Talmont-Saint-Hilaire,France,8.14,2.82,,200.0,Outboard,99900.0,TTC,12273.0,https://www.bandofboats.com/en/boats-for-sale/191772,2026-12-17,bateau a moteur
+191649,BENETEAU,BENETEAU SWIFT TRAWLER 50,2013,13,Occasion,Marignane,France,14.99,4.65,7,435.0,Inboard,379000.0,TTC,25284.0,https://www.bandofboats.com/en/boats-for-sale/191649,2026-12-17,bateau a moteur
+191190,BAJA,BAJA BANDIT 223,1993,33,Occasion,Guardistallo,Italie,6.8,2.4,,,Inboard,22000.0,TTC,3235.0,https://www.bandofboats.com/en/boats-for-sale/191190,2026-12-17,bateau a moteur
+191461,GECKO MARIN,GECKO 730 FX,2012,14,Occasion,Roma,Italie,7.3,2.45,,,Outboard,18000.0,TTC,2466.0,https://www.bandofboats.com/en/boats-for-sale/191461,2026-12-17,bateau a moteur
+191507,BOSTON WHALER,BOSTON WHALER OUTRAGE 21,1996,30,Occasion,Theix-Noyalo,France,6.5,2.25,,,Outboard,,,,https://www.bandofboats.com/en/boats-for-sale/191507,2026-12-17,bateau a moteur
+191088,MARCHI,MARCHI 44,1987,39,Occasion,Trieste,Italie,13.58,4.43,4,435.0,Inboard,69000.0,TTC,5081.0,https://www.bandofboats.com/en/boats-for-sale/191088,2026-12-17,bateau a moteur
+191316,JEANNEAU,JEANNEAU CAP CAMARAT 6.5 WA,2014,12,Occasion,Saint-Jean-Cap-Ferrat,France,6.59,2.48,,,,25000.0,TTC,3794.0,https://www.bandofboats.com/en/boats-for-sale/191316,2026-12-17,bateau a moteur
+190865,OCQUETEAU,OCQUETEAU 705,2012,14,Occasion,La Trinité-sur-Mer,France,7.6,2.63,,150.0,Inboard,31000.0,TTC,4079.0,https://www.bandofboats.com/en/boats-for-sale/190865,2026-12-17,bateau a moteur
+190840,BOSTON WHALER,BOSTON WHALER CONQUEST 305,2008,18,Occasion,Roma,Italie,9.8,3.2,,,Outboard,85000.0,TTC,8673.0,https://www.bandofboats.com/en/boats-for-sale/190840,2026-12-17,bateau a moteur
+190676,JEANNEAU,JEANNEAU CAP CAMARAT 715 WA,2007,19,Occasion,Alicante,Espagne,6.85,2.52,,,Outboard,29000.0,TTC,4234.0,https://www.bandofboats.com/en/boats-for-sale/190676,2026-12-17,bateau a moteur
+190671,JEANNEAU,JEANNEAU MERRY FISHER 895 SPORT SÉRIE 2,2024,2,Occasion,Pornic,France,8.94,2.95,6,200.0,Outboard,196000.0,TTC,21924.0,https://www.bandofboats.com/en/boats-for-sale/190671,2026-12-17,bateau a moteur
+190013,DELLA PASQUA,DC 14,1998,28,Occasion,Ravenna,Italie,14.0,4.86,6,600.0,Inboard,140000.0,HT,10000.0,https://www.bandofboats.com/en/boats-for-sale/190013,2026-12-17,bateau a moteur
+190277,JEANNEAU,JEANNEAU MERRY FISHER 695 SPORT SÉRIE 2,2026,0,Neuf,Cherbourg-en-Cotentin,France,6.71,2.54,1,150.0,Outboard,78000.0,TTC,11624.0,https://www.bandofboats.com/en/boats-for-sale/190277,2026-12-17,bateau a moteur
+189742,JEANNEAU,JEANNEAU LEADER 625,2006,20,Occasion,La Rochelle,France,6.23,2.48,2,200.0,Outboard,15500.0,TTC,2488.0,https://www.bandofboats.com/en/boats-for-sale/189742,2026-12-17,bateau a moteur
+189626,RAFFAELLI,RAFFAELLI 40 SHAMAL,2002,24,Occasion,Genoa,Italie,12.2,3.6,2,600.0,Inboard,99000.0,TTC,8115.0,https://www.bandofboats.com/en/boats-for-sale/189626,2026-12-17,bateau a moteur
+189471,BENETEAU,BENETEAU FLYER 7.7 SPACEDECK,2015,11,Occasion,Bénodet,France,7.64,2.66,,,,33900.0,TTC,4437.0,https://www.bandofboats.com/en/boats-for-sale/189471,2026-12-17,bateau a moteur
+189052,WELLCRAFT,WELLCRAFT 28 T-TOP SPORT,2026,0,Neuf,Lagoa,Portugal,8.51,2.9,,,Outboard,119880.0,HT,14087.0,https://www.bandofboats.com/en/boats-for-sale/189052,2026-12-17,bateau a moteur
+188277,CUSTOM,MER VISTA FMDA 860,2024,2,Occasion,Palermo,Italie,8.6,3.0,,,Inboard,65000.0,TTC,7558.0,https://www.bandofboats.com/en/boats-for-sale/188277,2026-12-17,bateau a moteur
+187863,SEALINE,SEALINE 290,1991,35,Occasion,Ravenna,Italie,9.3,,,,Inboard,27000.0,TTC,2903.0,https://www.bandofboats.com/en/boats-for-sale/187863,2026-12-17,bateau a moteur
+187564,CRUISERS YACHTS,CRUISERS 300 EXPRESS,2006,20,Occasion,Palma  de Mallorca,Espagne,10.0,3.3,,,Inboard,99000.0,TTC,9900.0,https://www.bandofboats.com/en/boats-for-sale/187564,2026-12-17,bateau a moteur
+187209,NOVURANIA,MX 650 PRO,2017,9,Occasion,Palma  de Mallorca,Espagne,6.8,2.69,,115.0,Outboard,45000.0,TTC,6618.0,https://www.bandofboats.com/en/boats-for-sale/187209,2026-12-17,bateau a moteur
+187068,ARVOR,ARVOR 250 AS,2005,21,Occasion,Pornichet,France,8.3,2.93,2,230.0,Inboard,34900.0,TTC,4205.0,https://www.bandofboats.com/en/boats-for-sale/187068,2026-12-17,bateau a moteur
+186693,SOUD ALU 17,BATEAU DE PECHE ALUMINIUM,2019,7,Occasion,Saint-Laurent-de-la-Prée,France,6.99,2.5,,,Outboard,42000.0,TTC,6009.0,https://www.bandofboats.com/en/boats-for-sale/186693,2026-12-17,bateau a moteur
+186687,JEANNEAU,JEANNEAU MERRY FISHER 925,2005,21,Occasion,Ouistreham,France,9.76,3.16,5,285.0,Inboard,58500.0,TTC,5994.0,https://www.bandofboats.com/en/boats-for-sale/186687,2026-12-17,bateau a moteur
+186522,BEACHS CRAFT,BEACH CRAFT,1981,45,Occasion,,Belgique,9.38,2.96,3,220.0,,35000.0,TTC,3731.0,https://www.bandofboats.com/en/boats-for-sale/186522,2026-12-17,bateau a moteur
+186415,JEANNEAU,JEANNEAU CAP CAMARAT 10.5 WA,2016,10,Occasion,Agde,France,9.36,3.21,,,Outboard,122000.0,TTC,13034.0,https://www.bandofboats.com/en/boats-for-sale/186415,2026-12-17,bateau a moteur
+186088,DOQUEVE,DOQUEVE 460 MAJESTIC,2003,23,Occasion,Masnou,Espagne,14.95,4.05,8,480.0,Inboard,179000.0,TTC,11973.0,https://www.bandofboats.com/en/boats-for-sale/186088,2026-12-17,bateau a moteur
+185988,JEANNEAU,JEANNEAU MERRY FISHER 795,2024,2,Occasion,Cherbourg-en-Cotentin,France,7.9,2.81,,200.0,Outboard,84900.0,TTC,10747.0,https://www.bandofboats.com/en/boats-for-sale/185988,2026-12-17,bateau a moteur
+185932,TECNOMAR,TECNOMAR FOR LAMBORGHINI 63,2026,0,Occasion,La Spezia,Italie,19.98,5.42,4,,,4980000.0,TTC,249249.0,https://www.bandofboats.com/en/boats-for-sale/185932,2026-12-17,bateau a moteur
+185440,JEANNEAU,JEANNEAU MERRY FISHER 705,2011,15,Occasion,Propriano,France,6.92,2.77,,,Inboard,38000.0,TTC,5491.0,https://www.bandofboats.com/en/boats-for-sale/185440,2026-12-17,bateau a moteur
+184846,RIVA,RIVA 88 FOLGORE,2024,2,Occasion,La Spezia,Italie,26.92,6.31,10,2638.0,,7200000.0,HT,267459.0,https://www.bandofboats.com/en/boats-for-sale/184846,2026-12-17,bateau a moteur
+184677,BENETEAU,BENETEAU BARRACUDA 8,2017,9,Occasion,Hendaye,France,7.99,2.8,2,150.0,Outboard,77000.0,TTC,9637.0,https://www.bandofboats.com/en/boats-for-sale/184677,2026-12-17,bateau a moteur
+177845,JEANNEAU,JEANNEAU MERRY FISHER 605 SÉRIE 2,2023,3,Occasion,,Slovaquie,6.65,2.42,1,115.0,Outboard,50000.0,TTC,7519.0,https://www.bandofboats.com/en/boats-for-sale/177845,2026-12-17,bateau a moteur
+183022,BWA,BWA PREMIUM 34,2016,10,Occasion,,Portugal,10.2,3.65,,,Outboard,165000.0,TTC,16176.0,https://www.bandofboats.com/en/boats-for-sale/183022,2026-12-17,bateau a moteur
+184448,DIPOL,DIPOL 600 CP OPEN,2025,1,Neuf,Malaga,Espagne,5.95,2.32,,,,,,,https://www.bandofboats.com/en/boats-for-sale/184448,2026-12-17,bateau a moteur
+184339,JEANNEAU,JEANNEAU MERRY FISHER 805,2003,23,Occasion,Cadaqués,Espagne,8.25,2.88,1,200.0,Inboard,39800.0,TTC,4824.0,https://www.bandofboats.com/en/boats-for-sale/184339,2026-12-17,bateau a moteur
+184188,AZIMUT,AZIMUT ATLANTIS 35,2007,19,Occasion,Venice,Italie,10.4,3.55,,310.0,Inboard,133000.0,TTC,12788.0,https://www.bandofboats.com/en/boats-for-sale/184188,2026-12-17,bateau a moteur
+127711,RIVA,RIVA 66 RIBELLE,2019,7,Occasion,Palma  de Mallorca,Espagne,20.67,5.29,6,1550.0,,2495000.0,TTC,120706.0,https://www.bandofboats.com/en/boats-for-sale/127711,2026-12-17,bateau a moteur
+172043,RIVA,RIVA 76 PERSEO,2024,2,Occasion,Barcelona,Espagne,23.25,5.75,8,1800.0,,4250000.0,HT,182796.0,https://www.bandofboats.com/en/boats-for-sale/172043,2026-12-17,bateau a moteur
+183714,JEANNEAU,JEANNEAU MERRY FISHER 895,2022,4,Occasion,Pornichet,France,9.07,2.99,4,175.0,Outboard,138000.0,TTC,15215.0,https://www.bandofboats.com/en/boats-for-sale/183714,2026-12-17,bateau a moteur
+183095,JEANNEAU,JEANNEAU CAP CAMARAT 755 WA,2003,23,Occasion,Pornichet,France,7.52,2.59,,,Outboard,20400.0,TTC,2713.0,https://www.bandofboats.com/en/boats-for-sale/183095,2026-12-17,bateau a moteur
+183377,SESSA MARINE,SESSA MARINE OYSTER 42,2004,22,Occasion,San Javier,Espagne,12.9,3.85,2,570.0,Inboard,120000.0,TTC,9302.0,https://www.bandofboats.com/en/boats-for-sale/183377,2026-12-17,bateau a moteur
+183234,KARNIC,CS10 HT,2027,0,Neuf,La Croix-Valmer,France,10.65,3.3,4,350.0,Outboard,386940.0,TTC,36332.0,https://www.bandofboats.com/en/boats-for-sale/183234,2026-12-17,bateau a moteur
+182891,BAVARIA,BAVARIA 37 SPORT,2004,22,Occasion,Nettuno,Italie,11.3,3.84,4,300.0,Inboard,99000.0,TTC,8761.0,https://www.bandofboats.com/en/boats-for-sale/182891,2026-12-17,bateau a moteur
+182406,JEANNEAU,JEANNEAU MERRY FISHER 855 LEGENDE,2015,11,Occasion,Saint-Quay-Portrieux,France,8.72,2.99,6,150.0,Outboard,75000.0,TTC,8601.0,https://www.bandofboats.com/en/boats-for-sale/182406,2026-12-17,bateau a moteur
+182314,JEANNEAU,JEANNEAU MERRY FISHER 695 SPORT SÉRIE 2,2023,3,Neuf,Matignon,France,7.61,2.53,,150.0,Outboard,87000.0,TTC,11432.0,https://www.bandofboats.com/en/boats-for-sale/182314,2026-12-17,bateau a moteur
+182217,JEANNEAU,JEANNEAU CAP CAMARAT 7.5 WA SÉRIE 3,2024,2,Occasion,Dinard,France,7.37,,,,Outboard,84900.0,TTC,11520.0,https://www.bandofboats.com/en/boats-for-sale/182217,2026-12-17,bateau a moteur
+182050,JEANNEAU,JEANNEAU MERRY FISHER 695 SPORT SÉRIE 2,2024,2,Neuf,Plourhan,France,7.62,2.54,2,150.0,Outboard,84800.0,TTC,11129.0,https://www.bandofboats.com/en/boats-for-sale/182050,2026-12-17,bateau a moteur
+181629,JEANNEAU,JEANNEAU CAP CAMARAT 7.5 WA SÉRIE 3,2024,2,Occasion,Dinard,France,7.37,2.55,,,Outboard,117000.0,TTC,15875.0,https://www.bandofboats.com/en/boats-for-sale/181629,2026-12-17,bateau a moteur
+181576,FRATELLI APREA,APREA 50 SORRENTO,2014,12,Occasion,La Spezia,Italie,16.3,5.5,,530.0,Inboard,375000.0,HT,23006.0,https://www.bandofboats.com/en/boats-for-sale/181576,2026-12-17,bateau a moteur
+180356,CHRIS CRAFT,CHRIS CRAFT CONCEPT 19,1997,29,Occasion,San Javier,Espagne,5.64,2.44,,,Inboard,7995.0,TTC,1418.0,https://www.bandofboats.com/en/boats-for-sale/180356,2026-12-17,bateau a moteur
+180126,JEANNEAU,JEANNEAU NC 11,2013,13,Occasion,La Trinité-sur-Mer,France,10.55,3.73,6,200.0,Inboard,125000.0,TTC,11848.0,https://www.bandofboats.com/en/boats-for-sale/180126,2026-12-17,bateau a moteur
+180083,SPX RIB,SPX RIB 24 DINETTE,2026,0,Occasion,Le Grau-du-Roi,France,8.0,2.8,,,Outboard,126000.0,TTC,15750.0,https://www.bandofboats.com/en/boats-for-sale/180083,2026-12-17,bateau a moteur
+180013,JEANNEAU,JEANNEAU NC 9,2013,13,Occasion,Saint-Florent,France,9.43,3.15,6,260.0,Inboard,118000.0,TTC,12513.0,https://www.bandofboats.com/en/boats-for-sale/180013,2026-12-17,bateau a moteur
+179566,FAETON,FAETON MORAGA 910,2003,23,Occasion,La Grande-Motte,France,9.22,3.25,,200.0,,39000.0,TTC,4230.0,https://www.bandofboats.com/en/boats-for-sale/179566,2026-12-17,bateau a moteur
+179018,JEANNEAU,JEANNEAU CAP CAMARAT 10.5 WA SÉRIE 2,2024,2,Occasion,Massanassa,Espagne,9.95,3.25,4,300.0,Outboard,329000.0,TTC,33065.0,https://www.bandofboats.com/en/boats-for-sale/179018,2026-12-17,bateau a moteur
+178935,BENETEAU,BENETEAU GRAN TURISMO 34,2014,12,Occasion,Turballe,France,10.0,3.35,6,220.0,Inboard,134900.0,TTC,13490.0,https://www.bandofboats.com/en/boats-for-sale/178935,2026-12-17,bateau a moteur
+177967,BENETEAU,BENETEAU ANTARES 9,2020,6,Occasion,Split,Croatie,9.12,2.95,4,200.0,Outboard,89900.0,HT,9857.0,https://www.bandofboats.com/en/boats-for-sale/177967,2026-12-17,bateau a moteur
+176301,LOMAC,AIRONE,2000,26,Occasion,Olbia,Italie,11.75,4.34,,,Outboard,49500.0,TTC,4213.0,https://www.bandofboats.com/en/boats-for-sale/176301,2026-12-17,bateau a moteur
+174401,JEANNEAU,JEANNEAU LEADER 805,2002,24,Occasion,Beaulieu-sur-Mer,France,7.8,2.95,4,285.0,Inboard,35000.0,TTC,4487.0,https://www.bandofboats.com/en/boats-for-sale/174401,2026-12-17,bateau a moteur
+172445,BAVARIA,BAVARIA SPORT 38,2006,20,Occasion,Fiumicino,Italie,11.9,3.84,5,310.0,Inboard,75000.0,TTC,6303.0,https://www.bandofboats.com/en/boats-for-sale/172445,2026-12-17,bateau a moteur
+171793,SUNCONCEPT,CAT 12.0 CRUISE,2018,8,Occasion,Lagoa,Portugal,11.9,5.95,4,,Inboard,342000.0,TTC,28739.0,https://www.bandofboats.com/en/boats-for-sale/171793,2026-12-17,bateau a moteur
+169512,JEANNEAU,JEANNEAU CAP CAMARAT 7.5 CC SÉRIE 2,2012,14,Occasion,Saint-Pierre-d'Oléron,France,6.95,2.54,,,Outboard,32500.0,TTC,4676.0,https://www.bandofboats.com/en/boats-for-sale/169512,2026-12-17,bateau a moteur
+169094,BAVARIA,BAVARIA 34 SPORT,2011,15,Occasion,Salerno,Italie,10.28,3.59,6,220.0,Inboard,89000.0,TTC,8658.0,https://www.bandofboats.com/en/boats-for-sale/169094,2026-12-17,bateau a moteur
+169077,JEANNEAU,JEANNEAU CAP CAMARAT 635 WA,2010,16,Occasion,La Seyne-sur-Mer,France,6.23,2.48,,,Outboard,24000.0,TTC,3852.0,https://www.bandofboats.com/en/boats-for-sale/169077,2026-12-17,bateau a moteur
+168775,KADEY-KROGEN,KADEY-KROGEN 42,1985,41,Occasion,Cartagena,Espagne,12.87,4.82,6,134.99,Inboard,199000.0,TTC,15462.0,https://www.bandofboats.com/en/boats-for-sale/168775,2026-12-17,bateau a moteur
+168404,HATTERAS,HATTERAS 45 CONVERTIBILE,1988,38,Occasion,Goro,Italie,13.84,4.42,2,535.0,Inboard,40000.0,TTC,2890.0,https://www.bandofboats.com/en/boats-for-sale/168404,2026-12-17,bateau a moteur
+167699,JEANNEAU,JEANNEAU CAP CAMARAT 7.5 WA SÉRIE 2,2021,5,Occasion,Orihuela,Espagne,6.96,2.5,,,Outboard,75000.0,TTC,10776.0,https://www.bandofboats.com/en/boats-for-sale/167699,2026-12-17,bateau a moteur
+167298,NUOVA JOLLY,NUOVA JOLLY 700 XL,2019,7,Occasion,Grimaud,France,7.7,3.24,,200.0,Outboard,34900.0,TTC,4532.0,https://www.bandofboats.com/en/boats-for-sale/167298,2026-12-17,bateau a moteur
+167292,STARFISHER,STARFISHER 840,2006,20,Occasion,Castelldefels,Espagne,7.49,3.03,2,165.0,Inboard,43000.0,TTC,5741.0,https://www.bandofboats.com/en/boats-for-sale/167292,2026-12-17,bateau a moteur
+165330,FAIRLINE,FAIRLINE 24 CARRERA MK II,1987,39,Occasion,Roma,Italie,7.34,2.87,4,130.0,Inboard,19000.0,TTC,2589.0,https://www.bandofboats.com/en/boats-for-sale/165330,2026-12-17,bateau a moteur
+160163,CAPELLI,CAPELLI TEMPEST 900 WA,2023,3,Occasion,Bandol,France,8.76,3.3,,,Outboard,141250.0,HT,16124.0,https://www.bandofboats.com/en/boats-for-sale/160163,2026-12-17,bateau a moteur
+155751,ZODIAC,ZODIAC X10CC,2025,1,Neuf,La Rochelle,France,9.99,3.8,,400.0,Outboard,359000.0,TTC,35936.0,https://www.bandofboats.com/en/boats-for-sale/155751,2026-12-17,bateau a moteur
+153855,JEANNEAU,JEANNEAU CAP CAMARAT 925 WA,2006,20,Occasion,Pornic,France,9.54,3.1,,,Outboard,70000.0,TTC,7338.0,https://www.bandofboats.com/en/boats-for-sale/153855,2026-12-17,bateau a moteur
+153670,CAMPER AND NICHOLSON,EMERA,1974,52,Occasion,Genoa,Italie,40.0,7.32,15,3000.0,,2200000.0,TTC,55000.0,https://www.bandofboats.com/en/boats-for-sale/153670,2026-12-17,bateau a moteur
+151602,PERSHING,PERSHING 80,2009,17,Occasion,Genoa,Italie,23.99,6.0,11,4800.0,,2200000.0,TTC,91705.0,https://www.bandofboats.com/en/boats-for-sale/151602,2026-12-17,bateau a moteur
+150899,SEA RAY,SEA RAY 340 EXPRESS CRUISER,1989,37,Occasion,San Javier,Espagne,10.01,3.5,,,Inboard,49900.0,TTC,4985.0,https://www.bandofboats.com/en/boats-for-sale/150899,2026-12-17,bateau a moteur
+147959,EDERSHIP,EDERSHIP SYMBOL 50,1991,35,Occasion,,Croatie,15.85,4.88,,,,55000.0,TTC,3470.0,https://www.bandofboats.com/en/boats-for-sale/147959,2026-12-17,bateau a moteur
+147005,FAETON,FAETON SCAPE 26,2006,20,Occasion,San Javier,Espagne,7.49,2.79,1,255.0,Inboard,32000.0,TTC,4272.0,https://www.bandofboats.com/en/boats-for-sale/147005,2026-12-17,bateau a moteur
+136702,BALI CATAMARANS,BALI MY 4.3,2019,7,Occasion,Castelldefels,Espagne,12.98,7.12,8,500.0,Inboard,715000.0,HT,55085.0,https://www.bandofboats.com/en/boats-for-sale/136702,2026-12-17,bateau a moteur
+125128,TRADEWIND,TRADEWIND 43,1988,38,Occasion,Calabria,Italie,14.5,4.45,7,306.0,,140000.0,TTC,9655.0,https://www.bandofboats.com/en/boats-for-sale/125128,2026-12-17,bateau a moteur
+108746,CHANTIER BERTIN,CHANTIER BERTIN CUSTOM BUILT,2019,7,Neuf,Hurghada,Égypte,43.0,9.3,25,1350.0,,3278802.0,TTC,76251.0,https://www.bandofboats.com/en/boats-for-sale/108746,2026-12-17,bateau a moteur
+202939,ZODIAC,ZODIAC MEDLINE 500,2021,5,Occasion,Cadaqués,Espagne,5.01,2.24,,,Outboard,24500.0,TTC,4890.0,https://www.bandofboats.com/en/boats-for-sale/202939,2026-12-17,bateau a moteur
+202929,QUICKSILVER,QUICKSILVER 525 OPEN,2027,0,Neuf,Saint-Pierre-d'Oléron,France,4.93,1.95,,,Outboard,29950.0,TTC,6075.0,https://www.bandofboats.com/en/boats-for-sale/202929,2026-12-17,bateau a moteur
+202900,JEANNEAU,JEANNEAU CAP CAMARAT 6.5 CC SÉRIE 3,2019,7,Occasion,Lorient,France,6.59,2.48,,,,24000.0,TTC,3642.0,https://www.bandofboats.com/en/boats-for-sale/202900,2026-12-17,bateau a moteur
+184681,JEANNEAU,JEANNEAU MERRY FISHER 795 SPORT SÉRIE 2,2026,0,Neuf,Hendaye,France,7.19,2.79,2,200.0,Outboard,109900.0,TTC,15285.0,https://www.bandofboats.com/en/boats-for-sale/184681,2026-12-17,bateau a moteur
+202837,CRANCHI,CRANCHI ZAFFIRO 28,2004,22,Occasion,Praia a Mare,Italie,8.75,2.94,4,225.0,Inboard,39900.0,TTC,4560.0,https://www.bandofboats.com/en/boats-for-sale/202837,2026-12-17,bateau a moteur
+202831,BENETEAU,BENETEAU FLYER 750 WA,2006,20,Occasion,Lagoa,Portugal,7.2,2.51,,,Outboard,39900.0,TTC,5542.0,https://www.bandofboats.com/en/boats-for-sale/202831,2026-12-17,bateau a moteur
+202810,BENETEAU,BENETEAU ANTARES 10.80,1999,27,Occasion,Quiberon,France,10.8,3.4,,260.0,,55900.0,TTC,5176.0,https://www.bandofboats.com/en/boats-for-sale/202810,2026-12-17,bateau a moteur
+202809,BENETEAU,BENETEAU ANTARES 8,2018,8,Occasion,Arzal,France,6.98,2.76,,,Outboard,57000.0,TTC,8166.0,https://www.bandofboats.com/en/boats-for-sale/202809,2026-12-17,bateau a moteur
+202782,BENETEAU,BENETEAU ANTARES 9 OB,2018,8,Occasion,Lézardrieux,France,9.15,2.98,6,200.0,Outboard,110000.0,TTC,12022.0,https://www.bandofboats.com/en/boats-for-sale/202782,2026-12-17,bateau a moteur
+202768,JEANNEAU,JEANNEAU LEADER 805,2007,19,Occasion,Carqueiranne,France,7.49,2.95,4,260.0,,42000.0,TTC,5607.0,https://www.bandofboats.com/en/boats-for-sale/202768,2026-12-17,bateau a moteur
+202742,PRESTIGE,PRESTIGE 46,2005,21,Occasion,San Javier,Espagne,14.55,4.36,6,960.0,Inboard,229000.0,TTC,15739.0,https://www.bandofboats.com/en/boats-for-sale/202742,2026-12-17,bateau a moteur
+202739,JEANNEAU,JEANNEAU CAP CAMARAT 7.5 WA SÉRIE 2,2017,9,Occasion,Menton,France,7.37,2.48,,,Outboard,59000.0,TTC,8005.0,https://www.bandofboats.com/en/boats-for-sale/202739,2026-12-17,bateau a moteur
+202746,BENETEAU,BENETEAU ANTARES 8 OB,2019,7,Occasion,Arzal,France,7.12,2.79,4,200.0,Outboard,59000.0,TTC,8287.0,https://www.bandofboats.com/en/boats-for-sale/202746,2026-12-17,bateau a moteur
+202521,CUSTOM,MOTORYACHT SEEWOLF,1964,62,Occasion,Schleswig-Holstein,Allemagne,12.5,3.38,4,150.0,Inboard,63000.0,TTC,5040.0,https://www.bandofboats.com/en/boats-for-sale/202521,2026-12-17,bateau a moteur
+202705,ROBALO,ROBALO 2160,1992,34,Occasion,Genoa,Italie,6.58,2.48,1,200.0,Inboard,44800.0,TTC,6809.0,https://www.bandofboats.com/en/boats-for-sale/202705,2026-12-17,bateau a moteur
+202698,B2 MARINE,B2 MARINE CAP FERRET 552 OPEN,2012,14,Occasion,Saint-Vaast-la-Hougue,France,5.35,2.15,,,Outboard,14900.0,TTC,2785.0,https://www.bandofboats.com/en/boats-for-sale/202698,2026-12-17,bateau a moteur
+202632,BIMAX,BIMAX 750 WA,2006,20,Occasion,Genoa,Italie,7.49,2.49,4,225.0,Inboard,25000.0,TTC,3338.0,https://www.bandofboats.com/en/boats-for-sale/202632,2026-12-17,bateau a moteur
+202637,MANO MARINE,MANO 32.50,2008,18,Occasion,Chioggia,Italie,9.92,3.14,4,225.0,Inboard,79000.0,TTC,7964.0,https://www.bandofboats.com/en/boats-for-sale/202637,2026-12-17,bateau a moteur
+202660,JEANNEAU,JEANNEAU CAP CAMARAT 9.0 WA,2017,9,Occasion,Lorient,France,9.12,2.98,,,,89000.0,TTC,9759.0,https://www.bandofboats.com/en/boats-for-sale/202660,2026-12-17,bateau a moteur
+202677,SESSA MARINE,SESSA MARINE KEY LARGO 25,2007,19,Occasion,Biscarrosse,France,7.3,2.55,,,Outboard,29900.0,TTC,4096.0,https://www.bandofboats.com/en/boats-for-sale/202677,2026-12-17,bateau a moteur
+202663,QUICKSILVER,QUICKSILVER 640 PILOTHOUSE,2005,21,Occasion,Palavas-les-Flots,France,6.29,2.54,,,,12900.0,TTC,2051.0,https://www.bandofboats.com/en/boats-for-sale/202663,2026-12-17,bateau a moteur
+202636,CAPELLI,CAPELLI TEMPEST 900 WA,2019,7,Occasion,Alicante,Espagne,8.72,3.3,,300.0,Outboard,145000.0,TTC,16628.0,https://www.bandofboats.com/en/boats-for-sale/202636,2026-12-17,bateau a moteur
+202613,SEA WATER,KYMERA 53,2025,1,Occasion,Roma,Italie,16.15,4.39,,,Outboard,750000.0,TTC,46440.0,https://www.bandofboats.com/en/boats-for-sale/202613,2026-12-17,bateau a moteur
+201037,BENETEAU,BENETEAU GRAN TURISMO 40,2016,10,Occasion,Genoa,Italie,11.5,3.85,4,300.0,Inboard,260000.0,TTC,22609.0,https://www.bandofboats.com/en/boats-for-sale/201037,2026-12-17,bateau a moteur
+202624,CAPELLI,CAPELLI TEMPEST 44,2015,11,Occasion,La Croix-Valmer,France,13.1,3.96,,350.0,Outboard,225000.0,TTC,17176.0,https://www.bandofboats.com/en/boats-for-sale/202624,2026-12-17,bateau a moteur
+202618,CAPELLI,CAPELLI TEMPEST 505,2012,14,Occasion,La Croix-Valmer,France,5.05,2.28,,70.0,Outboard,12000.0,TTC,2376.0,https://www.bandofboats.com/en/boats-for-sale/202618,2026-12-17,bateau a moteur
+202601,SESSA MARINE,SESSA MARINE KEY LARGO 22 DECK,2012,14,Occasion,Saint-Raphaël,France,6.45,2.48,,,,23000.0,TTC,3566.0,https://www.bandofboats.com/en/boats-for-sale/202601,2026-12-17,bateau a moteur
+202578,BENETEAU,BENETEAU ANTARES 650,2008,18,Occasion,Matignon,France,6.3,2.47,,115.0,Outboard,20300.0,TTC,3222.0,https://www.bandofboats.com/en/boats-for-sale/202578,2026-12-17,bateau a moteur
+202509,BENETEAU,BENETEAU ANTARES 11,2022,4,Occasion,Lagoa,Portugal,9.9,3.43,5,250.0,Outboard,229000.0,TTC,23131.0,https://www.bandofboats.com/en/boats-for-sale/202509,2026-12-17,bateau a moteur
+202086,JEANNEAU,JEANNEAU MERRY FISHER 695,2019,7,Occasion,Canet-en-Roussillon,France,6.71,2.54,4,150.0,,49900.0,TTC,7437.0,https://www.bandofboats.com/en/boats-for-sale/202086,2026-12-17,bateau a moteur
+202405,GUY MARINE,GUY MARINE ANTIOCHE 650,2007,19,Occasion,Binic-Étables-sur-Mer,France,6.49,2.55,1,115.0,,9990.0,TTC,1539.0,https://www.bandofboats.com/en/boats-for-sale/202405,2026-12-17,bateau a moteur
+202436,FAETON,FAETON MORAGA 850,2006,20,Occasion,Lagos,Portugal,7.49,2.98,1,176.0,Inboard,60000.0,TTC,8011.0,https://www.bandofboats.com/en/boats-for-sale/202436,2026-12-17,bateau a moteur
+202446,ZODIAC,ZODIAC PRO 6.5,2023,3,Occasion,Le Grau-du-Roi,France,6.5,2.54,,,Outboard,32500.0,TTC,5000.0,https://www.bandofboats.com/en/boats-for-sale/202446,2026-12-17,bateau a moteur
+202431,QUICKSILVER,CAPTUR 500 PILOTHOUSE,2009,17,Occasion,Alpes-Maritimes,France,5.0,2.3,,50.0,,9000.0,TTC,1800.0,https://www.bandofboats.com/en/boats-for-sale/202431,2026-12-17,bateau a moteur
+202460,QUICKSILVER,QUICKSILVER 650 CRUISER,2005,21,Occasion,Granville,France,6.47,2.54,2,150.0,,8000.0,TTC,1236.0,https://www.bandofboats.com/en/boats-for-sale/202460,2026-12-17,bateau a moteur
+202455,BENETEAU,BENETEAU FLYER 8 SPACEDECK,2020,6,Occasion,Lecci,France,8.17,2.53,,,,54000.0,TTC,6610.0,https://www.bandofboats.com/en/boats-for-sale/202455,2026-12-17,bateau a moteur
+202389,RHEA MARINE,RHEA 28 TIMONIER,2011,15,Occasion,La Rochelle,France,8.5,3.0,2,200.0,Inboard,69500.0,TTC,8176.0,https://www.bandofboats.com/en/boats-for-sale/202389,2026-12-17,bateau a moteur
+202382,FERRETTI,FERRETTI 800,2013,13,Occasion,Istanbul,Turquie,25.0,6.48,8,1950.0,,2300000.0,TTC,92000.0,https://www.bandofboats.com/en/boats-for-sale/202382,2026-12-17,bateau a moteur
+202189,WHITE SHARK,WHITE SHARK 190 CC,2027,0,Neuf,Dunkerque,France,5.48,2.3,,,Outboard,37600.0,HT,6861.0,https://www.bandofboats.com/en/boats-for-sale/202189,2026-12-17,bateau a moteur
+202345,CUSTOM,"KOTTERYACHT 13,20M",1981,45,Occasion,,Allemagne,13.24,4.15,6,120.0,Inboard,29000.0,TTC,2190.0,https://www.bandofboats.com/en/boats-for-sale/202345,2026-12-17,bateau a moteur
+202339,JEANNEAU,JEANNEAU CAP CAMARAT 5.5 WA,2011,15,Occasion,Marseille,France,5.48,2.35,,,,18900.0,TTC,3449.0,https://www.bandofboats.com/en/boats-for-sale/202339,2026-12-17,bateau a moteur
+202298,ZODIAC MILPRO,MK 6 HD,2012,14,Occasion,,Pays-Bas,7.0,2.88,,,,3000.0,HT,429.0,https://www.bandofboats.com/en/boats-for-sale/202298,2026-12-17,bateau a moteur
+202332,BENETEAU,BENETEAU FLYER 7 SPACEDECK,2024,2,Occasion,Six-Fours-les-Plages,France,6.13,2.45,,,Outboard,67600.0,TTC,11028.0,https://www.bandofboats.com/en/boats-for-sale/202332,2026-12-17,bateau a moteur
+202333,BENETEAU,BENETEAU FLYER 9 SUNDECK,2024,2,Occasion,Lagoa,Portugal,9.1,2.97,4,250.0,Outboard,175000.0,TTC,19231.0,https://www.bandofboats.com/en/boats-for-sale/202333,2026-12-17,bateau a moteur
+202316,JEANNEAU,JEANNEAU CAP CAMARAT 9.0 WA,2020,6,Occasion,Valencia,Espagne,9.12,2.98,,,Outboard,135000.0,TTC,14803.0,https://www.bandofboats.com/en/boats-for-sale/202316,2026-12-17,bateau a moteur
+202310,JEANNEAU,JEANNEAU CAP CAMARAT 6.5 WA,2014,12,Occasion,Andernos-les-Bains,France,6.06,2.48,,,Outboard,32000.0,TTC,5281.0,https://www.bandofboats.com/en/boats-for-sale/202310,2026-12-17,bateau a moteur
+202324,JEANNEAU,JEANNEAU EX 34 CABIN,2027,0,Neuf,Saint-Quay-Portrieux,France,10.66,3.27,4,350.0,Outboard,258583.0,TTC,24257.0,https://www.bandofboats.com/en/boats-for-sale/202324,2026-12-17,bateau a moteur
+202318,RHEA MARINE,RHEA 730 TIMONIER,2011,15,Occasion,Brest,France,7.3,3.0,2,200.0,Inboard,49900.0,TTC,6836.0,https://www.bandofboats.com/en/boats-for-sale/202318,2026-12-17,bateau a moteur
+202312,PRINCESS,PRINCESS 40,1999,27,Occasion,Sanary-sur-Mer,France,12.35,3.9,6,370.0,Inboard,129500.0,TTC,10486.0,https://www.bandofboats.com/en/boats-for-sale/202312,2026-12-17,bateau a moteur
+202278,JEANNEAU,JEANNEAU CAP CAMARAT 6.5 WA,2014,12,Occasion,Andernos-les-Bains,France,6.59,2.48,,,,32000.0,TTC,4856.0,https://www.bandofboats.com/en/boats-for-sale/202278,2026-12-17,bateau a moteur
+202244,STINGRAY,STINGRAY 240 CS,2002,24,Occasion,,Pays-Bas,7.2,2.5,,,Inboard,7000.0,TTC,972.0,https://www.bandofboats.com/en/boats-for-sale/202244,2026-12-17,bateau a moteur
+202233,JEANNEAU,JEANNEAU MERRY FISHER 655,2008,18,Occasion,Saint-Brieuc,France,6.42,2.62,2,110.0,,26000.0,TTC,4050.0,https://www.bandofboats.com/en/boats-for-sale/202233,2026-12-17,bateau a moteur
+202193,BLUMAR,BLUMAR 26,2008,18,Occasion,Viareggio,Italie,8.0,2.85,4,,Inboard,35000.0,TTC,4375.0,https://www.bandofboats.com/en/boats-for-sale/202193,2026-12-17,bateau a moteur
+202190,PRINCESS,PRINCESS 60 FLYBRIDGE,2017,9,Occasion,Istanbul,Turquie,18.55,4.83,6,1800.0,Inboard,1250000.0,TTC,67385.0,https://www.bandofboats.com/en/boats-for-sale/202190,2026-12-17,bateau a moteur
+201102,SCAR,NEXT 195,2024,2,Occasion,Roma,Italie,5.9,2.2,,,Outboard,35000.0,TTC,5932.0,https://www.bandofboats.com/en/boats-for-sale/201102,2026-12-17,bateau a moteur
+202136,LAGOON,LAGOON EIGHTY 3,2027,0,Neuf,Alicante,Espagne,24.0,11.0,7,580.0,Inboard,,,,https://www.bandofboats.com/en/boats-for-sale/202136,2026-12-17,bateau a moteur
+202127,SUNSEEKER,SUNSEEKER PREDATOR 54,1994,32,Occasion,San Javier,Espagne,15.75,4.4,6,1600.0,Inboard,190000.0,TTC,12063.0,https://www.bandofboats.com/en/boats-for-sale/202127,2026-12-17,bateau a moteur
+181431,PRINCESS,PRINCESS 55,1992,34,Occasion,Porto-Vecchio,France,16.12,4.5,,480.0,,140000.0,TTC,8685.0,https://www.bandofboats.com/en/boats-for-sale/181431,2026-12-17,bateau a moteur
+202121,FOUR SEAS,FOUR SEAS GT 8,2027,0,Neuf,Castelló d'Empúries (Empuriabrava),Espagne,8.6,3.1,,,,44077.0,TTC,5125.0,https://www.bandofboats.com/en/boats-for-sale/202121,2026-12-17,bateau a moteur
+202123,DYNA,DYNA 50,1992,34,Occasion,,Italie,14.05,4.72,6,,,49000.0,TTC,3488.0,https://www.bandofboats.com/en/boats-for-sale/202123,2026-12-17,bateau a moteur
+202045,JEANNEAU,JEANNEAU CAP CAMARAT 9.0 CC,2020,6,Occasion,,France,9.12,2.98,,,Outboard,99900.0,TTC,10954.0,https://www.bandofboats.com/en/boats-for-sale/202045,2026-12-17,bateau a moteur
+201964,PRINCESS,PRINCESS V42,1999,27,Occasion,Chichester,Royaume-Uni,13.56,3.99,4,260.0,,113521.0,TTC,8372.0,https://www.bandofboats.com/en/boats-for-sale/201964,2026-12-17,bateau a moteur
+178079,RANIERI,RANIERI 31 CAYMAN,2018,8,Occasion,Cogolin,France,9.4,3.38,,,Outboard,82500.0,HT,8777.0,https://www.bandofboats.com/en/boats-for-sale/178079,2026-12-17,bateau a moteur
+200738,GEBR VAN ESCH,VEDETTE TRAWLER 49,1978,48,Occasion,Palavas-les-Flots,France,14.93,4.32,,105.0,,69000.0,TTC,4622.0,https://www.bandofboats.com/en/boats-for-sale/200738,2026-12-17,bateau a moteur
+201834,QUICKSILVER,QUICKSILVER 640 PILOTHOUSE,2005,21,Occasion,Swansea,Royaume-Uni,6.4,2.54,2,115.0,,21760.0,TTC,3400.0,https://www.bandofboats.com/en/boats-for-sale/201834,2026-12-17,bateau a moteur
+201786,PRESTIGE,PRESTIGE 32,2008,18,Occasion,Swansea,Royaume-Uni,10.36,3.63,6,225.0,,107603.0,TTC,10386.0,https://www.bandofboats.com/en/boats-for-sale/201786,2026-12-17,bateau a moteur
+201448,CUSTOM,30M CUSTOM STEEL COMMERCIAL PASSENGER VESSEL,1992,34,Occasion,Kavála,Grèce,30.18,6.1,12,496.0,,295000.0,HT,9775.0,https://www.bandofboats.com/en/boats-for-sale/201448,2026-12-17,bateau a moteur
+201740,BENETEAU,BENETEAU BARRACUDA 9,2012,14,Occasion,Poole,Royaume-Uni,8.92,2.94,2,300.0,,59720.0,TTC,6695.0,https://www.bandofboats.com/en/boats-for-sale/201740,2026-12-17,bateau a moteur
+201183,RHEA MARINE,RHEA MARINE TRAWLER 34,2023,3,Occasion,La Rochelle,France,10.4,3.95,6,440.0,Inboard,585420.0,TTC,56290.0,https://www.bandofboats.com/en/boats-for-sale/201183,2026-12-17,bateau a moteur
