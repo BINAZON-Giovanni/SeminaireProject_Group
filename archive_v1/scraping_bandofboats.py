@@ -18,8 +18,11 @@ from datetime import date
 # choisissez une catégorie dans les filtres, puis copiez l'adresse de la page ici.
 # À gauche : le nom qu'on veut dans la colonne "categorie". À droite : l'adresse copiée.
 categories = {
-    "voilier": "https://www.bandofboats.com/en/boats-for-sale?price_min=&price_max=&ref%5B%5D=n%3Asailing_boat&ref%5B%5D=c%3A9&ref%5B%5D=t%3A37&ref%5B%5D=t%3A39&ref%5B%5D=t%3A40&ref%5B%5D=t%3A41&ref%5B%5D=t%3A42&ref%5B%5D=t%3A43&ref%5B%5D=t%3A44&ref%5B%5D=c%3A10&ref%5B%5D=t%3A45&ref%5B%5D=t%3A46&ref%5B%5D=c%3A11&ref%5B%5D=t%3A47&ref%5B%5D=t%3A48&ref%5B%5D=t%3A49&ref%5B%5D=c%3A8&loa_min=&loa_max=&year_min=&year_max=&boat_geo_type=&boat_geo_region=&boat_geo_lat=&boat_geo_lon=&boat_geo_rad=100&boat_geo_text=&horse_power_min=&horse_power_max=&hours_min=&hours_max=&beam_min=&beam_max=&cabins_min=&cabins_max=&berths_min=&berths_max=&draft_min=&draft_max=&air_draft_min=&air_draft_max=",
-    "bateau a moteur": "https://www.bandofboats.com/en/boats-for-sale?price_min=&price_max=&ref%5B%5D=n%3Apower_boat&ref%5B%5D=c%3A1&ref%5B%5D=t%3A8&ref%5B%5D=t%3A12&ref%5B%5D=t%3A10&ref%5B%5D=t%3A11&ref%5B%5D=t%3A9&ref%5B%5D=t%3A20&ref%5B%5D=t%3A21&ref%5B%5D=t%3A14&ref%5B%5D=t%3A22&ref%5B%5D=c%3A2&ref%5B%5D=t%3A23&ref%5B%5D=t%3A13&ref%5B%5D=t%3A24&ref%5B%5D=c%3A3&ref%5B%5D=t%3A5&ref%5B%5D=t%3A25&ref%5B%5D=t%3A7&ref%5B%5D=t%3A26&ref%5B%5D=t%3A16&ref%5B%5D=t%3A27&ref%5B%5D=t%3A28&ref%5B%5D=c%3A4&ref%5B%5D=t%3A4&ref%5B%5D=t%3A29&ref%5B%5D=c%3A5&ref%5B%5D=t%3A30&ref%5B%5D=t%3A31&ref%5B%5D=t%3A32&ref%5B%5D=c%3A6&ref%5B%5D=t%3A33&ref%5B%5D=c%3A7&ref%5B%5D=t%3A34&ref%5B%5D=t%3A35&ref%5B%5D=t%3A51&ref%5B%5D=c%3A12&loa_min=&loa_max=&year_min=&year_max=&boat_geo_type=&boat_geo_region=&boat_geo_lat=&boat_geo_lon=&boat_geo_rad=100&boat_geo_text=&horse_power_min=&horse_power_max=&hours_min=&hours_max=&beam_min=&beam_max=&cabins_min=&cabins_max=&berths_min=&berths_max=&draft_min=&draft_max=&air_draft_min=&air_draft_max=",
+    "voilier monocoque": "https://www.bandofboats.com/en/boats-for-sale?price_min=&price_max=&ref%5B%5D=c%3A9&ref%5B%5D=t%3A37&ref%5B%5D=t%3A39&ref%5B%5D=t%3A40&ref%5B%5D=t%3A41&ref%5B%5D=t%3A42&ref%5B%5D=t%3A43&ref%5B%5D=t%3A44&loa_min=&loa_max=&year_min=&year_max=&boat_geo_type=&boat_geo_region=&boat_geo_lat=&boat_geo_lon=&boat_geo_rad=100&boat_geo_text=&horse_power_min=&horse_power_max=&hours_min=&hours_max=&beam_min=&beam_max=&cabins_min=&cabins_max=&berths_min=&berths_max=&draft_min=&draft_max=&air_draft_min=&air_draft_max=",
+    "voilier multicoque":   "https://www.bandofboats.com/en/boats-for-sale?price_min=&price_max=&ref%5B%5D=c%3A10&ref%5B%5D=t%3A45&ref%5B%5D=t%3A46&loa_min=&loa_max=&year_min=&year_max=&boat_geo_type=&boat_geo_region=&boat_geo_lat=&boat_geo_lon=&boat_geo_rad=100&boat_geo_text=&horse_power_min=&horse_power_max=&hours_min=&hours_max=&beam_min=&beam_max=&cabins_min=&cabins_max=&berths_min=&berths_max=&draft_min=&draft_max=&air_draft_min=&air_draft_max=",
+    "bateau à cabine":       "https://www.bandofboats.com/en/boats-for-sale?price_min=&price_max=&ref%5B%5D=c%3A1&ref%5B%5D=t%3A8&ref%5B%5D=t%3A12&ref%5B%5D=t%3A10&ref%5B%5D=t%3A11&ref%5B%5D=t%3A9&ref%5B%5D=t%3A20&ref%5B%5D=t%3A21&ref%5B%5D=t%3A14&ref%5B%5D=t%3A22&loa_min=&loa_max=&year_min=&year_max=&boat_geo_type=&boat_geo_region=&boat_geo_lat=&boat_geo_lon=&boat_geo_rad=100&boat_geo_text=&horse_power_min=&horse_power_max=&hours_min=&hours_max=&beam_min=&beam_max=&cabins_min=&cabins_max=&berths_min=&berths_max=&draft_min=&draft_max=&air_draft_min=&air_draft_max=",
+    "bateau open"    :     "https://www.bandofboats.com/en/boats-for-sale?price_min=&price_max=&ref%5B%5D=c%3A3&ref%5B%5D=t%3A5&ref%5B%5D=t%3A25&ref%5B%5D=t%3A7&ref%5B%5D=t%3A26&ref%5B%5D=t%3A16&ref%5B%5D=t%3A27&ref%5B%5D=t%3A28&loa_min=&loa_max=&year_min=&year_max=&boat_geo_type=&boat_geo_region=&boat_geo_lat=&boat_geo_lon=&boat_geo_rad=100&boat_geo_text=&horse_power_min=&horse_power_max=&hours_min=&hours_max=&beam_min=&beam_max=&cabins_min=&cabins_max=&berths_min=&berths_max=&draft_min=&draft_max=&air_draft_min=&air_draft_max=",
+    "yacht à moteur":    "https://www.bandofboats.com/en/boats-for-sale?price_min=&price_max=&ref%5B%5D=c%3A2&ref%5B%5D=t%3A23&ref%5B%5D=t%3A13&ref%5B%5D=t%3A24&loa_min=&loa_max=&year_min=&year_max=&boat_geo_type=&boat_geo_region=&boat_geo_lat=&boat_geo_lon=&boat_geo_rad=100&boat_geo_text=&horse_power_min=&horse_power_max=&hours_min=&hours_max=&beam_min=&beam_max=&cabins_min=&cabins_max=&berths_min=&berths_max=&air_draft_min=&air_draft_max=",
 }
 
 # On se présente comme un navigateur
@@ -27,7 +30,7 @@ headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) projet-etudi
 
 # Nombre de pages à lire PAR CATÉGORIE (33 annonces par page)
 # CHANGEMENT 1 : avant on avait 3 pages, ce qui donnait seulement 90 bateaux
-nb_pages = 15
+nb_pages = 1
 
 # CHANGEMENT 2 : la date du jour, pour savoir quand les données ont été collectées
 date_collecte = str(date.today())        # par exemple "2026-12-17"
@@ -165,7 +168,7 @@ for categorie in categories:
         time.sleep(3)
 
 # Enregistrement de tous les bateaux dans le fichier CSV
-with open("bateaux_brut.csv", "w", newline="", encoding="utf-8-sig") as fichier:
+with open(r"C:\Users\Dell\Downloads\bateaux_brut.csv", "w", newline="", encoding="utf-8-sig") as fichier:
     writer = csv.DictWriter(fichier, fieldnames=["id", "marque", "modele", "annee", "etat", "localisation",
                                                  "longueur", "largeur", "couchages", "puissance",
                                                  "type_moteur", "prix", "lien",
